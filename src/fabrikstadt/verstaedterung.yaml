@@ -1,0 +1,232 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Verstädterung", en: "Urbanisation" }
+description:
+  de: Warum die Städte durch die Industrialisierung schnell wuchsen und wie Arbeiterfamilien dort wohnten.
+  en: Why towns grew fast through industrialisation and how working families lived there.
+competencies: [verstaedterung]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Die Stadt wächst", en: "The town grows" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite fragst du: **Warum wuchsen die Städte so schnell, und wie wohnten die Menschen dort?**
+
+            Das Bild zeigt die Industriestadt der Familie Brandt, jetzt mit Wohnhäusern.
+          en: |
+            On this page you ask: **Why did the towns grow so fast, and how did people live there?**
+
+            The picture shows the industrial town of the Brandt family, now with homes.
+      - type: labelled-figure
+        image: images/industriestadt-2.svg
+        alt:
+          de: "Zeichnung der Industriestadt. Marke 1: die Villa des Fabrikbesitzers auf einem Hügel links. Marke 2: der Bahnhof. Marke 3: die Fabrik mit Schornsteinen. Marke 4: drei hohe Mietskasernen. Marke 5: die Zeche mit Förderturm rechts."
+          en: "Drawing of the industrial town. Marker 1: the factory owner's villa on a hill on the left. Marker 2: the railway station. Marker 3: the factory with chimneys. Marker 4: three tall tenement blocks. Marker 5: the coal mine with a winding tower on the right."
+        caption:
+          de: "Eigene Zeichnung: Die Industriestadt ist gewachsen. Die Arbeiter wohnen eng nahe bei Fabrik und Zeche."
+          en: "Own drawing: the industrial town has grown. The workers live closely near the factory and the mine."
+        labels:
+          - { marker: "1", x: 10, y: 41, text: { de: "Villa des Fabrikbesitzers", en: "Factory owner's villa" } }
+          - { marker: "2", x: 30, y: 68, text: { de: "Bahnhof", en: "Railway station" } }
+          - { marker: "3", x: 52, y: 62, text: { de: "Fabrik", en: "Factory" } }
+          - { marker: "4", x: 75, y: 52, text: { de: "Mietskasernen", en: "Tenement blocks" } }
+          - { marker: "5", x: 92, y: 55, text: { de: "Zeche", en: "Coal mine" } }
+        source: { de: "eigene Zeichnung", en: "own drawing" }
+        licence: CC0-1.0
+  - type: section
+    id: erklaerung
+    title: { de: "Warum Städte wuchsen und wie man wohnte", en: "Why towns grew and how people lived" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Verstädterung** heißt: Immer mehr Menschen leben in Städten. Zwei Gründe kamen zusammen. Auf dem Land wuchs die Bevölkerung, aber es gab nicht genug Land und Arbeit. In der Stadt suchten Fabriken und Bergwerke viele Arbeitskräfte. So zogen Familien wie die Brandts vom Dorf in die Stadt.
+
+            Gebaut wurde schnell und billig. Es entstanden **Mietskasernen**: hohe Häuser mit Hinterhöfen. Eine Familie hatte oft nur Stube und Küche. Viele nahmen noch einen **Schlafgänger** auf, der für Geld ein Bett mietete.
+
+            **Anna Brandt** (erfunden): „Wir sind sechs in zwei Zimmern. Das Wasser holen wir im Hof, und das Klo teilen wir mit anderen.“
+
+            **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich wohne oben auf dem Hügel. Dort ist die Luft besser als bei den Schornsteinen.“
+          en: |
+            **Urbanisation** means that more and more people live in towns. Two reasons came together. In the countryside the population grew, but there was not enough land and work. In the town factories and mines were looking for many workers. So families like the Brandts moved from the village to the town.
+
+            Building was fast and cheap. **Tenement blocks** appeared: tall houses with back courtyards. A family often had only a living room and a kitchen. Many also took in a **lodger** who rented a bed for money.
+
+            **Anna Brandt** (invented): “There are six of us in two rooms. We fetch water in the yard and share the toilet with others.”
+
+            **Heinrich Feldmann** (factory owner, invented): “I live up on the hill. The air is better there than by the chimneys.”
+      - type: definition
+        term: { de: "Verstädterung", en: "Urbanisation" }
+        explanation:
+          de: Der Vorgang, dass immer mehr Menschen in Städten leben und die Städte schnell wachsen.
+          en: The process by which more and more people live in towns and towns grow fast.
+      - type: definition
+        term: { de: "Mietskaserne", en: "Tenement block" }
+        explanation:
+          de: Ein großes, billig gebautes Mietshaus mit vielen kleinen Wohnungen und Hinterhöfen.
+          en: A large, cheaply built block of flats with many small homes and back courtyards.
+      - type: definition
+        term: { de: "Schlafgänger", en: "Lodger" }
+        explanation:
+          de: Ein Mensch, der nur ein Bett für die Nacht mietet, oft in einer fremden Familienwohnung.
+          en: A person who rents just a bed for the night, often in another family's home.
+      - type: table
+        caption: { de: "Einwohner der Stadt Essen, gerundet", en: "Inhabitants of the town of Essen, rounded" }
+        header:
+          - { de: "Jahr", en: "Year" }
+          - { de: "Einwohner (rund)", en: "Inhabitants (about)" }
+        rows:
+          - [{ de: "1800", en: "1800" }, { de: "4000", en: "4000" }]
+          - [{ de: "1850", en: "1850" }, { de: "9000", en: "9000" }]
+          - [{ de: "1900", en: "1900" }, { de: "119000", en: "119000" }]
+      - type: text
+        text:
+          de: "Eine Statistik ist eine Darstellung von Zahlen. Die Zahlen oben sind gerundet. Im ganzen Deutschen Reich lebte 1871 etwa ein Drittel der Menschen in Städten, 1910 waren es etwa sechs von zehn."
+          en: "A statistic is a presentation of numbers. The numbers above are rounded. In the whole German Empire about a third of people lived in towns in 1871, and by 1910 it was about six in ten."
+  - type: section
+    id: uebung
+    title: { de: "Üben", en: "Practise" }
+    blocks:
+      - type: number
+        id: vs-essen
+        text:
+          de: "Lies die Tabelle: Um das Wievielfache wuchs Essen von 1850 bis 1900? Runde auf eine ganze Zahl."
+          en: "Read the table: by how many times did Essen grow from 1850 to 1900? Round to a whole number."
+        answer: 13
+        tolerance: 1
+        mistakes:
+          - answer: 110
+            message:
+              {
+                de: "110 tausend ist der Unterschied. Gefragt ist das Vielfache: Teile 119000 durch 9000.",
+                en: "110 thousand is the difference. The question is how many times: divide 119000 by 9000.",
+              }
+        explanation:
+          de: 119000 geteilt durch 9000 sind etwa 13. Die Stadt wurde in 50 Jahren rund dreizehnmal so groß.
+          en: 119000 divided by 9000 is about 13. In 50 years the town became about thirteen times as big.
+      - type: single-choice
+        id: vs-gruende
+        text:
+          de: Warum zogen so viele Menschen vom Land in die Städte?
+          en: Why did so many people move from the countryside to the towns?
+        options:
+          - text:
+              { de: "Fabriken und Bergwerke boten Arbeit und Lohn.", en: "Factories and mines offered work and wages." }
+            correct: true
+            info:
+              {
+                de: "Ja: Auf dem Land fehlten Land und Arbeit, in der Stadt gab es Stellen.",
+                en: "Yes: in the country land and work were lacking, in the town there were jobs.",
+              }
+          - text:
+              { de: "Der Staat zwang alle Landbewohner zum Umzug.", en: "The state forced all country people to move." }
+            correct: false
+            info:
+              {
+                de: "Nein: Die Menschen zogen freiwillig, weil sie Arbeit suchten.",
+                en: "No: people moved of their own free will, because they sought work.",
+              }
+          - text:
+              {
+                de: "In der Stadt waren die Wohnungen groß und billig.",
+                en: "In the town the homes were big and cheap.",
+              }
+            correct: false
+            info:
+              {
+                de: "Nein: Die Wohnungen waren klein und eng. Der Grund war die Arbeit.",
+                en: "No: the homes were small and cramped. The reason was work.",
+              }
+        explanation:
+          de: Die Hoffnung auf Arbeit trieb die Menschen. Auf dem Land reichte es oft nicht zum Leben.
+          en: The hope of work drove people. In the country it often was not enough to live on.
+      - type: matching
+        id: vs-bild
+        text:
+          de: Welches Gebäude der Industriestadt gehört zu welcher Aufgabe?
+          en: Which building of the industrial town belongs to which purpose?
+        pairs:
+          - {
+              left: { de: "Zeche", en: "Coal mine" },
+              right: { de: "Hier wird Steinkohle gefördert", en: "Hard coal is mined here" },
+            }
+          - {
+              left: { de: "Fabrik", en: "Factory" },
+              right: { de: "Hier arbeiten Maschinen und Arbeiter", en: "Machines and workers work here" },
+            }
+          - {
+              left: { de: "Mietskaserne", en: "Tenement block" },
+              right: { de: "Hier wohnen viele Arbeiterfamilien eng", en: "Many working families live cramped here" },
+            }
+          - {
+              left: { de: "Villa", en: "Villa" },
+              right: { de: "Hier wohnt der Besitzer mit mehr Platz", en: "The owner lives here with more space" },
+            }
+        distractors:
+          - { de: "Hier lagert der Fürst seine Schätze", en: "The prince stores his treasure here" }
+        explanation:
+          de: Die Stadt zeigt Arbeit, Wohnen und Unterschiede zwischen Arm und Reich auf engem Raum.
+          en: The town shows work, living and the gap between poor and rich in a small space.
+      - type: multiple-choice
+        id: vs-wohnen
+        text:
+          de: Was gehörte zum Wohnen einer Arbeiterfamilie in der Mietskaserne?
+          en: What was part of a working family's living in a tenement block?
+        options:
+          - text:
+              {
+                de: "Oft nur Stube und Küche für die ganze Familie.",
+                en: "Often only a living room and kitchen for the whole family.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ja: Eine Familie lebte meist auf sehr engem Raum.",
+                en: "Yes: a family usually lived in a very small space.",
+              }
+          - text:
+              { de: "Ein Schlafgänger zahlte für ein Bett in der Wohnung.", en: "A lodger paid for a bed in the home." }
+            correct: true
+            info:
+              {
+                de: "Ja: Das Geld half bei der Miete, nahm aber noch mehr Platz.",
+                en: "Yes: the money helped with the rent, but took even more space.",
+              }
+          - text:
+              {
+                de: "Ein eigenes Bad mit warmem Wasser in jeder Wohnung.",
+                en: "A private bathroom with hot water in every home.",
+              }
+            correct: false
+            info:
+              {
+                de: "Nein: Wasser holte man oft im Hof, Toiletten teilten sich mehrere Familien.",
+                en: "No: water was often fetched in the yard, toilets were shared by several families.",
+              }
+        explanation:
+          de: Wenig Platz, wenig Licht und gemeinsame Toiletten machten die Wohnungen ungesund.
+          en: Little room, little light and shared toilets made the homes unhealthy.
+      - type: ordering
+        id: vs-weg
+        text:
+          de: "Wie kam eine Familie wie die Brandts in die Stadt? Bringe die Schritte in die richtige Reihenfolge."
+          en: "How did a family like the Brandts get to the town? Put the steps in order."
+        items:
+          - { de: "Auf dem Dorf reicht das Geld nicht mehr", en: "In the village the money is not enough any more" }
+          - { de: "Die Familie hört von Arbeit in der Fabrik", en: "The family hears of work in the factory" }
+          - { de: "Der Umzug mit der Bahn in die Stadt", en: "The move by train to the town" }
+          - { de: "Eine Wohnung im Hinterhof wird gemietet", en: "A flat in the back courtyard is rented" }
+        explanation:
+          de: "Not auf dem Land, die Hoffnung auf Arbeit und dann der Umzug in eine enge Wohnung: Das erlebten viele."
+          en: "Hardship in the countryside, hope of work and then a move into a cramped home: many experienced this."
+      - type: true-false
+        id: vs-villa
+        text:
+          de: "Arbeiterfamilien wohnten meist in Villen auf dem Hügel, nahe bei den Fabrikbesitzern."
+          en: "Working families mostly lived in villas on the hill, close to the factory owners."
+        answer: false
+        explanation:
+          de: Arbeiter wohnten in engen Mietskasernen bei Fabrik und Zeche. Die Villen der Besitzer lagen oft abseits.
+          en: Workers lived in cramped tenement blocks near the factory and mine. The owners' villas often lay apart.
