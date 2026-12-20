@@ -14,7 +14,7 @@ intro:
 
     You learn why industrialisation began in England, how Germany became an industrial country, how workers lived and which answers people found to their hardship.
 languages: [de, en]
-chapters: [maschinen, fabrikstadt]
+chapters: [maschinen, fabrikstadt, antworten]
 sources:
   - title: { de: "Lernlandkarte Geschichte (lernapps.net)", en: "Learning map for history (lernapps.net)" }
     url: https://lernapps.net/apps/map/geschichte/
