@@ -36,8 +36,8 @@ blocks:
             von: 1760
             bis: 1900
             name:
-              de: Industriezeit
-              en: Industry age
+              de: Industrie
+              en: Industry
           frueher:
             - name:
                 de: Reformation

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 // G-01 ZeitstrahlAnzeige: a horizontal timeline that only shows. Epochs as coloured and patterned sections, marks under
 // the beam, a bar over the section of the explainer. Scales: leben (a box a year), familie (a box a decade), gross.
+// Change in this copy: .zs-balkenname may wrap (max-width) so a long name cannot widen the page at 360 px.
 // Origin: lernapps/geschichte-zeit-und-quellen, src/components/ZeitstrahlAnzeige.vue (first built there, #497).
 import { computed } from "vue";
 import { EPOCHEN, jahrText, kaestchen, marken, xVonJahr } from "./ZeitstrahlAnzeige.ts";
@@ -256,7 +257,10 @@ const eintrag = (e: { name: string; jahr: number }) => `${jahrText(e.jahr, props
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
-  white-space: nowrap;
+  white-space: normal;
+  max-width: 5rem;
+  text-align: center;
+  overflow-wrap: anywhere;
   padding: 0 0.3rem;
   background: var(--page-background);
   color: var(--page-text);
