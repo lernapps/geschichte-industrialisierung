@@ -1,24 +1,35 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: "Dampfmaschine und Eisenbahn", en: "Steam engine and railway" }
+title:
+  de: Dampfmaschine und Eisenbahn
+  en: Steam engine and railway
 description:
   de: Wie eine Dampfmaschine arbeitet und wie Dampfmaschine und Eisenbahn Arbeit und Verkehr veränderten.
   en: How a steam engine works and how the steam engine and the railway changed work and transport.
-competencies: [dampfmaschine-und-eisenbahn]
+competencies:
+  - dampfmaschine-und-eisenbahn
 blocks:
   - type: section
     id: einstieg
-    title: { de: "Eine Maschine ohne Pferd", en: "A machine without a horse" }
+    title:
+      de: Eine Maschine ohne Pferd
+      en: A machine without a horse
     blocks:
       - type: text
         text:
-          de: |
-            Auf dieser Seite siehst du, wie eine **Dampfmaschine** arbeitet. Danach kannst du erklären, was sie und die Eisenbahn veränderten.
+          de:
+            "Auf dieser Seite siehst du, wie eine **Dampfmaschine** arbeitet. Danach kannst du erklären, was sie und die Eisenbahn veränderten.
+
 
             **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ein Wasserrad dreht sich nur am Fluss. Eine Dampfmaschine kann ich dorthin stellen, wo ich Arbeiter und Kohle habe.“
-          en: |
-            On this page you see how a **steam engine** works. Afterwards you can explain what it and the railway changed.
+
+            "
+          en:
+            "On this page you see how a **steam engine** works. Afterwards you can explain what it and the railway changed.
+
 
             **Heinrich Feldmann** (factory owner, invented): “A water wheel only turns by a river. I can put a steam engine wherever I have workers and coal.”
+
+            "
       - type: labelled-figure
         image: images/dampfmaschine-1.svg
         alt:
@@ -28,11 +39,33 @@ blocks:
           de: "Eigene Zeichnung (vereinfacht): Der Kolben steht links im Zylinder. Der Dampf drückt ihn nach rechts."
           en: "Own drawing (simplified): the piston is at the left of the cylinder. The steam pushes it to the right."
         labels:
-          - { marker: "1", x: 15, y: 33, text: { de: "Schornstein", en: "Chimney" } }
-          - { marker: "2", x: 19, y: 66, text: { de: "Kessel", en: "Boiler" } }
-          - { marker: "3", x: 56, y: 52, text: { de: "Zylinder mit Kolben", en: "Cylinder with piston" } }
-          - { marker: "4", x: 84, y: 60, text: { de: "Schwungrad", en: "Flywheel" } }
-        source: { de: "eigene Zeichnung", en: "own drawing" }
+          - marker: "1"
+            x: 15
+            y: 33
+            text:
+              de: Schornstein
+              en: Chimney
+          - marker: "2"
+            x: 19
+            y: 66
+            text:
+              de: Kessel
+              en: Boiler
+          - marker: "3"
+            x: 56
+            y: 52
+            text:
+              de: Zylinder mit Kolben
+              en: Cylinder with piston
+          - marker: "4"
+            x: 84
+            y: 60
+            text:
+              de: Schwungrad
+              en: Flywheel
+        source:
+          de: eigene Zeichnung
+          en: own drawing
         licence: CC0-1.0
       - type: labelled-figure
         image: images/dampfmaschine-2.svg
@@ -43,53 +76,97 @@ blocks:
           de: "Eigene Zeichnung (vereinfacht): Einen Augenblick später. Der Kolben ist rechts, das Rad hat sich gedreht."
           en: "Own drawing (simplified): a moment later. The piston is at the right, the wheel has turned."
         labels:
-          - { marker: "1", x: 15, y: 33, text: { de: "Schornstein", en: "Chimney" } }
-          - { marker: "2", x: 19, y: 66, text: { de: "Kessel", en: "Boiler" } }
-          - { marker: "3", x: 56, y: 52, text: { de: "Zylinder mit Kolben", en: "Cylinder with piston" } }
-          - { marker: "4", x: 84, y: 60, text: { de: "Schwungrad", en: "Flywheel" } }
-        source: { de: "eigene Zeichnung", en: "own drawing" }
+          - marker: "1"
+            x: 15
+            y: 33
+            text:
+              de: Schornstein
+              en: Chimney
+          - marker: "2"
+            x: 19
+            y: 66
+            text:
+              de: Kessel
+              en: Boiler
+          - marker: "3"
+            x: 56
+            y: 52
+            text:
+              de: Zylinder mit Kolben
+              en: Cylinder with piston
+          - marker: "4"
+            x: 84
+            y: 60
+            text:
+              de: Schwungrad
+              en: Flywheel
+        source:
+          de: eigene Zeichnung
+          en: own drawing
         licence: CC0-1.0
   - type: section
     id: erklaerung
-    title: { de: "So arbeitet die Dampfmaschine", en: "How the steam engine works" }
+    title:
+      de: So arbeitet die Dampfmaschine
+      en: How the steam engine works
     blocks:
       - type: text
         text:
-          de: |
-            Im **Kessel** wird Wasser über einem Kohlefeuer heiß. Es wird zu Dampf. Der Dampf nimmt viel mehr Platz ein als Wasser und strömt in den **Zylinder**. Dort drückt er den **Kolben** zur Seite. Eine Stange gibt die Bewegung an das **Schwungrad** weiter. Das Rad dreht sich und treibt Maschinen an, zum Beispiel Spinnmaschinen und Webstühle.
+          de:
+            "Im **Kessel** wird Wasser über einem Kohlefeuer heiß. Es wird zu Dampf. Der Dampf nimmt viel mehr Platz ein als Wasser und strömt in den **Zylinder**. Dort drückt er den **Kolben** zur Seite. Eine Stange gibt die Bewegung an das **Schwungrad** weiter. Das Rad dreht sich und treibt Maschinen an, zum Beispiel Spinnmaschinen und Webstühle.
+
 
             Frühe Dampfmaschinen pumpten Wasser aus Bergwerken. Die erste brauchbare baute Thomas Newcomen um 1712. Der Schotte James Watt verbesserte sie. Seine Maschinen drehten ab den 1780er-Jahren Räder in Fabriken.
-          en: |
-            In the **boiler** water is heated over a coal fire. It turns into steam. Steam takes up much more room than water and flows into the **cylinder**. There it pushes the **piston** to one side. A rod passes the movement to the **flywheel**. The wheel turns and drives machines, for example spinning machines and looms.
+
+            "
+          en:
+            "In the **boiler** water is heated over a coal fire. It turns into steam. Steam takes up much more room than water and flows into the **cylinder**. There it pushes the **piston** to one side. A rod passes the movement to the **flywheel**. The wheel turns and drives machines, for example spinning machines and looms.
+
 
             Early steam engines pumped water out of mines. Thomas Newcomen built the first useful one about 1712. The Scot James Watt improved it. From the 1780s his engines turned wheels in factories.
+
+            "
       - type: definition
-        term: { de: "Dampfmaschine", en: "Steam engine" }
+        term:
+          de: Dampfmaschine
+          en: Steam engine
         explanation:
           de: Eine Maschine, in der Wasserdampf einen Kolben bewegt. Daraus entsteht Kraft für Fabriken, Schiffe und Lokomotiven.
           en: A machine in which steam moves a piston. This makes power for factories, ships and locomotives.
       - type: definition
-        term: { de: "Lokomotive", en: "Locomotive" }
+        term:
+          de: Lokomotive
+          en: Locomotive
         explanation:
           de: Ein Fahrzeug mit Dampfmaschine, das auf Schienen Wagen zieht.
           en: A vehicle with a steam engine that pulls wagons on rails.
   - type: section
     id: folgen
-    title: { de: "Was änderte sich?", en: "What changed?" }
+    title:
+      de: Was änderte sich?
+      en: What changed?
     blocks:
       - type: text
         text:
-          de: |
-            **Arbeit:** Fabriken waren nun weniger an Flüsse gebunden. Sie entstanden in Städten und nahe bei Kohle. Die Maschine bestimmte den Takt, nicht mehr die Kraft der Menschen.
+          de:
+            "**Arbeit:** Fabriken waren nun weniger an Flüsse gebunden. Sie entstanden in Städten und nahe bei Kohle. Die Maschine bestimmte den Takt, nicht mehr die Kraft der Menschen.
+
 
             **Verkehr:** Die erste Eisenbahn mit Dampflok für Reisende und Waren fuhr 1825 in England. Seit 1830 verband eine Strecke die Städte Liverpool und Manchester. Kohle, Eisen und Waren kamen schnell und billig an. Eine frühe Eisenbahn war etwa viermal so schnell wie eine Postkutsche, ungefähr 40 km in der Stunde.
-          en: |
-            **Work:** Factories were now less tied to rivers. They appeared in towns and near coal. The machine set the pace, no longer the strength of people.
+
+            "
+          en:
+            "**Work:** Factories were now less tied to rivers. They appeared in towns and near coal. The machine set the pace, no longer the strength of people.
+
 
             **Transport:** The first railway with a steam locomotive for passengers and goods ran in 1825 in England. From 1830 a line joined the cities of Liverpool and Manchester. Coal, iron and goods arrived quickly and cheaply. An early train was about four times as fast as a stagecoach, roughly 40 km an hour.
+
+            "
   - type: section
     id: uebung
-    title: { de: "Üben", en: "Practise" }
+    title:
+      de: Üben
+      en: Practise
     blocks:
       - type: matching
         id: dampf-teile
@@ -105,11 +182,33 @@ blocks:
               de: "Zeichnung einer Dampfmaschine. Marke 1: der Schornstein. Marke 2: der Kessel. Marke 3: der Zylinder mit Kolben. Marke 4: das Schwungrad."
               en: "Drawing of a steam engine. Marker 1: the chimney. Marker 2: the boiler. Marker 3: the cylinder with piston. Marker 4: the flywheel."
             labels:
-              - { marker: "1", x: 15, y: 33, text: { de: "Schornstein", en: "Chimney" } }
-              - { marker: "2", x: 19, y: 66, text: { de: "Kessel", en: "Boiler" } }
-              - { marker: "3", x: 56, y: 52, text: { de: "Zylinder mit Kolben", en: "Cylinder with piston" } }
-              - { marker: "4", x: 84, y: 60, text: { de: "Schwungrad", en: "Flywheel" } }
-            source: { de: "eigene Zeichnung", en: "own drawing" }
+              - marker: "1"
+                x: 15
+                y: 33
+                text:
+                  de: Schornstein
+                  en: Chimney
+              - marker: "2"
+                x: 19
+                y: 66
+                text:
+                  de: Kessel
+                  en: Boiler
+              - marker: "3"
+                x: 56
+                y: 52
+                text:
+                  de: Zylinder mit Kolben
+                  en: Cylinder with piston
+              - marker: "4"
+                x: 84
+                y: 60
+                text:
+                  de: Schwungrad
+                  en: Flywheel
+            source:
+              de: eigene Zeichnung
+              en: own drawing
             licence: CC0-1.0
         explanation:
           de: Im Kessel entsteht der Dampf, im Zylinder bewegt er den Kolben, und das Schwungrad dreht sich weiter.
@@ -120,88 +219,100 @@ blocks:
           de: Wie arbeitet die Dampfmaschine? Bringe die Schritte in die richtige Reihenfolge.
           en: How does the steam engine work? Put the steps in the right order.
         items:
-          - { de: "Das Kohlefeuer erhitzt das Wasser im Kessel", en: "The coal fire heats the water in the boiler" }
-          - { de: "Das Wasser wird zu Dampf", en: "The water turns into steam" }
-          - {
-              de: "Der Dampf drückt den Kolben im Zylinder zur Seite",
-              en: "The steam pushes the piston in the cylinder aside",
-            }
-          - { de: "Das Schwungrad dreht sich und treibt Maschinen an", en: "The flywheel turns and drives machines" }
+          - de: Das Kohlefeuer erhitzt das Wasser im Kessel
+            en: The coal fire heats the water in the boiler
+          - de: Das Wasser wird zu Dampf
+            en: The water turns into steam
+          - de: Der Dampf drückt den Kolben im Zylinder zur Seite
+            en: The steam pushes the piston in the cylinder aside
+          - de: Das Schwungrad dreht sich und treibt Maschinen an
+            en: The flywheel turns and drives machines
         explanation:
           de: Zuerst entsteht der Dampf, dann bewegt er den Kolben, und am Ende steht die Drehung des Rades.
           en: First the steam is made, then it moves the piston, and at the end the wheel turns.
       - type: single-choice
         id: dampf-standort
         text:
-          de: Warum konnte Feldmann seine Fabrik mit einer Dampfmaschine mitten in die Stadt bauen?
-          en: Why could Feldmann build his factory with a steam engine in the middle of a town?
+          de: Warum konnte Feldmann seine Fabrik mit Dampfmaschine mitten in die Stadt bauen, ein Wasserrad aber nicht?
+          en: Why could Feldmann build his factory with a steam engine in the middle of a town, but not one with a water wheel?
         options:
           - text:
-              {
-                de: "Die Dampfmaschine brauchte keinen Fluss, nur Kohle und Wasser.",
-                en: "The steam engine needed no river, only coal and water.",
-              }
+              de: Die Dampfmaschine brauchte kein fließendes Wasser, sondern Kohle und Wasser im Kessel.
+              en: The steam engine needed no flowing water, only coal and water in the boiler.
             correct: true
             info:
-              {
-                de: "Ja: Ein Wasserrad braucht fließendes Wasser, die Dampfmaschine nicht.",
-                en: "Yes: a water wheel needs flowing water, the steam engine does not.",
-              }
+              de: "Ja: Ein Wasserrad braucht die Kraft eines Flusses, die Dampfmaschine nicht."
+              en: "Yes: a water wheel needs the force of a river, the steam engine does not."
           - text:
-              {
-                de: "Die Dampfmaschine arbeitete ganz ohne Brennstoff.",
-                en: "The steam engine worked without any fuel.",
-              }
+              de: Die Dampfmaschine war kleiner als ein Wasserrad und passte darum in jede Stadt.
+              en: The steam engine was smaller than a water wheel and so fitted into any town.
             correct: false
             info:
-              {
-                de: "Nein: Sie brauchte Kohle, um das Wasser zu erhitzen.",
-                en: "No: it needed coal to heat the water.",
-              }
+              de: "Nein: Es ging nicht um die Größe, sondern darum, woher die Kraft kam."
+              en: "No: it was not about size but about where the power came from."
           - text:
-              {
-                de: "Der Staat schrieb allen Fabriken einen Platz in der Stadt vor.",
-                en: "The state gave every factory a place in the town.",
-              }
+              de: Die Dampfmaschine lief mit Muskelkraft von Arbeitern, die in der Stadt wohnten.
+              en: The steam engine ran on the muscle power of workers who lived in the town.
             correct: false
             info:
-              {
-                de: "Nein: Der Grund lag in der Technik, nicht in einer Vorschrift.",
-                en: "No: the reason lay in the technology, not in a rule.",
-              }
+              de: "Nein: Sie lief mit Dampf aus verbrannter Kohle."
+              en: "No: it ran on steam from burnt coal."
         explanation:
-          de: Die Dampfmaschine machte die Standortwahl frei. Fabriken wuchsen dort, wo Kohle, Arbeiter und Bahn zusammentrafen.
-          en: The steam engine freed the choice of place. Factories grew where coal, workers and railway met.
-      - type: true-false
+          de: "Die Dampfmaschine machte die Standortwahl freier: Fabriken entstanden dort, wo Kohle, Arbeiter und Bahn zusammentrafen."
+          en: "The steam engine freed the choice of place: factories appeared where coal, workers and railway met."
+      - type: single-choice
         id: dampf-bahn
         text:
-          de: "Die Eisenbahn beförderte nur Reisende. Für Kohle und Waren war sie zu teuer."
-          en: "The railway carried only passengers. It was too expensive for coal and goods."
-        answer: false
+          de: Was war die wichtigste Folge der Eisenbahn für die Fabriken?
+          en: What was the most important result of the railway for the factories?
+        options:
+          - text:
+              de: Kohle, Eisen und fertige Waren kamen schneller und billiger an ihr Ziel.
+              en: Coal, iron and finished goods reached their goal faster and more cheaply.
+            correct: true
+            info:
+              de: "Ja: Das senkte die Kosten und erweiterte den Markt."
+              en: "Yes: that lowered costs and widened the market."
+          - text:
+              de: Die Bahn ersetzte die Dampfmaschine, weil sie die Fabriken antrieb.
+              en: The railway replaced the steam engine because it drove the factories.
+            correct: false
+            info:
+              de: "Nein: Die Lokomotive ist selbst eine Dampfmaschine. Sie fuhr, trieb aber keine Fabrik an."
+              en: "No: the locomotive is itself a steam engine. It travelled but did not drive a factory."
+          - text:
+              de: Die Bahn machte Kohle überflüssig, weil sie Waren ohne Brennstoff beförderte.
+              en: The railway made coal unnecessary because it carried goods without fuel.
+            correct: false
+            info:
+              de: "Nein: Lokomotiven brauchten viel Kohle und ließen den Bedarf wachsen."
+              en: "No: locomotives needed much coal and made the demand grow."
         explanation:
-          de: Die Bahn beförderte gerade Kohle, Eisen und Waren schnell und billig. Das half den Fabriken sehr.
-          en: The railway carried above all coal, iron and goods quickly and cheaply. That helped the factories a great deal.
+          de: Die Bahn verband Rohstoffe, Fabriken und Käufer.
+          en: The railway joined raw materials, factories and buyers.
       - type: number
         id: dampf-fahrzeit
         text:
-          de: "Eine frühe Eisenbahn fuhr etwa 40 km in der Stunde. Eine Postkutsche schaffte etwa 10 km in der Stunde. Wie viele Stunden brauchte die Eisenbahn für 80 km?"
-          en: "An early train went about 40 km an hour. A stagecoach managed about 10 km an hour. How many hours did the train need for 80 km?"
+          de: Eine frühe Eisenbahn fuhr etwa 40 km in der Stunde. Eine Postkutsche schaffte etwa 10 km in der Stunde. Wie viele Stunden brauchte die Eisenbahn für 80 km?
+          en: An early train went about 40 km an hour. A stagecoach managed about 10 km an hour. How many hours did the train need for 80 km?
         answer: 2
         tolerance: 0
-        unit: { de: "Stunden", en: "hours" }
+        unit:
+          de: Stunden
+          en: hours
         mistakes:
           - answer: 8
             message:
-              {
-                de: "8 Stunden braucht die Postkutsche. Gefragt ist die Eisenbahn: Rechne mit der Geschwindigkeit der Bahn.",
-                en: "8 hours is what the stagecoach needs. The question is about the train: use the speed of the train.",
-              }
+              de: "8 Stunden braucht die Postkutsche. Gefragt ist die Eisenbahn: Rechne mit der Geschwindigkeit der Bahn."
+              en: "8 hours is what the stagecoach needs. The question is about the train: use the speed of the train."
         explanation:
           de: 80 geteilt durch 40 ist 2. Die Postkutsche brauchte 8 Stunden, also viermal so lang.
           en: 80 divided by 40 is 2. The stagecoach needed 8 hours, four times as long.
   - type: section
     id: ausblick
-    title: { de: "Wie geht es weiter?", en: "What comes next?" }
+    title:
+      de: Wie geht es weiter?
+      en: What comes next?
     blocks:
       - type: text
         text:

@@ -1,24 +1,33 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: "Verstädterung", en: "Urbanisation" }
+title:
+  de: Verstädterung
+  en: Urbanisation
 description:
   de: Warum die Städte durch die Industrialisierung schnell wuchsen und wie Arbeiterfamilien dort wohnten.
   en: Why towns grew fast through industrialisation and how working families lived there.
-competencies: [verstaedterung]
+competencies:
+  - verstaedterung
 blocks:
   - type: section
     id: einstieg
-    title: { de: "Die Stadt wächst", en: "The town grows" }
+    title:
+      de: Die Stadt wächst
+      en: The town grows
     blocks:
       - type: text
         text:
-          de: |
-            Auf dieser Seite fragst du: **Warum wuchsen die Städte so schnell, und wie wohnten die Menschen dort?**
+          de: "Auf dieser Seite fragst du: **Warum wuchsen die Städte so schnell, und wie wohnten die Menschen dort?**
+
 
             Das Bild zeigt die Industriestadt der Familie Brandt, jetzt mit Wohnhäusern.
-          en: |
-            On this page you ask: **Why did the towns grow so fast, and how did people live there?**
+
+            "
+          en: "On this page you ask: **Why did the towns grow so fast, and how did people live there?**
+
 
             The picture shows the industrial town of the Brandt family, now with homes.
+
+            "
       - type: labelled-figure
         image: images/industriestadt-2.svg
         alt:
@@ -28,66 +37,126 @@ blocks:
           de: "Eigene Zeichnung: Die Industriestadt ist gewachsen. Die Arbeiter wohnen eng nahe bei Fabrik und Zeche."
           en: "Own drawing: the industrial town has grown. The workers live closely near the factory and the mine."
         labels:
-          - { marker: "1", x: 10, y: 41, text: { de: "Villa des Fabrikbesitzers", en: "Factory owner's villa" } }
-          - { marker: "2", x: 30, y: 68, text: { de: "Bahnhof", en: "Railway station" } }
-          - { marker: "3", x: 52, y: 62, text: { de: "Fabrik", en: "Factory" } }
-          - { marker: "4", x: 75, y: 52, text: { de: "Mietskasernen", en: "Tenement blocks" } }
-          - { marker: "5", x: 92, y: 55, text: { de: "Zeche", en: "Coal mine" } }
-        source: { de: "eigene Zeichnung", en: "own drawing" }
+          - marker: "1"
+            x: 10
+            y: 41
+            text:
+              de: Villa des Fabrikbesitzers
+              en: Factory owner's villa
+          - marker: "2"
+            x: 30
+            y: 68
+            text:
+              de: Bahnhof
+              en: Railway station
+          - marker: "3"
+            x: 52
+            y: 62
+            text:
+              de: Fabrik
+              en: Factory
+          - marker: "4"
+            x: 75
+            y: 52
+            text:
+              de: Mietskasernen
+              en: Tenement blocks
+          - marker: "5"
+            x: 92
+            y: 55
+            text:
+              de: Zeche
+              en: Coal mine
+        source:
+          de: eigene Zeichnung
+          en: own drawing
         licence: CC0-1.0
   - type: section
     id: erklaerung
-    title: { de: "Warum Städte wuchsen und wie man wohnte", en: "Why towns grew and how people lived" }
+    title:
+      de: Warum Städte wuchsen und wie man wohnte
+      en: Why towns grew and how people lived
     blocks:
       - type: text
         text:
-          de: |
-            **Verstädterung** heißt: Immer mehr Menschen leben in Städten. Zwei Gründe kamen zusammen. Auf dem Land wuchs die Bevölkerung, aber es gab nicht genug Land und Arbeit. In der Stadt suchten Fabriken und Bergwerke viele Arbeitskräfte. So zogen Familien wie die Brandts vom Dorf in die Stadt.
+          de:
+            "**Verstädterung** heißt: Immer mehr Menschen leben in Städten. Zwei Gründe kamen zusammen. Auf dem Land wuchs die Bevölkerung, aber es gab nicht genug Land und Arbeit. In der Stadt suchten Fabriken und Bergwerke viele Arbeitskräfte. So zogen Familien wie die Brandts vom Dorf in die Stadt.
+
 
             Gebaut wurde schnell und billig. Es entstanden **Mietskasernen**: hohe Häuser mit Hinterhöfen. Eine Familie hatte oft nur Stube und Küche. Viele nahmen noch einen **Schlafgänger** auf, der für Geld ein Bett mietete.
 
+
             **Anna Brandt** (erfunden): „Wir sind sechs in zwei Zimmern. Das Wasser holen wir im Hof, und das Klo teilen wir mit anderen.“
 
+
             **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich wohne oben auf dem Hügel. Dort ist die Luft besser als bei den Schornsteinen.“
-          en: |
-            **Urbanisation** means that more and more people live in towns. Two reasons came together. In the countryside the population grew, but there was not enough land and work. In the town factories and mines were looking for many workers. So families like the Brandts moved from the village to the town.
+
+            "
+          en:
+            "**Urbanisation** means that more and more people live in towns. Two reasons came together. In the countryside the population grew, but there was not enough land and work. In the town factories and mines were looking for many workers. So families like the Brandts moved from the village to the town.
+
 
             Building was fast and cheap. **Tenement blocks** appeared: tall houses with back courtyards. A family often had only a living room and a kitchen. Many also took in a **lodger** who rented a bed for money.
 
+
             **Anna Brandt** (invented): “There are six of us in two rooms. We fetch water in the yard and share the toilet with others.”
 
+
             **Heinrich Feldmann** (factory owner, invented): “I live up on the hill. The air is better there than by the chimneys.”
+
+            "
       - type: definition
-        term: { de: "Verstädterung", en: "Urbanisation" }
+        term:
+          de: Verstädterung
+          en: Urbanisation
         explanation:
           de: Der Vorgang, dass immer mehr Menschen in Städten leben und die Städte schnell wachsen.
           en: The process by which more and more people live in towns and towns grow fast.
       - type: definition
-        term: { de: "Mietskaserne", en: "Tenement block" }
+        term:
+          de: Mietskaserne
+          en: Tenement block
         explanation:
           de: Ein großes, billig gebautes Mietshaus mit vielen kleinen Wohnungen und Hinterhöfen.
           en: A large, cheaply built block of flats with many small homes and back courtyards.
       - type: definition
-        term: { de: "Schlafgänger", en: "Lodger" }
+        term:
+          de: Schlafgänger
+          en: Lodger
         explanation:
           de: Ein Mensch, der nur ein Bett für die Nacht mietet, oft in einer fremden Familienwohnung.
           en: A person who rents just a bed for the night, often in another family's home.
       - type: table
-        caption: { de: "Einwohner der Stadt Essen, gerundet", en: "Inhabitants of the town of Essen, rounded" }
+        caption:
+          de: Einwohner der Stadt Essen, gerundet
+          en: Inhabitants of the town of Essen, rounded
         header:
-          - { de: "Jahr", en: "Year" }
-          - { de: "Einwohner (rund)", en: "Inhabitants (about)" }
+          - de: Jahr
+            en: Year
+          - de: Einwohner (rund)
+            en: Inhabitants (about)
         rows:
-          - [{ de: "1800", en: "1800" }, { de: "4000", en: "4000" }]
-          - [{ de: "1850", en: "1850" }, { de: "9000", en: "9000" }]
-          - [{ de: "1900", en: "1900" }, { de: "119000", en: "119000" }]
+          - - de: "1800"
+              en: "1800"
+            - de: "4000"
+              en: "4000"
+          - - de: "1850"
+              en: "1850"
+            - de: "9000"
+              en: "9000"
+          - - de: "1900"
+              en: "1900"
+            - de: "119000"
+              en: "119000"
       - type: text
         text:
-          de: "Eine Statistik ist eine Darstellung von Zahlen. Die Zahlen oben sind gerundet. Im ganzen Deutschen Reich lebte 1871 etwa ein Drittel der Menschen in Städten, 1910 waren es etwa sechs von zehn."
-          en: "A statistic is a presentation of numbers. The numbers above are rounded. In the whole German Empire about a third of people lived in towns in 1871, and by 1910 it was about six in ten."
+          de: Eine Statistik ist eine Darstellung von Zahlen. Die Zahlen oben sind gerundet. Im ganzen Deutschen Reich lebte 1871 etwa ein Drittel der Menschen in Städten, 1910 waren es etwa sechs von zehn.
+          en: A statistic is a presentation of numbers. The numbers above are rounded. In the whole German Empire about a third of people lived in towns in 1871, and by 1910 it was about six in ten.
   - type: section
     id: uebung
-    title: { de: "Üben", en: "Practise" }
+    title:
+      de: Üben
+      en: Practise
     blocks:
       - type: number
         id: vs-essen
@@ -99,134 +168,158 @@ blocks:
         mistakes:
           - answer: 110000
             message:
-              {
-                de: "110000 ist der Unterschied der Einwohner. Gefragt ist das Vielfache: Vergleiche die beiden Zahlen.",
-                en: "110000 is the difference in inhabitants. The question is how many times: compare the two numbers.",
-              }
+              de: "110000 ist der Unterschied der Einwohner. Gefragt ist das Vielfache: Vergleiche die beiden Zahlen."
+              en: "110000 is the difference in inhabitants. The question is how many times: compare the two numbers."
         explanation:
           de: 119000 geteilt durch 9000 sind etwa 13. Die Stadt wurde in 50 Jahren rund dreizehnmal so groß.
           en: 119000 divided by 9000 is about 13. In 50 years the town became about thirteen times as big.
       - type: single-choice
         id: vs-gruende
         text:
-          de: Warum zogen so viele Menschen vom Land in die Städte?
-          en: Why did so many people move from the countryside to the towns?
+          de: Die Brandts ziehen um 1850 in die Stadt. Was war für Familien wie sie der wichtigste Grund?
+          en: The Brandts move to the town around 1850. What was the most important reason for families like them?
         options:
           - text:
-              { de: "Fabriken und Bergwerke boten Arbeit und Lohn.", en: "Factories and mines offered work and wages." }
+              de: Im Dorf reichte Land und Arbeit nicht mehr, in Fabriken und Bergwerken gab es Lohn.
+              en: In the village land and work no longer sufficed, factories and mines offered wages.
             correct: true
             info:
-              {
-                de: "Ja: Auf dem Land fehlten Land und Arbeit, in der Stadt gab es Stellen.",
-                en: "Yes: in the country land and work were lacking, in the town there were jobs.",
-              }
+              de: "Ja: Die Hoffnung auf Arbeit trieb die Menschen."
+              en: "Yes: the hope of work drove people."
           - text:
-              { de: "Der Staat zwang alle Landbewohner zum Umzug.", en: "The state forced all country people to move." }
+              de: Die Stadt bot größere Wohnungen als das Dorf und die Miete war geringer.
+              en: The town offered bigger homes than the village and the rent was lower.
             correct: false
             info:
-              {
-                de: "Nein: Die Menschen zogen freiwillig, weil sie Arbeit suchten.",
-                en: "No: people moved of their own free will, because they sought work.",
-              }
+              de: "Nein: Die Wohnungen waren eng und teuer im Verhältnis zum Lohn."
+              en: "No: the homes were cramped and dear for the wage."
           - text:
-              {
-                de: "In der Stadt waren die Wohnungen groß und billig.",
-                en: "In the town the homes were big and cheap.",
-              }
+              de: Der Staat hatte Landbewohnern Umzugsgeld gezahlt, damit sie Fabriken füllten.
+              en: The state had paid country people moving money so that they would fill the factories.
             correct: false
             info:
-              {
-                de: "Nein: Die Wohnungen waren klein und eng. Der Grund war die Arbeit.",
-                en: "No: the homes were small and cramped. The reason was work.",
-              }
+              de: "Nein: Die Menschen zogen aus eigener Not und Hoffnung."
+              en: "No: people moved from their own need and hope."
         explanation:
-          de: Die Hoffnung auf Arbeit trieb die Menschen. Auf dem Land reichte es oft nicht zum Leben.
-          en: The hope of work drove people. In the country it often was not enough to live on.
+          de: Auf dem Land fehlte oft Land und Arbeit. In der Stadt gab es Arbeit, aber auch enges Wohnen.
+          en: In the countryside land and work were often lacking. In the town there was work, but also cramped living.
       - type: matching
         id: vs-bild
         text:
           de: Welches Gebäude der Industriestadt gehört zu welcher Aufgabe?
           en: Which building of the industrial town belongs to which purpose?
         pairs:
-          - {
-              left: { de: "Zeche", en: "Coal mine" },
-              right: { de: "Hier wird Steinkohle gefördert", en: "Hard coal is mined here" },
-            }
-          - {
-              left: { de: "Fabrik", en: "Factory" },
-              right: { de: "Hier arbeiten Maschinen und Arbeiter", en: "Machines and workers work here" },
-            }
-          - {
-              left: { de: "Mietskaserne", en: "Tenement block" },
-              right: { de: "Hier wohnen viele Arbeiterfamilien eng", en: "Many working families live cramped here" },
-            }
-          - {
-              left: { de: "Villa", en: "Villa" },
-              right: { de: "Hier wohnt der Besitzer mit mehr Platz", en: "The owner lives here with more space" },
-            }
+          - left:
+              de: Zeche
+              en: Coal mine
+            right:
+              de: Hier wird Steinkohle gefördert
+              en: Hard coal is mined here
+          - left:
+              de: Fabrik
+              en: Factory
+            right:
+              de: Hier arbeiten Maschinen und Arbeiter
+              en: Machines and workers work here
+          - left:
+              de: Mietskaserne
+              en: Tenement block
+            right:
+              de: Hier wohnen viele Arbeiterfamilien eng
+              en: Many working families live cramped here
+          - left:
+              de: Villa
+              en: Villa
+            right:
+              de: Hier wohnt der Besitzer mit mehr Platz
+              en: The owner lives here with more space
         distractors:
-          - { de: "Hier lagert der Fürst seine Schätze", en: "The prince stores his treasure here" }
+          - de: Hier verkaufen Händler Waren an die Arbeiter
+            en: Traders sell goods to the workers here
         explanation:
           de: Die Stadt zeigt Arbeit, Wohnen und Unterschiede zwischen Arm und Reich auf engem Raum.
           en: The town shows work, living and the gap between poor and rich in a small space.
       - type: multiple-choice
         id: vs-wohnen
         text:
-          de: Was gehörte zum Wohnen einer Arbeiterfamilie in der Mietskaserne?
-          en: What was part of a working family's living in a tenement block?
+          de: Was gehörte zum Wohnen einer Arbeiterfamilie in einer Mietskaserne? Wähle alles, was zur Seite passt.
+          en: What was part of a working family's living in a tenement block? Choose everything that fits the page.
         options:
           - text:
-              {
-                de: "Oft nur Stube und Küche für die ganze Familie.",
-                en: "Often only a living room and kitchen for the whole family.",
-              }
+              de: Oft nur Stube und Küche für die ganze Familie.
+              en: Often only a living room and kitchen for the whole family.
             correct: true
             info:
-              {
-                de: "Ja: Eine Familie lebte meist auf sehr engem Raum.",
-                en: "Yes: a family usually lived in a very small space.",
-              }
+              de: "Ja: Meist lebte eine Familie auf sehr engem Raum."
+              en: "Yes: a family usually lived in a very small space."
           - text:
-              { de: "Ein Schlafgänger zahlte für ein Bett in der Wohnung.", en: "A lodger paid for a bed in the home." }
+              de: Ein Schlafgänger zahlte für ein Bett und brachte Geld in die Haushaltskasse.
+              en: A lodger paid for a bed and brought money into the household.
             correct: true
             info:
-              {
-                de: "Ja: Das Geld half bei der Miete, nahm aber noch mehr Platz.",
-                en: "Yes: the money helped with the rent, but took even more space.",
-              }
+              de: "Ja: Das half bei der Miete, nahm aber noch mehr Platz."
+              en: "Yes: it helped with the rent, but took even more room."
           - text:
-              {
-                de: "Ein eigenes Bad mit warmem Wasser in jeder Wohnung.",
-                en: "A private bathroom with hot water in every home.",
-              }
+              de: Wasser holte man im Hof, Toiletten teilten sich mehrere Familien.
+              en: Water was fetched in the yard, toilets were shared by several families.
+            correct: true
+            info:
+              de: "Ja: Das machte die Wohnungen ungesund."
+              en: "Yes: that made the homes unhealthy."
+          - text:
+              de: Jede Wohnung hatte ein eigenes Bad mit einer Wasserleitung.
+              en: Every home had its own bathroom with a water pipe.
             correct: false
             info:
-              {
-                de: "Nein: Wasser holte man oft im Hof, Toiletten teilten sich mehrere Familien.",
-                en: "No: water was often fetched in the yard, toilets were shared by several families.",
-              }
+              de: "Nein: Das gab es für Arbeiterfamilien meist nicht."
+              en: "No: working families mostly did not have that."
         explanation:
-          de: Wenig Platz, wenig Licht und gemeinsame Toiletten machten die Wohnungen ungesund.
-          en: Little room, little light and shared toilets made the homes unhealthy.
+          de: Wenig Platz, wenig Licht und gemeinsame Toiletten waren typisch.
+          en: Little room, little light and shared toilets were typical.
       - type: ordering
         id: vs-weg
         text:
-          de: "Wie kam eine Familie wie die Brandts in die Stadt? Bringe die Schritte in die richtige Reihenfolge."
-          en: "How did a family like the Brandts get to the town? Put the steps in order."
+          de: Wie kam eine Familie wie die Brandts in die Stadt? Bringe die Schritte in die richtige Reihenfolge.
+          en: How did a family like the Brandts get to the town? Put the steps in order.
         items:
-          - { de: "Auf dem Dorf reicht das Geld nicht mehr", en: "In the village the money is not enough any more" }
-          - { de: "Die Familie hört von Arbeit in der Fabrik", en: "The family hears of work in the factory" }
-          - { de: "Der Umzug mit der Bahn in die Stadt", en: "The move by train to the town" }
-          - { de: "Eine Wohnung im Hinterhof wird gemietet", en: "A flat in the back courtyard is rented" }
+          - de: Auf dem Dorf reicht das Geld nicht mehr
+            en: In the village the money is not enough any more
+          - de: Die Familie hört von Arbeit in der Fabrik
+            en: The family hears of work in the factory
+          - de: Der Umzug mit der Bahn in die Stadt
+            en: The move by train to the town
+          - de: Eine Wohnung im Hinterhof wird gemietet
+            en: A flat in the back courtyard is rented
         explanation:
           de: "Not auf dem Land, die Hoffnung auf Arbeit und dann der Umzug in eine enge Wohnung: Das erlebten viele."
           en: "Hardship in the countryside, hope of work and then a move into a cramped home: many experienced this."
-      - type: true-false
+      - type: single-choice
         id: vs-villa
         text:
-          de: "Arbeiterfamilien wohnten meist in Villen auf dem Hügel, nahe bei den Fabrikbesitzern."
-          en: "Working families mostly lived in villas on the hill, close to the factory owners."
-        answer: false
+          de: Was zeigt die Zeichnung der Industriestadt über das Leben von Arbeitern und Besitzern?
+          en: What does the drawing of the industrial town show about the life of workers and owners?
+        options:
+          - text:
+              de: Arbeiter wohnten eng nahe bei Fabrik und Zeche, der Besitzer auf einem Hügel abseits.
+              en: Workers lived cramped near the factory and mine, the owner on a hill apart.
+            correct: true
+            info:
+              de: "Ja: Wohnen zeigt hier den Unterschied zwischen Arm und Reich."
+              en: "Yes: living shows here the gap between poor and rich."
+          - text:
+              de: Arbeiter und Besitzer wohnten Tür an Tür in denselben Mietskasernen.
+              en: Workers and owners lived door to door in the same tenement blocks.
+            correct: false
+            info:
+              de: "Nein: Die Besitzer wohnten besser und mit mehr Platz."
+              en: "No: the owners lived better and with more room."
+          - text:
+              de: Die Arbeiter wohnten auf dem Hügel, weil dort die Luft besser war.
+              en: The workers lived on the hill because the air was better there.
+            correct: false
+            info:
+              de: "Nein: Auf dem Hügel stand die Villa des Besitzers."
+              en: "No: on the hill stood the owner's villa."
         explanation:
-          de: Arbeiter wohnten in engen Mietskasernen bei Fabrik und Zeche. Die Villen der Besitzer lagen oft abseits.
-          en: Workers lived in cramped tenement blocks near the factory and mine. The owners' villas often lay apart.
+          de: Die Stadt zeigt Arbeit und Wohnen und den Unterschied zwischen Arm und Reich.
+          en: The town shows work and living and the gap between poor and rich.

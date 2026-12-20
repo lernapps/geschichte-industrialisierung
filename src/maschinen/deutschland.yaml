@@ -1,24 +1,35 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: "Industrialisierung in Deutschland", en: "Industrialisation in Germany" }
+title:
+  de: Industrialisierung in Deutschland
+  en: Industrialisation in Germany
 description:
   de: "Wie Deutschland zum Industrieland wurde: Zollverein, Eisenbahn, Kohle und Stahl."
   en: "How Germany became an industrial country: the customs union, railways, coal and steel."
-competencies: [industrialisierung-deutschland]
+competencies:
+  - industrialisierung-deutschland
 blocks:
   - type: section
     id: einstieg
-    title: { de: "Deutschland holt auf", en: "Germany catches up" }
+    title:
+      de: Deutschland holt auf
+      en: Germany catches up
     blocks:
       - type: text
         text:
-          de: |
-            Hier fragst du: **Wie wurde Deutschland ein Industrieland?** Danach kannst du erklären, welche Rolle die Eisenbahn und der Zollverein spielten.
+          de:
+            "Hier fragst du: **Wie wurde Deutschland ein Industrieland?** Danach kannst du erklären, welche Rolle die Eisenbahn und der Zollverein spielten.
+
 
             Um 1800 gab es in Deutschland viele kleine Staaten, später waren es 39 im Deutschen Bund. An jeder Grenze mussten Händler **Zoll** zahlen. Das machte Waren teuer. Es fehlte auch **Kapital**, also Geld für Fabriken und Strecken, bis Banken es sammelten. England bildete dagegen einen einzigen Markt ohne Zollgrenzen im Inneren.
-          en: |
-            Here you ask: **How did Germany become an industrial country?** Afterwards you can explain what part the railway and the customs union played.
+
+            "
+          en:
+            "Here you ask: **How did Germany become an industrial country?** Afterwards you can explain what part the railway and the customs union played.
+
 
             Around 1800 Germany had many small states, later 39 in the German Confederation. At every border traders had to pay **customs duty**. That made goods expensive. Also **capital** was short, that is money for factories and lines, until banks gathered it. England, by contrast, was one single market without customs borders inside.
+
+            "
       - type: labelled-figure
         image: images/industriestadt-1.svg
         alt:
@@ -28,95 +39,181 @@ blocks:
           de: "Eigene Zeichnung: So beginnt die Industriestadt, in die die Familie Brandt später zieht. Auf den nächsten Seiten wächst sie."
           en: "Own drawing: this is how the industrial town begins into which the Brandt family later move. It grows on the next pages."
         labels:
-          - { marker: "1", x: 30, y: 68, text: { de: "Bahnhof", en: "Railway station" } }
-          - { marker: "2", x: 52, y: 62, text: { de: "Fabrik", en: "Factory" } }
-          - { marker: "3", x: 92, y: 55, text: { de: "Zeche (Kohlebergwerk)", en: "Coal mine" } }
-        source: { de: "eigene Zeichnung", en: "own drawing" }
+          - marker: "1"
+            x: 30
+            y: 68
+            text:
+              de: Bahnhof
+              en: Railway station
+          - marker: "2"
+            x: 52
+            y: 62
+            text:
+              de: Fabrik
+              en: Factory
+          - marker: "3"
+            x: 92
+            y: 55
+            text:
+              de: Zeche (Kohlebergwerk)
+              en: Coal mine
+        source:
+          de: eigene Zeichnung
+          en: own drawing
         licence: CC0-1.0
   - type: section
     id: erklaerung
-    title: { de: "Zollverein und Eisenbahn", en: "The customs union and the railway" }
+    title:
+      de: Zollverein und Eisenbahn
+      en: The customs union and the railway
     blocks:
       - type: text
         text:
-          de: |
-            Im Jahr 1834 gründeten Preußen und viele andere Staaten den **Zollverein**. Zwischen ihnen fielen die Zölle. Waren und Kohle konnten nun in einem großen Gebiet gehandelt werden.
+          de:
+            "Im Jahr 1834 gründeten Preußen und viele andere Staaten den **Zollverein**. Zwischen ihnen fielen die Zölle. Waren und Kohle konnten nun in einem großen Gebiet gehandelt werden.
+
 
             Die **Eisenbahn** machte daraus einen Aufschwung. 1835 fuhr die erste Strecke zwischen Nürnberg und Fürth. Für Schienen, Lokomotiven und Waggons brauchte man Eisen, später Stahl, und Kohle. So wuchsen Bergbau, Stahlwerke und Maschinenbau. Das Ruhrgebiet mit seiner Steinkohle wurde ein Zentrum. In Berlin baute Borsig Lokomotiven, in Essen stellte Krupp Stahl her.
-          en: |
-            In 1834 Prussia and many other states founded the **customs union** (Zollverein). Customs duties between them fell. Goods and coal could now be traded across a large area.
+
+            "
+          en:
+            "In 1834 Prussia and many other states founded the **customs union** (Zollverein). Customs duties between them fell. Goods and coal could now be traded across a large area.
+
 
             The **railway** made this a boom. In 1835 the first line ran between Nuremberg and Fürth. Rails, locomotives and wagons needed iron, later steel, and coal. So mining, steelworks and engineering grew. The Ruhr area with its hard coal became a centre. In Berlin Borsig built locomotives, in Essen Krupp made steel.
+
+            "
       - type: definition
-        term: { de: "Zollverein", en: "Customs union" }
+        term:
+          de: Zollverein
+          en: Customs union
         explanation:
           de: Ein Zusammenschluss von Staaten, zwischen denen keine Zölle mehr gezahlt werden. Der deutsche Zollverein entstand 1834.
           en: A union of states with no customs duties between them. The German customs union began in 1834.
       - type: vue-component
         component: KarteAnzeige
         props:
-          grundkarte: { data: europa-grundkarte }
-          gebiete: { data: eisenbahn-gebiete }
-          orte: { data: eisenbahn-orte }
+          grundkarte:
+            data: europa-grundkarte
+          gebiete:
+            data: eisenbahn-gebiete
+          orte:
+            data: eisenbahn-orte
           start: s1835
           staende:
             - id: s1835
-              name: { de: "1835", en: "1835" }
-              gebiete: [netz-1835]
-              orte: [nuernberg]
-              satz:
-                {
-                  de: "1835: Die erste Strecke verbindet Nürnberg und Fürth.",
-                  en: "1835: the first line joins Nuremberg and Fürth.",
-                }
-              ausschnitt: { west: 5.5, ost: 18, sued: 47.3, nord: 54.6 }
-            - id: s1840
-              name: { de: "1840", en: "1840" }
-              gebiete: [netz-1835, netz-1840]
-              orte: [nuernberg, berlin, leipzig, dresden, muenchen]
-              satz:
-                {
-                  de: "1840: dazu Leipzig–Dresden, Berlin–Potsdam, München–Augsburg und weitere kurze Strecken.",
-                  en: "1840: added are Leipzig–Dresden, Berlin–Potsdam, Munich–Augsburg and further short lines.",
-                }
-              ausschnitt: { west: 5.5, ost: 18, sued: 47.3, nord: 54.6 }
-            - id: s1850
-              name: { de: "1850", en: "1850" }
-              gebiete: [netz-1835, netz-1840, netz-1850]
-              orte: [nuernberg, berlin, leipzig, dresden, muenchen, hamburg, koeln, breslau]
-              satz:
-                {
-                  de: "1850: dazu Strecken nach Hamburg, Breslau, Köln und ins Ruhrgebiet.",
-                  en: "1850: added are lines to Hamburg, Breslau, Cologne and into the Ruhr area.",
-                }
-              ausschnitt: { west: 5.5, ost: 18, sued: 47.3, nord: 54.6 }
-            - id: s1870
-              name: { de: "1870", en: "1870" }
-              gebiete: [netz-1835, netz-1840, netz-1850, netz-1870]
+              name:
+                de: "1835"
+                en: "1835"
+              gebiete:
+                - netz-1835
               orte:
-                [nuernberg, berlin, leipzig, dresden, muenchen, hamburg, koeln, essen, breslau, frankfurt, stuttgart]
+                - nuernberg
               satz:
-                {
-                  de: "1870: dazu Hauptstrecken nach Frankfurt, Stuttgart und Süddeutschland. Die großen Städte sind verbunden.",
-                  en: "1870: added are main lines to Frankfurt, Stuttgart and southern Germany. The big towns are joined.",
-                }
-              ausschnitt: { west: 5.5, ost: 18, sued: 47.3, nord: 54.6 }
+                de: "1835: Die erste Strecke verbindet Nürnberg und Fürth."
+                en: "1835: the first line joins Nuremberg and Fürth."
+              ausschnitt:
+                west: 5.5
+                ost: 18
+                sued: 47.3
+                nord: 54.6
+            - id: s1840
+              name:
+                de: "1840"
+                en: "1840"
+              gebiete:
+                - netz-1835
+                - netz-1840
+              orte:
+                - nuernberg
+                - berlin
+                - leipzig
+                - dresden
+                - muenchen
+              satz:
+                de: "1840: dazu Leipzig–Dresden, Berlin–Potsdam, München–Augsburg und weitere kurze Strecken."
+                en: "1840: added are Leipzig–Dresden, Berlin–Potsdam, Munich–Augsburg and further short lines."
+              ausschnitt:
+                west: 5.5
+                ost: 18
+                sued: 47.3
+                nord: 54.6
+            - id: s1850
+              name:
+                de: "1850"
+                en: "1850"
+              gebiete:
+                - netz-1835
+                - netz-1840
+                - netz-1850
+              orte:
+                - nuernberg
+                - berlin
+                - leipzig
+                - dresden
+                - muenchen
+                - hamburg
+                - koeln
+                - breslau
+              satz:
+                de: "1850: dazu Strecken nach Hamburg, Breslau, Köln und ins Ruhrgebiet."
+                en: "1850: added are lines to Hamburg, Breslau, Cologne and into the Ruhr area."
+              ausschnitt:
+                west: 5.5
+                ost: 18
+                sued: 47.3
+                nord: 54.6
+            - id: s1870
+              name:
+                de: "1870"
+                en: "1870"
+              gebiete:
+                - netz-1835
+                - netz-1840
+                - netz-1850
+                - netz-1870
+              orte:
+                - nuernberg
+                - berlin
+                - leipzig
+                - dresden
+                - muenchen
+                - hamburg
+                - koeln
+                - essen
+                - breslau
+                - frankfurt
+                - stuttgart
+              satz:
+                de: "1870: dazu Hauptstrecken nach Frankfurt, Stuttgart und Süddeutschland. Die großen Städte sind verbunden."
+                en: "1870: added are main lines to Frankfurt, Stuttgart and southern Germany. The big towns are joined."
+              ausschnitt:
+                west: 5.5
+                ost: 18
+                sued: 47.3
+                nord: 54.6
           texte:
-            staende: { de: "Jahr der Karte", en: "Year of the map" }
-            gebiete: { de: "Strecken:", en: "Lines:" }
-            orte: { de: "Orte:", en: "Places:" }
-            neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            staende:
+              de: Jahr der Karte
+              en: Year of the map
+            gebiete:
+              de: "Strecken:"
+              en: "Lines:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
             schmal:
-              {
-                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
-                en: "The letters are in the map, the names in the list.",
-              }
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
             karte:
-              {
-                de: "Karte des Eisenbahnnetzes in Deutschland, stark vereinfacht.",
-                en: "Map of the railway network in Germany, greatly simplified.",
-              }
+              de: Karte des Eisenbahnnetzes in Deutschland, stark vereinfacht.
+              en: Map of the railway network in Germany, greatly simplified.
         nojs:
           de: "Karte des Eisenbahnnetzes in Deutschland, stark vereinfacht: 1835 Nürnberg–Fürth. 1840 dazu Leipzig–Dresden, Berlin–Potsdam und München–Augsburg. 1850 dazu Strecken nach Hamburg, Breslau, Köln und ins Ruhrgebiet. 1870 dazu Hauptstrecken nach Frankfurt, Stuttgart und in den Süden."
           en: "Map of the railway network in Germany, greatly simplified: 1835 Nuremberg–Fürth. 1840 added Leipzig–Dresden, Berlin–Potsdam and Munich–Augsburg. 1850 added lines to Hamburg, Breslau, Cologne and through the Ruhr area. 1870 added main lines to Frankfurt, Stuttgart and the south."
@@ -126,60 +223,66 @@ blocks:
           en: "The map is our own **presentation**: lines are drawn as straight links between towns, not as the real route. The table shows rounded lengths of the network."
       - type: table
         caption:
-          {
-            de: "Länge des Eisenbahnnetzes in Deutschland, gerundet",
-            en: "Length of the railway network in Germany, rounded",
-          }
+          de: Länge des Eisenbahnnetzes in Deutschland, gerundet
+          en: Length of the railway network in Germany, rounded
         header:
-          - { de: "Jahr", en: "Year" }
-          - { de: "Länge in Kilometern (rund)", en: "Length in kilometres (about)" }
+          - de: Jahr
+            en: Year
+          - de: Länge in Kilometern (rund)
+            en: Length in kilometres (about)
         rows:
-          - [{ de: "1835", en: "1835" }, { de: "6", en: "6" }]
-          - [{ de: "1840", en: "1840" }, { de: "470", en: "470" }]
-          - [{ de: "1850", en: "1850" }, { de: "5800", en: "5800" }]
-          - [{ de: "1870", en: "1870" }, { de: "18600", en: "18600" }]
+          - - de: "1835"
+              en: "1835"
+            - de: "6"
+              en: "6"
+          - - de: "1840"
+              en: "1840"
+            - de: "470"
+              en: "470"
+          - - de: "1850"
+              en: "1850"
+            - de: "5800"
+              en: "5800"
+          - - de: "1870"
+              en: "1870"
+            - de: "18600"
+              en: "18600"
   - type: section
     id: uebung
-    title: { de: "Üben", en: "Practise" }
+    title:
+      de: Üben
+      en: Practise
     blocks:
       - type: single-choice
         id: de-zollverein
         text:
-          de: Was änderte der Zollverein von 1834 für Händler und Fabriken?
-          en: What did the customs union of 1834 change for traders and factories?
+          de: Was änderte der Zollverein von 1834 für einen Fabrikanten, der Stoffe in mehreren deutschen Staaten verkaufen wollte?
+          en: What did the customs union of 1834 change for a factory owner who wanted to sell cloth in several German states?
         options:
           - text:
-              {
-                de: "Zwischen den Mitgliedsstaaten fielen die Zölle, Waren wurden billiger.",
-                en: "Between the member states customs duties fell, so goods became cheaper.",
-              }
+              de: Zwischen den Mitgliedsstaaten fielen die Zölle, sein Markt wurde größer.
+              en: Between the member states duties fell, so his market grew larger.
             correct: true
             info:
-              {
-                de: "Ja: Ein großer Markt ohne Zollgrenzen half den Fabriken beim Verkaufen.",
-                en: "Yes: one big market without customs borders helped factories to sell.",
-              }
+              de: "Ja: Ein großes Gebiet ohne Zollgrenzen half beim Verkaufen."
+              en: "Yes: one large area without customs borders helped selling."
           - text:
-              {
-                de: "Alle Staaten bekamen eine gemeinsame Regierung und einen König.",
-                en: "All states got a common government and one king.",
-              }
+              de: Die Staaten hatten nun einen gemeinsamen Herrscher, der die Preise festlegte.
+              en: The states now had a common ruler who fixed the prices.
             correct: false
             info:
-              {
-                de: "Nein: Die Staaten blieben selbständig. Nur der Handel wurde vereinheitlicht.",
-                en: "No: the states stayed independent. Only trade was made common.",
-              }
-          - text: { de: "Der Handel mit England wurde ganz verboten.", en: "Trade with England was banned completely." }
+              de: "Nein: Die Staaten blieben selbständig. Nur die Zölle wurden vereinheitlicht."
+              en: "No: the states stayed independent. Only the duties were made common."
+          - text:
+              de: Zölle gab es weiter, aber nur noch für Waren aus Preußen.
+              en: Duties remained, but only on goods from Prussia.
             correct: false
             info:
-              {
-                de: "Nein: Es ging um den Handel zwischen den deutschen Staaten, nicht um ein Verbot.",
-                en: "No: it was about trade between the German states, not a ban.",
-              }
+              de: "Nein: Innerhalb des Vereins fielen die Zölle für alle Mitglieder."
+              en: "No: inside the union the duties fell for all members."
         explanation:
-          de: Der Zollverein war ein Wirtschaftsbund, kein neuer Staat.
-          en: The customs union was an economic union, not a new state.
+          de: Der Zollverein war ein Wirtschaftsbund, kein neuer Staat. Er half, löste aber nicht alle Probleme.
+          en: The customs union was an economic union, not a new state. It helped, but did not solve every problem.
       - type: number
         id: de-netz
         text:
@@ -187,14 +290,14 @@ blocks:
           en: "Read the table: about how many kilometres of rails were added from 1850 to 1870?"
         answer: 12800
         tolerance: 300
-        unit: { de: "Kilometer", en: "kilometres" }
+        unit:
+          de: Kilometer
+          en: kilometres
         mistakes:
           - answer: 18600
             message:
-              {
-                de: "18600 km war das ganze Netz 1870. Gefragt ist, was seit 1850 dazukam: Es zählt nur, was neu dazukam.",
-                en: "18600 km was the whole network in 1870. The question is what was added since 1850: only what was newly added counts.",
-              }
+              de: "18600 km war das ganze Netz 1870. Gefragt ist, was seit 1850 dazukam: Es zählt nur, was neu dazukam."
+              en: "18600 km was the whole network in 1870. The question is what was added since 1850: only what was newly added counts."
         explanation:
           de: 18600 minus 5800 sind rund 12800 Kilometer. In 20 Jahren entstand mehr als doppelt so viel Netz wie vorher.
           en: 18600 minus 5800 is about 12800 kilometres. In 20 years more than twice as much network appeared as before.
@@ -204,77 +307,108 @@ blocks:
           de: Ordne zu, was die Eisenbahn für die Industrie bedeutete.
           en: Match what the railway meant for industry.
         pairs:
-          - {
-              left: { de: "Schienen bauen", en: "Building rails" },
-              right: { de: "viel Eisen und Stahl nötig", en: "much iron and steel needed" },
-            }
-          - {
-              left: { de: "Dampflokomotiven", en: "Steam locomotives" },
-              right: { de: "viel Steinkohle nötig", en: "much hard coal needed" },
-            }
-          - {
-              left: { de: "Neue Strecken", en: "New lines" },
-              right: { de: "Waren kamen schneller zu Käufern", en: "Goods reached buyers faster" },
-            }
-          - {
-              left: { de: "Borsig in Berlin", en: "Borsig in Berlin" },
-              right: { de: "baute Lokomotiven", en: "built locomotives" },
-            }
+          - left:
+              de: Schienen bauen
+              en: Building rails
+            right:
+              de: viel Eisen und Stahl nötig
+              en: much iron and steel needed
+          - left:
+              de: Dampflokomotiven
+              en: Steam locomotives
+            right:
+              de: viel Steinkohle nötig
+              en: much hard coal needed
+          - left:
+              de: Neue Strecken
+              en: New lines
+            right:
+              de: Waren kamen schneller zu Käufern
+              en: Goods reached buyers faster
+          - left:
+              de: Borsig in Berlin
+              en: Borsig in Berlin
+            right:
+              de: baute Lokomotiven
+              en: built locomotives
         distractors:
-          - { de: "ersetzte die Fabriken", en: "replaced the factories" }
+          - de: baute die Dampfmaschinen
+            en: built the steam engines
         explanation:
           de: Die Eisenbahn war Kunde und Transportmittel zugleich. Sie trieb Bergbau, Stahl und Maschinenbau an.
           en: The railway was both customer and means of transport. It drove mining, steel and engineering.
       - type: multiple-choice
         id: de-holte-auf
         text:
-          de: Warum kam die Industrialisierung in Deutschland später in Gang als in England?
-          en: Why did industrialisation start later in Germany than in England?
+          de: Warum kam die Industrialisierung in Deutschland später in Gang als in England? Wähle die Gründe, die zur Seite passen.
+          en: Why did industrialisation start later in Germany than in England? Choose the reasons that fit the page.
         options:
           - text:
-              {
-                de: "Viele kleine Staaten mit Zollgrenzen hemmten den Handel.",
-                en: "Many small states with customs borders held back trade.",
-              }
+              de: Viele kleine Staaten mit Zollgrenzen hemmten den Handel.
+              en: Many small states with customs borders held back trade.
             correct: true
             info:
-              {
-                de: "Ja: Erst der Zollverein schuf ab 1834 einen größeren Markt.",
-                en: "Yes: only the customs union created a larger market from 1834.",
-              }
-          - text: { de: "Es gab in Deutschland keine Steinkohle.", en: "There was no hard coal in Germany." }
+              de: "Ja: Erst der Zollverein schuf ab 1834 einen größeren Markt."
+              en: "Yes: only the customs union created a larger market from 1834."
+          - text:
+              de: Es fehlte zunächst Kapital für Fabriken und Strecken.
+              en: At first capital for factories and lines was lacking.
+            correct: true
+            info:
+              de: "Ja: Geld fehlte, bis Banken und Aktiengesellschaften es sammelten."
+              en: "Yes: money was short until banks and joint-stock companies gathered it."
+          - text:
+              de: Die Steinkohle im Ruhrgebiet war noch nicht erschlossen.
+              en: The hard coal of the Ruhr area was not yet opened up.
+            correct: true
+            info:
+              de: "Ja: Sie wurde erst mit Bergbau und Bahn im Lauf des Jahrhunderts wichtig."
+              en: "Yes: it became important only with mining and railway during the century."
+          - text:
+              de: Deutschland hatte keine Kolonien und konnte darum keine Waren verkaufen.
+              en: Germany had no colonies and so could not sell any goods.
             correct: false
             info:
-              {
-                de: "Nein: Das Ruhrgebiet hat viel Steinkohle. Sie wurde später wichtig.",
-                en: "No: the Ruhr area has much hard coal. It became important later.",
-              }
-          - text:
-              {
-                de: "Es fehlte zunächst Kapital für Fabriken und Strecken.",
-                en: "At first there was a lack of capital for factories and lines.",
-              }
-            correct: true
-            info:
-              {
-                de: "Ja: Geld fehlte, bis Banken und Aktiengesellschaften Geld sammelten.",
-                en: "Yes: money was short until banks and joint-stock companies gathered it.",
-              }
+              de: "Nein: Gehandelt wurde auch ohne Kolonien, vor allem innerhalb Europas."
+              en: "No: trade also went on without colonies, mostly within Europe."
         explanation:
-          de: Zollgrenzen und wenig Kapital bremsten Deutschland. Eisenbahn und Zollverein halfen beim Aufholen.
-          en: Customs borders and little capital slowed Germany. Railway and customs union helped it catch up.
-      - type: true-false
+          de: Zollgrenzen, wenig Kapital und noch ungenutzte Kohle bremsten Deutschland. Eisenbahn und Zollverein halfen beim Aufholen.
+          en: Customs borders, little capital and coal not yet used held Germany back. Railway and customs union helped it catch up.
+      - type: single-choice
         id: de-ruhr
         text:
-          de: "Der Bau der Eisenbahn ließ den Bedarf an Kohle und Stahl wachsen."
-          en: "Building the railway made the need for coal and steel grow."
-        answer: true
+          de: Warum ließ der Bau der Eisenbahn die Nachfrage nach Kohle und Eisen wachsen?
+          en: Why did building the railway make the demand for coal and iron grow?
+        options:
+          - text:
+              de: Schienen, Lokomotiven und Wagen bestanden aus Eisen, und die Loks fuhren mit Kohle.
+              en: Rails, locomotives and wagons were made of iron, and the locomotives ran on coal.
+            correct: true
+            info:
+              de: "Ja: Die Bahn war Großkunde für Bergbau und Eisenindustrie."
+              en: "Yes: the railway was a major customer for mining and the iron industry."
+          - text:
+              de: Die Bahn machte die Straßen überflüssig, darum wurde mehr Eisen für Brücken gebraucht.
+              en: The railway made roads unnecessary, so more iron was needed for bridges.
+            correct: false
+            info:
+              de: "Nein: Straßen blieben wichtig. Der Grund liegt im Bau der Bahn selbst."
+              en: "No: roads stayed important. The reason lies in building the railway itself."
+          - text:
+              de: Wegen der Zölle musste Eisen aus England eingeführt werden, das mit Kohle bezahlt wurde.
+              en: Because of duties iron had to be imported from England and paid for with coal.
+            correct: false
+            info:
+              de: "Nein: Deutsche Werke lieferten zunehmend selbst, auch durch den Zollverein."
+              en: "No: German works increasingly delivered themselves, also thanks to the customs union."
         explanation:
-          de: Schienen, Lokomotiven und Waggons bestanden aus Eisen, später aus Stahl, und die Lokomotiven fuhren mit Kohle.
-          en: Rails, locomotives and wagons were made of iron, later of steel, and the locomotives ran on coal.
+          de: Schienen, Lokomotiven und Waggons brauchten Eisen und Kohle. So trieb die Bahn Bergbau und Industrie an.
+          en: Rails, locomotives and wagons needed iron and coal. So the railway drove mining and industry.
   - type: section
     id: rueckblick
-    title: { de: "Rückblick auf das Kapitel", en: "Looking back at the chapter" }
+    title:
+      de: Rückblick auf das Kapitel
+      en: Looking back at the chapter
     blocks:
       - type: text
         text:
@@ -287,38 +421,26 @@ blocks:
           en: Which statement sums up the chapter best?
         options:
           - text:
-              {
-                de: "Dampfmaschine, Kohle und Eisenbahn trieben sich gegenseitig an und machten Fabriken möglich.",
-                en: "Steam engine, coal and railway drove each other on and made factories possible.",
-              }
+              de: Dampfmaschine, Kohle und Eisenbahn trieben sich gegenseitig an und machten Fabriken möglich.
+              en: Steam engine, coal and railway drove each other on and made factories possible.
             correct: true
             info:
-              {
-                de: "Ja: Alles hing zusammen, Maschine, Brennstoff und Verkehr.",
-                en: "Yes: it all hung together, machine, fuel and transport.",
-              }
+              de: "Ja: Maschine, Brennstoff und Verkehr hingen zusammen."
+              en: "Yes: machine, fuel and transport hung together."
           - text:
-              {
-                de: "Die Industrialisierung hing allein von einer Erfindung ab, der Dampfmaschine.",
-                en: "Industrialisation depended on one single invention, the steam engine.",
-              }
+              de: Die Dampfmaschine war die entscheidende Erfindung, die anderen Dinge folgten nur.
+              en: The steam engine was the decisive invention, the other things only followed.
             correct: false
             info:
-              {
-                de: "Nein: Die Dampfmaschine war wichtig, aber erst mit Kohle, Eisenbahn und Geld wurde sie wirksam.",
-                en: "No: the steam engine was important, but only with coal, railway and money did it take effect.",
-              }
+              de: "Nein: Ohne Kohle, Eisenbahn und Geld wäre sie kaum wirksam geworden."
+              en: "No: without coal, railway and money it would hardly have taken effect."
           - text:
-              {
-                de: "Die Industrialisierung begann in ganz Europa zur gleichen Zeit.",
-                en: "Industrialisation began everywhere in Europe at the same time.",
-              }
+              de: Deutschland begann zuerst mit der Industrialisierung, England folgte später.
+              en: Germany began industrialisation first, England followed later.
             correct: false
             info:
-              {
-                de: "Nein: Sie begann in England und kam später nach Deutschland.",
-                en: "No: it began in England and came later to Germany.",
-              }
+              de: "Nein: Sie begann in England und kam später nach Deutschland."
+              en: "No: it began in England and came to Germany later."
         explanation:
-          de: Die Industrialisierung war ein Zusammenspiel vieler Dinge, nicht das Werk einer einzigen Erfindung.
-          en: Industrialisation was an interplay of many things, not the work of a single invention.
+          de: Die Industrialisierung war ein Zusammenspiel vieler Dinge.
+          en: Industrialisation was an interplay of many things.

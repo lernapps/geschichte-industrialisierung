@@ -1,130 +1,161 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: "Sozialismus und Kommunismus", en: "Socialism and communism" }
+title:
+  de: Sozialismus und Kommunismus
+  en: Socialism and communism
 description:
   de: Was Marx und Engels im Kommunistischen Manifest forderten und was Sozialismus und Kommunismus bedeuten.
   en: What Marx and Engels demanded in the Communist Manifesto and what socialism and communism mean.
-competencies: [sozialismus-und-kommunismus]
+competencies:
+  - sozialismus-und-kommunismus
 blocks:
   - type: section
     id: einstieg
-    title: { de: "Eine ganz andere Antwort", en: "A completely different answer" }
+    title:
+      de: Eine ganz andere Antwort
+      en: A completely different answer
     blocks:
       - type: text
         text:
-          de: |
-            Manche Menschen wollten nicht nur helfen, sondern die ganze Ordnung ändern. Hier fragst du: **Was forderten Marx und Engels, und was bedeuten Sozialismus und Kommunismus?**
+          de:
+            "Manche Menschen wollten nicht nur helfen, sondern die ganze Ordnung ändern. Hier fragst du: **Was forderten Marx und Engels, und was bedeuten Sozialismus und Kommunismus?**
+
 
             **Wilhelm Brandt** (Arbeiter, erfunden): „Im Verein hat einer ein Heft vorgelesen. Darin steht: Die Fabriken sollen allen gehören, nicht einem einzigen Besitzer.“
-          en: |
-            Some people wanted not only to help but to change the whole order. Here you ask: **What did Marx and Engels demand, and what do socialism and communism mean?**
+
+            "
+          en:
+            "Some people wanted not only to help but to change the whole order. Here you ask: **What did Marx and Engels demand, and what do socialism and communism mean?**
+
 
             **Wilhelm Brandt** (worker, invented): “At the club someone read out a pamphlet. It says: the factories should belong to everyone, not to a single owner.”
+
+            "
   - type: section
     id: quelle
-    title: { de: "Das Manifest lesen", en: "Reading the Manifesto" }
+    title:
+      de: Das Manifest lesen
+      en: Reading the Manifesto
     blocks:
       - type: text
         text:
-          de: "1848 schrieben **Karl Marx** und **Friedrich Engels** das **Kommunistische Manifest**. Es ist ein Programm, das Arbeiter zum gemeinsamen Handeln aufruft. Das Original von 1848 ist gemeinfrei. Die zwei Sätze stehen hier im Wortlaut der deutschen Ausgabe."
-          en: "In 1848 **Karl Marx** and **Friedrich Engels** wrote the **Communist Manifesto**. It is a programme that calls workers to act together. The original of 1848 is in the public domain. The two sentences stand here in the wording of the German edition, with an English rendering of my own."
+          de: 1848 schrieben **Karl Marx** und **Friedrich Engels** das **Kommunistische Manifest**. Es ist ein Programm, das Arbeiter zum gemeinsamen Handeln aufruft. Das Original von 1848 ist gemeinfrei. Die zwei Sätze stehen hier im Wortlaut der deutschen Ausgabe.
+          en: In 1848 **Karl Marx** and **Friedrich Engels** wrote the **Communist Manifesto**. It is a programme that calls workers to act together. The original of 1848 is in the public domain. The two sentences stand here in the wording of the German edition, with an English rendering of my own.
       - type: quote
         text:
-          de: "Die Geschichte aller bisherigen Gesellschaft ist die Geschichte von Klassenkämpfen."
-          en: "The history of all society up to now is the history of class struggles."
+          de: Die Geschichte aller bisherigen Gesellschaft ist die Geschichte von Klassenkämpfen.
+          en: The history of all society up to now is the history of class struggles.
         origin:
-          author: { de: "Karl Marx und Friedrich Engels", en: "Karl Marx and Friedrich Engels" }
-          work: { de: "Manifest der Kommunistischen Partei", en: "Manifesto of the Communist Party" }
+          author:
+            de: Karl Marx und Friedrich Engels
+            en: Karl Marx and Friedrich Engels
+          work:
+            de: Manifest der Kommunistischen Partei
+            en: Manifesto of the Communist Party
           year: 1848
         source:
-          {
-            de: "Manifest der Kommunistischen Partei, 1848 (deutscher Text, gemeinfrei); englische Fassung eigene Übersetzung",
-            en: "Manifesto of the Communist Party, 1848 (German text, public domain); English version own translation",
-          }
+          de: Manifest der Kommunistischen Partei, 1848 (deutscher Text, gemeinfrei); englische Fassung eigene Übersetzung
+          en: Manifesto of the Communist Party, 1848 (German text, public domain); English version own translation
         licence: CC0-1.0
       - type: quote
         text:
-          de: "Proletarier aller Länder, vereinigt euch!"
-          en: "Workers of all countries, unite!"
+          de: Proletarier aller Länder, vereinigt euch!
+          en: Workers of all countries, unite!
         origin:
-          author: { de: "Karl Marx und Friedrich Engels", en: "Karl Marx and Friedrich Engels" }
-          work: { de: "Manifest der Kommunistischen Partei", en: "Manifesto of the Communist Party" }
+          author:
+            de: Karl Marx und Friedrich Engels
+            en: Karl Marx and Friedrich Engels
+          work:
+            de: Manifest der Kommunistischen Partei
+            en: Manifesto of the Communist Party
           year: 1848
         source:
-          {
-            de: "Manifest der Kommunistischen Partei, 1848 (deutscher Text, gemeinfrei); englische Fassung eigene Übersetzung",
-            en: "Manifesto of the Communist Party, 1848 (German text, public domain); English version own translation",
-          }
+          de: Manifest der Kommunistischen Partei, 1848 (deutscher Text, gemeinfrei); englische Fassung eigene Übersetzung
+          en: Manifesto of the Communist Party, 1848 (German text, public domain); English version own translation
         licence: CC0-1.0
       - type: table
-        caption: { de: "Quellenkärtchen zum Manifest", en: "Source card for the Manifesto" }
+        caption:
+          de: Quellenkärtchen zum Manifest
+          en: Source card for the Manifesto
         rowHeaders: true
         rows:
-          - [
-              { de: "Was?", en: "What?" },
-              {
-                de: "Ein Programm (Flugschrift), das Ziele der Arbeiter beschreibt",
-                en: "A programme (pamphlet) that describes the aims of the workers",
-              },
-            ]
-          - [{ de: "Wer?", en: "Who?" }, { de: "Karl Marx und Friedrich Engels", en: "Karl Marx and Friedrich Engels" }]
-          - [{ de: "Wann?", en: "When?" }, { de: "1848", en: "1848" }]
-          - [
-              { de: "Für wen?", en: "For whom?" },
-              {
-                de: "Den Bund der Kommunisten und die Arbeiter in vielen Ländern",
-                en: "The League of Communists and the workers in many countries",
-              },
-            ]
-          - [
-              { de: "Warum?", en: "Why?" },
-              {
-                de: "Die Autoren wollten ihre Sicht erklären und Arbeiter zum Handeln bewegen.",
-                en: "The authors wanted to explain their view and move workers to act.",
-              },
-            ]
-          - [
-              { de: "Überrest oder Tradition?", en: "Remnant or tradition?" },
-              {
-                de: "Überrest: der Text stammt aus der Zeit selbst, ist aber parteiisch.",
-                en: "Remnant: the text comes from the time itself, but it takes sides.",
-              },
-            ]
+          - - de: Was?
+              en: What?
+            - de: Ein Programm (Flugschrift), das Ziele der Arbeiter beschreibt
+              en: A programme (pamphlet) that describes the aims of the workers
+          - - de: Wer?
+              en: Who?
+            - de: Karl Marx und Friedrich Engels
+              en: Karl Marx and Friedrich Engels
+          - - de: Wann?
+              en: When?
+            - de: "1848"
+              en: "1848"
+          - - de: Für wen?
+              en: For whom?
+            - de: Den Bund der Kommunisten und die Arbeiter in vielen Ländern
+              en: The League of Communists and the workers in many countries
+          - - de: Warum?
+              en: Why?
+            - de: Die Autoren wollten ihre Sicht erklären und Arbeiter zum Handeln bewegen.
+              en: The authors wanted to explain their view and move workers to act.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Überrest: der Text stammt aus der Zeit selbst, ist aber parteiisch."
+              en: "Remnant: the text comes from the time itself, but it takes sides."
   - type: section
     id: erklaerung
-    title: { de: "Die Ideen", en: "The ideas" }
+    title:
+      de: Die Ideen
+      en: The ideas
     blocks:
       - type: text
         text:
-          de: |
-            Marx und Engels sahen zwei **Klassen**: die Besitzer der Fabriken, die **Bourgeoisie**, und die Arbeiter, das **Proletariat**. Die Arbeiter besitzen nur ihre Arbeitskraft. Die Besitzer verdienen an der Arbeit der anderen. Das nannten sie Ausbeutung.
+          de:
+            "Marx und Engels sahen zwei **Klassen**: die Besitzer der Fabriken, die **Bourgeoisie**, und die Arbeiter, das **Proletariat**. Die Arbeiter besitzen nur ihre Arbeitskraft. Die Besitzer verdienen an der Arbeit der anderen. Das nannten sie Ausbeutung.
+
 
             Ihr Ziel war, dass die Arbeiter die Macht übernehmen und die **Produktionsmittel**, also Fabriken und Maschinen, allen gehören. Am Ende sollte eine Gesellschaft ohne Klassen stehen. Das nannten sie **Kommunismus**.
 
+
             **Sozialismus** nennt man die Idee einer gerechteren Ordnung, in der Fabriken der Gemeinschaft gehören oder gelenkt werden. Marx und Engels hielten dafür eine Revolution für nötig. Andere Sozialisten wollten es durch Reformen (schrittweise Änderungen) und Wahlen erreichen. Eine Revolution ist ein gewaltsamer Umsturz der Ordnung.
-          en: |
-            Marx and Engels saw two **classes**: the owners of the factories, the **bourgeoisie**, and the workers, the **proletariat**. Workers own only their labour. The owners earn from the work of others. They called this exploitation.
+
+            "
+          en:
+            "Marx and Engels saw two **classes**: the owners of the factories, the **bourgeoisie**, and the workers, the **proletariat**. Workers own only their labour. The owners earn from the work of others. They called this exploitation.
+
 
             Their aim was that the workers take power and that the **means of production**, that is factories and machines, belong to everyone. At the end there should be a society without classes. They called this **communism**.
 
+
             **Socialism** is the name for the idea of a fairer order in which factories belong to the community or are steered by it. Marx and Engels thought a revolution necessary for this. Other socialists wanted to reach it by reforms (step-by-step changes) and elections. A revolution is a violent overthrow of the order.
+
+            "
       - type: definition
-        term: { de: "Sozialismus", en: "Socialism" }
+        term:
+          de: Sozialismus
+          en: Socialism
         explanation:
           de: Die Idee einer Ordnung, in der Wirtschaft und Besitz gerechter verteilt sind, zum Beispiel weil Fabriken der Gemeinschaft gehören.
           en: The idea of an order in which economy and property are shared more fairly, for example because factories belong to the community.
       - type: definition
-        term: { de: "Kommunismus", en: "Communism" }
+        term:
+          de: Kommunismus
+          en: Communism
         explanation:
           de: Bei Marx und Engels das Ziel einer Gesellschaft ohne Klassen, in der Fabriken und Maschinen allen gehören.
           en: For Marx and Engels the aim of a society without classes in which factories and machines belong to everyone.
       - type: definition
-        term: { de: "Proletariat", en: "Proletariat" }
+        term:
+          de: Proletariat
+          en: Proletariat
         explanation:
           de: Die Arbeiter, die kein eigenes Eigentum an Fabriken haben und nur ihre Arbeitskraft verkaufen.
           en: The workers who own no factories and only sell their labour.
   - type: section
     id: uebung
-    title: { de: "Üben", en: "Practise" }
+    title:
+      de: Üben
+      en: Practise
     blocks:
       - type: matching
         id: sk-begriffe
@@ -132,24 +163,33 @@ blocks:
           de: Ordne jedem Begriff die richtige Erklärung zu.
           en: Match each term with the right explanation.
         pairs:
-          - {
-              left: { de: "Bourgeoisie", en: "Bourgeoisie" },
-              right: { de: "Besitzer der Fabriken", en: "Owners of the factories" },
-            }
-          - {
-              left: { de: "Proletariat", en: "Proletariat" },
-              right: { de: "Arbeiter ohne eigene Fabrik", en: "Workers without a factory of their own" },
-            }
-          - {
-              left: { de: "Produktionsmittel", en: "Means of production" },
-              right: { de: "Fabriken und Maschinen", en: "Factories and machines" },
-            }
-          - {
-              left: { de: "Kommunismus", en: "Communism" },
-              right: { de: "Ziel einer Gesellschaft ohne Klassen", en: "Aim of a society without classes" },
-            }
+          - left:
+              de: Bourgeoisie
+              en: Bourgeoisie
+            right:
+              de: Besitzer der Fabriken
+              en: Owners of the factories
+          - left:
+              de: Proletariat
+              en: Proletariat
+            right:
+              de: Arbeiter ohne eigene Fabrik
+              en: Workers without a factory of their own
+          - left:
+              de: Produktionsmittel
+              en: Means of production
+            right:
+              de: Fabriken und Maschinen
+              en: Factories and machines
+          - left:
+              de: Kommunismus
+              en: Communism
+            right:
+              de: Ziel einer Gesellschaft ohne Klassen
+              en: Aim of a society without classes
         distractors:
-          - { de: "Ein Verein der Kirche", en: "A church club" }
+          - de: Ein Zusammenschluss von Arbeitern für höhere Löhne
+            en: A union of workers for higher wages
         explanation:
           de: Marx und Engels erklärten die Not aus dem Gegensatz von Besitzern und Arbeitern.
           en: Marx and Engels explained the hardship by the opposition of owners and workers.
@@ -160,98 +200,97 @@ blocks:
           en: What did Marx and Engels demand above all in the Manifesto?
         options:
           - text:
-              {
-                de: "Die Arbeiter sollen sich vereinigen und die Fabriken sollen allen gehören.",
-                en: "The workers should unite and the factories should belong to everyone.",
-              }
+              de: Die Arbeiter sollen sich vereinigen, und die Fabriken sollen allen gehören.
+              en: The workers should unite, and the factories should belong to everyone.
             correct: true
             info:
-              {
-                de: "Ja: Die Arbeiter sollten sich vereinigen, und die Produktionsmittel sollten allen gehören.",
-                en: "Yes: the workers were to unite, and the means of production were to belong to everyone.",
-              }
+              de: "Ja: Das sind ihre Hauptforderungen."
+              en: "Yes: those are their main demands."
           - text:
-              {
-                de: "Die Fabrikbesitzer sollen mehr Werkswohnungen bauen.",
-                en: "Factory owners should build more company homes.",
-              }
+              de: Die Besitzer sollen ihre Fabriken behalten, aber den Lohn der Arbeiter erhöhen.
+              en: The owners should keep their factories but raise the workers' wages.
             correct: false
             info:
-              {
-                de: "Nein: Das war eine Antwort der Unternehmer. Marx wollte die Ordnung selbst ändern.",
-                en: "No: that was a response of the owners. Marx wanted to change the order itself.",
-              }
-          - text: { de: "Der Kaiser soll das Land allein regieren.", en: "The emperor should rule the country alone." }
+              de: "Nein: Das wäre eine Reform. Marx und Engels wollten das Eigentum an Fabriken ändern."
+              en: "No: that would be a reform. Marx and Engels wanted to change the ownership of factories."
+          - text:
+              de: Die Arbeiter sollen ihre Fabriken selbst kaufen, sobald sie genug gespart haben.
+              en: The workers should buy their factories themselves once they have saved enough.
             correct: false
-            info: { de: "Nein: Davon ist im Manifest keine Rede.", en: "No: the Manifesto says nothing of that." }
+            info:
+              de: "Nein: Sie hielten das für unmöglich und erwarteten den Umsturz."
+              en: "No: they thought that impossible and expected an overthrow."
         explanation:
           de: Das Manifest ruft die Arbeiter zum gemeinsamen Handeln auf und verlangt gemeinsames Eigentum an Fabriken.
           en: The Manifesto calls the workers to act together and demands common ownership of factories.
       - type: multiple-choice
         id: sk-weg
         text:
-          de: Was stimmt über Sozialisten und Kommunisten im 19. Jahrhundert?
-          en: What is true about socialists and communists in the 19th century?
+          de: Was stimmt über Sozialisten und Kommunisten im 19. Jahrhundert? Wähle alles Richtige.
+          en: What is true about socialists and communists in the 19th century? Choose everything that is right.
         options:
           - text:
-              {
-                de: "Marx und Engels hielten eine Revolution für nötig.",
-                en: "Marx and Engels thought a revolution necessary.",
-              }
+              de: Marx und Engels hielten eine Revolution der Arbeiter für nötig.
+              en: Marx and Engels thought a revolution of the workers necessary.
             correct: true
             info:
-              {
-                de: "Ja: Sie wollten, dass die Arbeiter die Macht übernehmen.",
-                en: "Yes: they wanted the workers to take power.",
-              }
+              de: "Ja: Sie wollten, dass die Arbeiter die Macht übernehmen."
+              en: "Yes: they wanted the workers to take power."
           - text:
-              {
-                de: "Andere Sozialisten wollten durch Reformen und Wahlen helfen.",
-                en: "Other socialists wanted to help through reforms and elections.",
-              }
+              de: Andere Sozialisten wollten ihr Ziel durch Reformen und Wahlen erreichen.
+              en: Other socialists wanted to reach their aim through reforms and elections.
             correct: true
             info:
-              {
-                de: "Ja: Aus dieser Richtung entstanden später Parteien der Arbeiter.",
-                en: "Yes: later workers' parties grew from this direction.",
-              }
+              de: "Ja: Aus dieser Richtung entstanden später Arbeiterparteien."
+              en: "Yes: later workers' parties grew from this direction."
           - text:
-              {
-                de: "Alle Sozialisten wollten das Eigentum der Besitzer behalten.",
-                en: "All socialists wanted to keep the owners' property.",
-              }
+              de: Alle Sozialisten und Kommunisten wollten Privateigentum an Wohnungen abschaffen.
+              en: All socialists and communists wanted to abolish private ownership of homes.
             correct: false
             info:
-              {
-                de: "Nein: Sozialisten wollten Besitz gerechter verteilen oder gemeinsam führen.",
-                en: "No: socialists wanted property shared more fairly or run together.",
-              }
+              de: "Nein: Es ging um das Eigentum an Fabriken und Maschinen, den Produktionsmitteln."
+              en: "No: it was about the ownership of factories and machines, the means of production."
+          - text:
+              de: Marx und Engels waren selbst Fabrikbesitzer und kannten die Arbeit aus eigener Anschauung.
+              en: Marx and Engels were factory owners themselves and knew the work first-hand.
+            correct: false
+            info:
+              de: "Nein: Engels leitete zwar eine Fabrik seiner Familie, aber Marx war Schriftsteller. Entscheidend ist ihre Theorie."
+              en: "No: Engels did work in his family's firm, but Marx was a writer. What matters is their theory."
         explanation:
           de: Es gab verschiedene Wege zum Sozialismus, Revolution und Reform.
           en: There were different paths to socialism, revolution and reform.
       - type: true-false
         id: sk-klassen
         text:
-          de: "Marx und Engels unterschieden Besitzer der Fabriken und Arbeiter, die nur ihre Arbeitskraft haben."
-          en: "Marx and Engels distinguished owners of the factories from workers who only have their labour."
+          de: Marx und Engels unterschieden Besitzer der Fabriken und Arbeiter, die nur ihre Arbeitskraft haben.
+          en: Marx and Engels distinguished owners of the factories from workers who only have their labour.
         answer: true
         explanation:
           de: Diese beiden Klassen, Bourgeoisie und Proletariat, stehen im Mittelpunkt ihrer Erklärung.
           en: These two classes, bourgeoisie and proletariat, stand at the centre of their explanation.
-      - type: number
+      - type: ordering
         id: sk-jahre
         text:
-          de: "Das Regulativ gegen Kinderarbeit in Preußen stammt von 1839, das Manifest von 1848. Wie viele Jahre liegen dazwischen?"
-          en: "The Prussian regulation against child labour dates from 1839, the Manifesto from 1848. How many years lie between them?"
-        answer: 9
-        tolerance: 0
-        unit: { de: "Jahre", en: "years" }
+          de: Bringe diese Ereignisse aus Kapitel 1 bis 3 in die richtige Reihenfolge, das Früheste zuerst.
+          en: Put these events from chapters 1 to 3 in order, the earliest first.
+        items:
+          - de: Gründung des Zollvereins
+            en: Founding of the customs union
+          - de: Erste Eisenbahn in Deutschland fährt
+            en: The first railway in Germany runs
+          - de: Preußen begrenzt die Kinderarbeit
+            en: Prussia limits child labour
+          - de: Marx und Engels schreiben das Manifest
+            en: Marx and Engels write the Manifesto
         explanation:
-          de: 1848 minus 1839 sind 9 Jahre. Die Verordnung gegen Kinderarbeit und das Manifest sind zwei verschiedene Antworten auf die Not, aus ganz unterschiedlicher Richtung.
-          en: 1848 minus 1839 is 9 years. The regulation against child labour and the Manifesto are two different responses to the hardship, from quite different directions.
+          de: "1834 Zollverein, 1835 Eisenbahn, 1839 Regulativ, 1848 Manifest: Auf die Technik folgten die Antworten auf die Not."
+          en: "1834 customs union, 1835 railway, 1839 regulation, 1848 Manifesto: technology was followed by responses to the hardship."
   - type: section
     id: heute
-    title: { de: "Und heute?", en: "And today?" }
+    title:
+      de: Und heute?
+      en: And today?
     blocks:
       - type: text
         text:
@@ -260,36 +299,37 @@ blocks:
       - type: multiple-choice
         id: sk-heute
         text:
-          de: Welche Antworten auf die Soziale Frage gibt es heute noch?
-          en: Which responses to the social question still exist today?
+          de: Welche Antworten auf die Soziale Frage gibt es heute noch? Wähle alles Passende.
+          en: Which responses to the social question still exist today? Choose everything that fits.
         options:
           - text:
-              {
-                de: "Gewerkschaften verhandeln über Löhne und Arbeitszeit.",
-                en: "Trade unions negotiate about wages and working time.",
-              }
+              de: Gewerkschaften verhandeln mit den Unternehmen über Löhne und Arbeitszeit.
+              en: Trade unions negotiate with firms about wages and working time.
             correct: true
             info:
-              { de: "Ja: Sie gehen auf die Arbeiterbewegung zurück.", en: "Yes: they go back to the labour movement." }
+              de: "Ja: Sie gehen auf die Arbeiterbewegung zurück."
+              en: "Yes: they go back to the labour movement."
           - text:
-              {
-                de: "Gesetze verbieten Kinderarbeit und schützen Jugendliche.",
-                en: "Laws forbid child labour and protect young people.",
-              }
+              de: Gesetze verbieten Kinderarbeit und schützen Jugendliche bei der Arbeit.
+              en: Laws forbid child labour and protect young people at work.
             correct: true
             info:
-              { de: "Ja: Der Anfang war das Regulativ von 1839.", en: "Yes: the beginning was the regulation of 1839." }
+              de: "Ja: Der Anfang war das Regulativ von 1839."
+              en: "Yes: the beginning was the regulation of 1839."
           - text:
-              {
-                de: "Fabrikordnungen erlauben es, Arbeiter ohne Grund zu entlassen und zu schlagen.",
-                en: "Factory rules allow dismissing and beating workers without reason.",
-              }
+              de: Versicherungen sichern Menschen bei Krankheit und Alter ab.
+              en: Insurance protects people in illness and old age.
+            correct: true
+            info:
+              de: "Ja: Sie entstanden im Kaiserreich der 1880er-Jahre."
+              en: "Yes: they arose in the empire of the 1880s."
+          - text:
+              de: Jede Firma legt ihre Regeln allein fest, ein Gesetz gibt es dafür nicht.
+              en: Every firm sets its rules alone, no law exists for this.
             correct: false
             info:
-              {
-                de: "Nein: Heute schützen Gesetze Arbeitnehmer vor solcher Behandlung.",
-                en: "No: today laws protect employees from such treatment.",
-              }
+              de: "Nein: Arbeitsrecht legt heute Mindestregeln fest."
+              en: "No: labour law sets minimum rules today."
         explanation:
           de: Viele Ideen von damals leben heute als Gewerkschaften, Schutzgesetze und Versicherungen weiter.
           en: Many ideas of that time live on today as trade unions, protective laws and insurance.

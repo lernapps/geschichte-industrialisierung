@@ -1,126 +1,185 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: "Antworten auf die Soziale Frage", en: "Responses to the social question" }
+title:
+  de: Antworten auf die Soziale Frage
+  en: Responses to the social question
 description:
   de: Was Unternehmer, Kirchen, Arbeiterbewegung und Staat gegen die Not der Arbeiter taten, und was davon am meisten half.
   en: What owners, churches, the labour movement and the state did against the workers' hardship, and what helped most.
-competencies: [antworten-auf-die-soziale-frage]
+competencies:
+  - antworten-auf-die-soziale-frage
 blocks:
   - type: section
     id: einstieg
-    title: { de: "Wer hilft den Arbeitern?", en: "Who helps the workers?" }
+    title:
+      de: Wer hilft den Arbeitern?
+      en: Who helps the workers?
     blocks:
       - type: text
         text:
-          de: |
-            **Leitfrage: Welche Antwort auf die Soziale Frage half den Arbeitern am meisten?**
+          de: "**Leitfrage: Welche Antwort auf die Soziale Frage half den Arbeitern am meisten?**
+
 
             Am Ende kannst du die Antworten vergleichen und begründet urteilen.
-          en: |
-            **Key question: Which response to the social question helped the workers most?**
+
+            "
+          en: "**Key question: Which response to the social question helped the workers most?**
+
 
             At the end you can compare the responses and make a reasoned judgement.
+
+            "
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: 1840, bis: 1900, name: { de: "Antworten", en: "Responses" } }
+          abschnitt:
+            von: 1840
+            bis: 1900
+            name:
+              de: Antworten
+              en: Responses
           frueher:
-            - { name: { de: "Reformation", en: "Reformation" }, jahr: 1517 }
-            - { name: { de: "Absolutismus", en: "Absolutism" }, jahr: 1661 }
+            - name:
+                de: Reformation
+                en: Reformation
+              jahr: 1517
+            - name:
+                de: Absolutismus
+                en: Absolutism
+              jahr: 1661
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
-            kaestchen: { de: "Der Strahl zeigt die Epochen.", en: "The line shows the epochs." }
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: the big timeline"
+            kaestchen:
+              de: Der Strahl zeigt die Epochen.
+              en: The line shows the epochs.
             satz:
               de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von etwa 1840 bis 1900."
               en: "Timeline: the responses to the social question arise from about 1840 to 1900."
-            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
-            antike: { de: "Antike", en: "Ancient times" }
-            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
-            neuzeit: { de: "Neuzeit", en: "Modern times" }
-            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
-            christi: { de: "Christi Geburt", en: "Birth of Christ" }
-            heute: { de: "heute", en: "today" }
-            vChr: { de: "v. Chr.", en: "BC" }
-            ereignisse: { de: "Eingetragen:", en: "Marked:" }
-            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
         nojs:
           de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von etwa 1840 bis 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661)."
           en: "Timeline: the responses to the social question arise from about 1840 to 1900. Before it come the Reformation (1517) and absolutism (about 1661)."
   - type: section
     id: antworten
-    title: { de: "Vier Antworten", en: "Four responses" }
+    title:
+      de: Vier Antworten
+      en: Four responses
     blocks:
       - type: text
         text:
-          de: |
-            **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich baue Werkswohnungen für meine Arbeiter, mit Garten und fließendem Wasser.“
+          de:
+            "**Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich baue Werkswohnungen für meine Arbeiter, mit Garten und fließendem Wasser.“
+
 
             **Pfarrer Lenz** (Pfarrer, erfunden): „Ich gründe einen Verein. Dort finden junge Gesellen und Arbeiter Gemeinschaft, Bildung und Hilfe in Not.“
 
+
             **Wilhelm Brandt** (Arbeiter, erfunden): „Ich trete der **Gewerkschaft** bei. Allein bin ich schwach, zusammen sind wir stark.“
 
+
             Die Szene spielt etwas später, um 1870. Das sind erfundene Figuren, doch ähnliche Antworten gab es wirklich: Große Firmen wie Krupp in Essen bauten Siedlungen für ihre Arbeiter. Kirchen gründeten Vereine, zum Beispiel Adolph Kolping ab 1849 die katholischen Gesellenvereine für junge Handwerker. Arbeiter schlossen sich zu Gewerkschaften und Parteien zusammen. Der Staat setzte erste Schutzgesetze, etwa 1839 gegen Kinderarbeit.
-          en: |
-            **Heinrich Feldmann** (factory owner, invented): “I build company homes for my workers, with a garden and running water.”
+
+            "
+          en:
+            "**Heinrich Feldmann** (factory owner, invented): “I build company homes for my workers, with a garden and running water.”
+
 
             **Pastor Lenz** (pastor, invented): “I found a club. There young workers find company, education and help in need.”
 
+
             **Wilhelm Brandt** (worker, invented): “I join the **trade union**. Alone I am weak, together we are strong.”
 
+
             The scene is set somewhat later, around 1870. These are invented figures, but similar responses really existed: large firms like Krupp in Essen built estates for their workers. Churches founded clubs, for example Adolph Kolping from 1849 the Catholic journeymen's associations for young craftsmen. Workers joined together in trade unions and parties. The state introduced first protective laws, for example in 1839 against child labour.
+
+            "
       - type: definition
-        term: { de: "Gewerkschaft", en: "Trade union" }
+        term:
+          de: Gewerkschaft
+          en: Trade union
         explanation:
           de: Ein Zusammenschluss von Arbeitern, die gemeinsam bessere Löhne und Arbeitsbedingungen fordern.
           en: A union of workers who together demand better wages and working conditions.
       - type: definition
-        term: { de: "Streik", en: "Strike" }
+        term:
+          de: Streik
+          en: Strike
         explanation:
           de: Arbeiter legen gemeinsam die Arbeit nieder, um Forderungen durchzusetzen.
           en: Workers stop work together to press their demands.
       - type: table
-        caption: { de: "Die Antworten im Vergleich", en: "The responses compared" }
+        caption:
+          de: Die Antworten im Vergleich
+          en: The responses compared
         header:
-          - { de: "Wer?", en: "Who?" }
-          - { de: "Antwort", en: "Response" }
-          - { de: "Grenze", en: "Limit" }
+          - de: Wer?
+            en: Who?
+          - de: Antwort
+            en: Response
+          - de: Grenze
+            en: Limit
         rowHeaders: true
         rows:
-          - [
-              { de: "Unternehmer", en: "Owners" },
-              { de: "Werkswohnungen, Kassen für Kranke", en: "Company homes, funds for the sick" },
-              {
-                de: "Nur wer dort arbeitete, bekam Hilfe. Die Arbeiter blieben vom Besitzer abhängig.",
-                en: "Only those who worked there got help. Workers stayed dependent on the owner.",
-              },
-            ]
-          - [
-              { de: "Kirchen", en: "Churches" },
-              { de: "Vereine, Hilfe in Not, Bildung", en: "Clubs, help in need, education" },
-              {
-                de: "Sie linderten Not, änderten aber Lohn und Arbeitszeit nicht.",
-                en: "They eased hardship but did not change wages and working time.",
-              },
-            ]
-          - [
-              { de: "Arbeiterbewegung", en: "Labour movement" },
-              { de: "Gewerkschaften, Streiks, Parteien", en: "Trade unions, strikes, parties" },
-              {
-                de: "Anfangs verfolgt und schwach. Erfolg brauchte Jahre.",
-                en: "At first persecuted and weak. Success took years.",
-              },
-            ]
-          - [
-              { de: "Staat", en: "State" },
-              { de: "Erste Schutzgesetze wie 1839", en: "First protective laws such as 1839" },
-              {
-                de: "Zunächst wenig und kaum kontrolliert. Später folgen Kranken-, Unfall- und Rentenversicherung (1880er).",
-                en: "At first little and hardly checked. Later come health, accident and pension insurance (1880s).",
-              },
-            ]
+          - - de: Unternehmer
+              en: Owners
+            - de: Werkswohnungen, Kassen für Kranke
+              en: Company homes, funds for the sick
+            - de: Nur wer dort arbeitete, bekam Hilfe. Die Arbeiter blieben vom Besitzer abhängig.
+              en: Only those who worked there got help. Workers stayed dependent on the owner.
+          - - de: Kirchen
+              en: Churches
+            - de: Vereine, Hilfe in Not, Bildung
+              en: Clubs, help in need, education
+            - de: Sie linderten Not, änderten aber Lohn und Arbeitszeit nicht.
+              en: They eased hardship but did not change wages and working time.
+          - - de: Arbeiterbewegung
+              en: Labour movement
+            - de: Gewerkschaften, Streiks, Parteien
+              en: Trade unions, strikes, parties
+            - de: Anfangs verfolgt und schwach. Erfolg brauchte Jahre.
+              en: At first persecuted and weak. Success took years.
+          - - de: Staat
+              en: State
+            - de: Erste Schutzgesetze wie 1839
+              en: First protective laws such as 1839
+            - de: Zunächst wenig und kaum kontrolliert. Später folgen Kranken-, Unfall- und Rentenversicherung (1880er).
+              en: At first little and hardly checked. Later come health, accident and pension insurance (1880s).
   - type: section
     id: uebung
-    title: { de: "Üben und urteilen", en: "Practise and judge" }
+    title:
+      de: Üben und urteilen
+      en: Practise and judge
     blocks:
       - type: matching
         id: aw-zuordnen
@@ -128,138 +187,159 @@ blocks:
           de: Ordne jede Antwort dem richtigen Handelnden zu.
           en: Match each response with the right actor.
         pairs:
-          - {
-              left: { de: "Werkswohnungen mit Garten bauen", en: "Building company homes with gardens" },
-              right: { de: "Fabrikbesitzer", en: "Factory owner" },
-            }
-          - {
-              left: { de: "Einen Verein für junge Arbeiter gründen", en: "Founding a club for young workers" },
-              right: { de: "Kirche", en: "Church" },
-            }
-          - {
-              left: { de: "Gemeinsam bessere Löhne fordern", en: "Demanding better wages together" },
-              right: { de: "Gewerkschaft", en: "Trade union" },
-            }
-          - {
-              left: { de: "Kinderarbeit gesetzlich begrenzen", en: "Limiting child labour by law" },
-              right: { de: "Staat", en: "State" },
-            }
+          - left:
+              de: Werkswohnungen mit Garten bauen
+              en: Building company homes with gardens
+            right:
+              de: Fabrikbesitzer
+              en: Factory owner
+          - left:
+              de: Einen Verein für junge Arbeiter gründen
+              en: Founding a club for young workers
+            right:
+              de: Kirche
+              en: Church
+          - left:
+              de: Gemeinsam bessere Löhne fordern
+              en: Demanding better wages together
+            right:
+              de: Gewerkschaft
+              en: Trade union
+          - left:
+              de: Kinderarbeit gesetzlich begrenzen
+              en: Limiting child labour by law
+            right:
+              de: Staat
+              en: State
         explanation:
           de: Jede Gruppe half auf ihre Art. Keine löste die Soziale Frage allein.
           en: Each group helped in its own way. None solved the social question alone.
       - type: multiple-choice
         id: aw-grenzen
         text:
-          de: Welche Grenzen hatten die Antworten?
-          en: Which limits did the responses have?
+          de: Welche Grenzen hatten die Antworten? Wähle alle, die laut Tabelle stimmen.
+          en: Which limits did the responses have? Choose all that are right according to the table.
         options:
           - text:
-              {
-                de: "Werkswohnungen banden die Arbeiter an den Besitzer.",
-                en: "Company homes tied the workers to the owner.",
-              }
+              de: Werkswohnungen banden die Arbeiter an den Besitzer.
+              en: Company homes tied the workers to the owner.
             correct: true
             info:
-              {
-                de: "Ja: Wer entlassen wurde, konnte auch die Wohnung verlieren.",
-                en: "Yes: whoever was dismissed could lose the home too.",
-              }
+              de: "Ja: Wer entlassen wurde, konnte auch die Wohnung verlieren."
+              en: "Yes: whoever was dismissed could lose the home too."
           - text:
-              {
-                de: "Vereine der Kirchen änderten Lohn und Arbeitszeit nicht.",
-                en: "Church clubs did not change wages and working time.",
-              }
+              de: Vereine der Kirchen linderten Not, änderten aber Lohn und Arbeitszeit kaum.
+              en: Church clubs eased hardship but hardly changed wages and working time.
             correct: true
             info:
-              {
-                de: "Ja: Sie halfen im Einzelfall, aber an den Regeln der Fabrik änderte sich wenig.",
-                en: "Yes: they helped in single cases, but the rules of the factory changed little.",
-              }
+              de: "Ja: Sie halfen im Einzelfall."
+              en: "Yes: they helped in single cases."
           - text:
-              {
-                de: "Gewerkschaften waren anfangs schwach und wurden behindert.",
-                en: "Trade unions were weak at first and were hindered.",
-              }
+              de: Gewerkschaften wurden anfangs behindert und blieben lange schwach.
+              en: Trade unions were hindered at first and stayed weak for a long time.
             correct: true
             info:
-              {
-                de: "Ja: Es dauerte Jahre, bis sie viele Mitglieder hatten.",
-                en: "Yes: it took years until they had many members.",
-              }
+              de: "Ja: Erfolge brauchten Jahre."
+              en: "Yes: successes took years."
           - text:
-              {
-                de: "Der Staat tat in diesen Jahren schon alles für die Arbeiter.",
-                en: "The state already did everything for the workers in these years.",
-              }
+              de: Der Staat verbot alle Fabriken, bis die Not beendet war.
+              en: The state banned all factories until the hardship was over.
             correct: false
-            info: { de: "Nein: Erste Gesetze waren nur ein Anfang.", en: "No: first laws were only a beginning." }
+            info:
+              de: "Nein: Der Staat setzte nur erste Schutzregeln."
+              en: "No: the state only set first protective rules."
         explanation:
-          de: Jede Antwort hatte eine Grenze. Darum ergänzten sie sich.
-          en: Every response had a limit. That is why they complemented each other.
-      - type: true-false
+          de: Jede Antwort hatte Grenzen. Darum ergänzten sie sich.
+          en: Every response had limits. That is why they complemented each other.
+      - type: single-choice
         id: aw-werk
         text:
-          de: "Mit einer Werkswohnung wurde ein Arbeiter unabhängig vom Fabrikbesitzer."
-          en: "With a company home a worker became independent of the factory owner."
-        answer: false
+          de: Feldmann baut Werkswohnungen für seine Arbeiter. Welche Folge hatte das für die Arbeiter auch?
+          en: Feldmann builds company homes for his workers. What was a result of this for the workers as well?
+        options:
+          - text:
+              de: Wer die Arbeit verlor, verlor oft auch die Wohnung und blieb vom Besitzer abhängig.
+              en: Whoever lost the job often lost the home too and stayed dependent on the owner.
+            correct: true
+            info:
+              de: "Ja: Hilfe und Abhängigkeit gingen zusammen."
+              en: "Yes: help and dependence went together."
+          - text:
+              de: Die Arbeiter bestimmten nun, welchen Lohn der Besitzer zahlen musste.
+              en: The workers now decided what wage the owner had to pay.
+            correct: false
+            info:
+              de: "Nein: Mitsprache bei Lohn kam erst durch Gewerkschaften."
+              en: "No: a say in wages came only through trade unions."
+          - text:
+              de: Die Wohnungen gehörten bald den Arbeitern, die Miete fiel weg.
+              en: The homes soon belonged to the workers, rent was dropped.
+            correct: false
+            info:
+              de: "Nein: Die Wohnungen blieben im Besitz der Firma."
+              en: "No: the homes stayed the firm's property."
         explanation:
-          de: "Im Gegenteil: Wer die Arbeit verlor, verlor oft auch die Wohnung. Das machte abhängig."
-          en: "On the contrary: whoever lost the job often lost the home too. That made people dependent."
+          de: Werkswohnungen halfen, banden aber an den Besitzer.
+          en: Company homes helped, but tied people to the owner.
       - type: ordering
         id: aw-gewerkschaft
         text:
           de: Wie konnte eine Gewerkschaft etwas erreichen? Bringe die Schritte in die richtige Reihenfolge.
           en: How could a trade union achieve something? Put the steps in order.
         items:
-          - { de: "Arbeiter erleben dieselbe Not", en: "Workers experience the same hardship" }
-          - { de: "Sie schließen sich zusammen und zahlen Beiträge", en: "They join together and pay contributions" }
-          - { de: "Sie verhandeln oder streiken gemeinsam", en: "They negotiate or strike together" }
-          - { de: "Besitzer geben bei Lohn oder Arbeitszeit nach", en: "Owners give way on wages or working time" }
+          - de: Arbeiter erleben dieselbe Not
+            en: Workers experience the same hardship
+          - de: Sie schließen sich zusammen und zahlen Beiträge
+            en: They join together and pay contributions
+          - de: Sie verhandeln oder streiken gemeinsam
+            en: They negotiate or strike together
+          - de: Besitzer geben bei Lohn oder Arbeitszeit nach
+            en: Owners give way on wages or working time
         explanation:
           de: Gemeinsam hatten die Arbeiter Druck, den ein Einzelner nicht hatte.
           en: Together the workers had a pressure that one person did not have.
-      - type: single-choice
+      - type: multiple-choice
         id: aw-urteil
         text:
-          de: "Jemand urteilt: „Die Gewerkschaften halfen den Arbeitern langfristig am meisten.“ Welche Begründung passt?"
-          en: "Someone judges: “The trade unions helped the workers most in the long run.” Which reason fits?"
+          de: "Du urteilst: „Die Gewerkschaften halfen den Arbeitern langfristig am meisten.“ Welche Begründungen passen zu den Fakten? Wähle alle."
+          en: "You judge: “The trade unions helped the workers most in the long run.” Which reasons fit the facts? Choose all."
         options:
           - text:
-              {
-                de: "Sie konnten Lohn und Arbeitszeit für viele zugleich verbessern, nicht nur für Einzelne.",
-                en: "They could improve wages and working time for many at once, not only for single people.",
-              }
+              de: Sie konnten Lohn und Arbeitszeit für viele zugleich verbessern, nicht nur für einzelne.
+              en: They could improve wages and working time for many at once, not only for single people.
             correct: true
             info:
-              {
-                de: "Ja: Das ändert die Regeln, nicht nur einzelne Fälle.",
-                en: "Yes: that changes the rules, not only single cases.",
-              }
+              de: "Ja: Das ändert die Regeln, nicht nur Einzelfälle."
+              en: "Yes: that changes the rules, not only single cases."
           - text:
-              {
-                de: "Sie waren von Anfang an stark und wurden von allen gefördert.",
-                en: "They were strong from the start and supported by everyone.",
-              }
+              de: Die Arbeiter waren in ihnen nicht vom Besitzer abhängig wie bei Werkswohnungen.
+              en: In them the workers were not dependent on the owner as with company homes.
+            correct: true
+            info:
+              de: "Ja: Gewerkschaften gehörten den Arbeitern selbst."
+              en: "Yes: trade unions belonged to the workers themselves."
+          - text:
+              de: Sie waren von Anfang an stark, weil der Staat sie überall förderte.
+              en: They were strong from the start because the state supported them everywhere.
             correct: false
             info:
-              {
-                de: "Nein: Sie waren anfangs schwach und wurden behindert.",
-                en: "No: they were weak at first and hindered.",
-              }
+              de: "Nein: Sie wurden anfangs behindert."
+              en: "No: they were hindered at first."
           - text:
-              {
-                de: "Sie gehörten den Fabrikbesitzern und halfen deren Ziel.",
-                en: "They belonged to the factory owners and served their aim.",
-              }
+              de: Sie halfen sofort jeder Familie, weil sie Wohnungen bauten.
+              en: They helped every family at once because they built homes.
             correct: false
             info:
-              { de: "Nein: Gewerkschaften gehörten den Arbeitern.", en: "No: trade unions belonged to the workers." }
+              de: "Nein: Wohnungen bauten vor allem Unternehmer."
+              en: "No: it was mainly owners who built homes."
         explanation:
-          de: Ein Urteil braucht einen Grund. Mit einem anderen Grund wäre ein anderes Urteil möglich, etwa dass Werkswohnungen sofort halfen.
-          en: A judgement needs a reason. One can judge differently too, for example that company homes helped at once. What matters is that the reason is sound.
+          de: Ein Urteil braucht Gründe, die zu den Fakten passen. Mit anderen Gründen wäre auch ein anderes Urteil möglich.
+          en: A judgement needs reasons that fit the facts. With other reasons a different judgement would also be possible.
   - type: section
     id: urteil
-    title: { de: "Dein Urteil", en: "Your judgement" }
+    title:
+      de: Dein Urteil
+      en: Your judgement
     blocks:
       - type: text
         text:
