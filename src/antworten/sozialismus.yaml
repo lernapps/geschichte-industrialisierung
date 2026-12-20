@@ -100,13 +100,13 @@ blocks:
 
             Ihr Ziel war, dass die Arbeiter die Macht übernehmen und die **Produktionsmittel**, also Fabriken und Maschinen, allen gehören. Am Ende sollte eine Gesellschaft ohne Klassen stehen. Das nannten sie **Kommunismus**.
 
-            **Sozialismus** nennt man die Idee einer gerechteren Ordnung, in der Fabriken der Gemeinschaft gehören oder gelenkt werden. Marx und Engels hielten dafür eine Revolution für nötig. Andere Sozialisten wollten es durch Reformen und Wahlen erreichen.
+            **Sozialismus** nennt man die Idee einer gerechteren Ordnung, in der Fabriken der Gemeinschaft gehören oder gelenkt werden. Marx und Engels hielten dafür eine Revolution für nötig. Andere Sozialisten wollten es durch Reformen (schrittweise Änderungen) und Wahlen erreichen. Eine Revolution ist ein gewaltsamer Umsturz der Ordnung.
           en: |
             Marx and Engels saw two **classes**: the owners of the factories, the **bourgeoisie**, and the workers, the **proletariat**. Workers own only their labour. The owners earn from the work of others. They called this exploitation.
 
             Their aim was that the workers take power and that the **means of production**, that is factories and machines, belong to everyone. At the end there should be a society without classes. They called this **communism**.
 
-            **Socialism** is the name for the idea of a fairer order in which factories belong to the community or are steered by it. Marx and Engels thought a revolution necessary for this. Other socialists wanted to reach it by reforms and elections.
+            **Socialism** is the name for the idea of a fairer order in which factories belong to the community or are steered by it. Marx and Engels thought a revolution necessary for this. Other socialists wanted to reach it by reforms (step-by-step changes) and elections. A revolution is a violent overthrow of the order.
       - type: definition
         term: { de: "Sozialismus", en: "Socialism" }
         explanation:
@@ -167,8 +167,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Ja: Das drückt der Satz „Proletarier aller Länder, vereinigt euch!“ aus.",
-                en: "Yes: the sentence “Workers of all countries, unite!” expresses this.",
+                de: "Ja: Die Arbeiter sollten sich vereinigen, und die Produktionsmittel sollten allen gehören.",
+                en: "Yes: the workers were to unite, and the means of production were to belong to everyone.",
               }
           - text:
               {
@@ -247,8 +247,8 @@ blocks:
         tolerance: 0
         unit: { de: "Jahre", en: "years" }
         explanation:
-          de: 1848 minus 1839 sind 9 Jahre. Staat und Arbeiterbewegung reagierten fast gleichzeitig auf die Not.
-          en: 1848 minus 1839 is 9 years. State and labour movement reacted almost at the same time to the hardship.
+          de: 1848 minus 1839 sind 9 Jahre. Die Verordnung gegen Kinderarbeit und das Manifest sind zwei verschiedene Antworten auf die Not, aus ganz unterschiedlicher Richtung.
+          en: 1848 minus 1839 is 9 years. The regulation against child labour and the Manifesto are two different responses to the hardship, from quite different directions.
   - type: section
     id: heute
     title: { de: "Und heute?", en: "And today?" }

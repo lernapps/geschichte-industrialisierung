@@ -97,11 +97,11 @@ blocks:
         answer: 13
         tolerance: 1
         mistakes:
-          - answer: 110
+          - answer: 110000
             message:
               {
-                de: "110 tausend ist der Unterschied. Gefragt ist das Vielfache: Teile 119000 durch 9000.",
-                en: "110 thousand is the difference. The question is how many times: divide 119000 by 9000.",
+                de: "110000 ist der Unterschied der Einwohner. Gefragt ist das Vielfache: Vergleiche die beiden Zahlen.",
+                en: "110000 is the difference in inhabitants. The question is how many times: compare the two numbers.",
               }
         explanation:
           de: 119000 geteilt durch 9000 sind etwa 13. Die Stadt wurde in 50 Jahren rund dreizehnmal so groß.

@@ -6,16 +6,28 @@ title:
   en: Industrialisation and the Social Question
 intro:
   de: |
-    Im 19. Jahrhundert verändern Maschinen, Fabriken und Eisenbahnen das Leben der Menschen. Du begleitest zwei **erfundene** Familien, die auf echten Quellen beruhen: die Arbeiterfamilie **Brandt**, die vom Dorf in die Industriestadt zieht, und den Fabrikbesitzer **Feldmann**. Echte Menschen sprechen nur mit Worten aus Quellen.
+    Im 19. Jahrhundert verändern Maschinen, Fabriken und Eisenbahnen das Leben der Menschen. Du begleitest zwei **erfundene** Familien, nach typischen Verhältnissen der Zeit gestaltet: die Arbeiterfamilie **Brandt**, die vom Dorf in die Industriestadt zieht, und den Fabrikbesitzer **Feldmann**. Echte Menschen sprechen nur mit Worten aus Quellen.
 
     Du lernst, warum die Industrialisierung in England begann, wie Deutschland Industrieland wurde, wie Arbeiter lebten und welche Antworten es auf ihre Not gab.
   en: |
-    In the 19th century machines, factories and railways change people's lives. You follow two **invented** families who are based on real sources: the working family **Brandt**, who move from the village to the industrial town, and the factory owner **Feldmann**. Real people speak only with words from sources.
+    In the 19th century machines, factories and railways change people's lives. You follow two **invented** families shaped after typical conditions of the time: the working family **Brandt**, who move from the village to the industrial town, and the factory owner **Feldmann**. Real people speak only with words from sources.
 
     You learn why industrialisation began in England, how Germany became an industrial country, how workers lived and which answers people found to their hardship.
 languages: [de, en]
 chapters: [maschinen, fabrikstadt, antworten]
 sources:
+  - title:
+      {
+        de: "Küstenlinien: Natural Earth (gemeinfrei) über world-atlas (ISC)",
+        en: "Coastlines: Natural Earth (public domain) via world-atlas (ISC)",
+      }
+    url: https://www.naturalearthdata.com/
+  - title:
+      {
+        de: "Zahlen der Tabellen: gerundete Richtwerte aus Fachbüchern zur Wirtschaftsgeschichte",
+        en: "Numbers in the tables: rounded guide values from economic-history textbooks",
+      }
+    url: https://de.wikipedia.org/wiki/Industrialisierung
   - title: { de: "Lernlandkarte Geschichte (lernapps.net)", en: "Learning map for history (lernapps.net)" }
     url: https://lernapps.net/apps/map/geschichte/
   - title:

@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: "Fabrikarbeit im 19. Jahrhundert", en: "Factory work in the 19th century" }
 description:
-  de: Wie Männer, Frauen und Kinder in Fabriken arbeiteten, gezeigt an einer Fabrikordnung und einem Kinderschutz-Gesetz.
-  en: How men, women and children worked in factories, shown through factory rules and a child-protection law.
+  de: Wie Männer, Frauen und Kinder in Fabriken arbeiteten, gezeigt an einer Fabrikordnung und einem Kinderschutz-Verordnung.
+  en: How men, women and children worked in factories, shown through factory rules and a child-protection regulation.
 competencies: [fabrikarbeit]
 blocks:
   - type: section
@@ -53,13 +53,17 @@ blocks:
 
             **Wilhelm Brandt** (Vater, Fabrikarbeiter, erfunden): „Ich stehe den ganzen Tag an der Maschine. Die Fabrikglocke sagt mir, wann ich gehen darf.“
 
-            **Anna Brandt** (Mutter, erfunden): „Ich nähe und spule zu Hause, solange es hell ist. Die Kinder helfen mit.“
+            **Anna Brandt** (Mutter, erfunden): „Ich nähe und spule zu Hause, solange es hell ist. Die Tochter **Lina** (8, erfunden) hilft mir dabei.“
+
+            Sohn **Karl** (11, erfunden) steht vor Sonnenaufgang auf, geht zu Fuß zur Fabrik, isst mittags Brot und arbeitet bis zum Abend.
           en: |
             The Brandt family (invented) move around 1850 from the village to an industrial town. In the countryside there was not enough money any more. In the town there is work in the factories.
 
             **Wilhelm Brandt** (father, factory worker, invented): “I stand at the machine all day. The factory bell tells me when I may go.”
 
-            **Anna Brandt** (mother, invented): “I sew and wind thread at home as long as it is light. The children help.”
+            **Anna Brandt** (mother, invented): “I sew and wind thread at home as long as it is light. Our daughter **Lina** (8, invented) helps me.”
+
+            Son **Karl** (11, invented) gets up before sunrise, walks to the factory, eats bread at noon and works until evening.
   - type: section
     id: quelle
     title: { de: "Eine Fabrikordnung lesen", en: "Reading factory rules" }
@@ -129,7 +133,7 @@ blocks:
             ]
   - type: section
     id: kinder
-    title: { de: "Kinderarbeit und ein Gesetz", en: "Child labour and a law" }
+    title: { de: "Kinderarbeit und eine Verordnung", en: "Child labour and a regulation" }
     blocks:
       - type: text
         text:
@@ -155,8 +159,8 @@ blocks:
         licence: CC0-1.0
       - type: text
         text:
-          de: "Das Gesetz half nur zum Teil. Es gab wenige Kontrollen, und Eltern meldeten ihre Kinder oft älter. **Karl Brandt** (Sohn, 11, erfunden): „Ich wechsle Spulen an der Spinnmaschine. Wer schläft, wird geschlagen.“"
-          en: "The law helped only in part. There were few inspections, and parents often gave their children as older. **Karl Brandt** (son, 11, invented): “I change bobbins at the spinning machine. Whoever sleeps is beaten.”"
+          de: "Die Verordnung half nur zum Teil. Der Staat wollte auch gesunde Rekruten und Kinder, die lesen konnten. Es gab wenige Kontrollen, und Eltern meldeten ihre Kinder oft älter. **Karl Brandt** (Sohn, 11, erfunden): „Ich wechsle Spulen an der Spinnmaschine. Wer schläft, wird geschlagen.“"
+          en: "The regulation helped only in part. The state also wanted healthy recruits and children who could read. There were few inspections, and parents often gave their children as older. **Karl Brandt** (son, 11, invented): “I change bobbins at the spinning machine. Whoever sleeps is beaten.”"
   - type: section
     id: uebung
     title: { de: "Üben", en: "Practise" }
@@ -164,8 +168,8 @@ blocks:
       - type: number
         id: fa-stunden
         text:
-          de: "Nach der Fabrikordnung arbeitet Wilhelm täglich von 6 Uhr bis 19 Uhr und hat eine Stunde Pause. Er arbeitet sechs Tage die Woche. Wie viele Stunden arbeitet er pro Woche?"
-          en: "According to the factory rules Wilhelm works every day from 6 in the morning to 7 in the evening, with one hour's break. He works six days a week. How many hours does he work per week?"
+          de: "Nach der Fabrikordnung arbeitet Wilhelm an jedem Arbeitstag von 6 Uhr bis 19 Uhr und hat eine Stunde Pause. Er arbeitet sechs Tage die Woche. Wie viele Stunden arbeitet er pro Woche?"
+          en: "According to the factory rules Wilhelm works on each working day from 6 in the morning to 7 in the evening, with one hour's break. He works six days a week. How many hours does he work per week?"
         answer: 72
         tolerance: 0
         unit: { de: "Stunden", en: "hours" }
@@ -173,8 +177,8 @@ blocks:
           - answer: 78
             message:
               {
-                de: "78 Stunden ergeben sich, wenn du die Pause mitzählst. Zieh die Stunde Pause jeden Tag ab: 12 Stunden mal 6.",
-                en: "78 hours comes out if you count the break. Take off the hour of break each day: 12 hours times 6.",
+                de: "78 Stunden ergeben sich, wenn du die Pause mitzählst. Die Pause ist keine Arbeitszeit.",
+                en: "78 hours comes out if you count the break. The break is not working time.",
               }
         explanation:
           de: 13 Stunden Anwesenheit minus 1 Stunde Pause sind 12 Stunden. 12 mal 6 sind 72 Stunden.
@@ -309,7 +313,10 @@ blocks:
           - { de: "Spulen wechseln an der Maschine", en: "Changing bobbins at the machine" }
           - { de: "Kurze Mittagspause mit Brot", en: "Short lunch break with bread" }
           - { de: "Weiterarbeit bis zum Abend", en: "Working on until evening" }
-          - { de: "Heimweg und müde ins Bett", en: "Walking home and tired to bed" }
+          - {
+              de: "Heimweg und müde bei der Heimarbeit helfen",
+              en: "Walking home and, tired, helping with the home work",
+            }
         explanation:
           de: Der Tag bestand fast nur aus Arbeit. Für Spielen und Schule blieb kaum Zeit.
           en: The day was almost only work. There was hardly any time for play or school.

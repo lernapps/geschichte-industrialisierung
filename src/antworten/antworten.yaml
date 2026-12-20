@@ -55,11 +55,11 @@ blocks:
           de: |
             **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich baue Werkswohnungen für meine Arbeiter, mit Garten und fließendem Wasser.“
 
-            **Pfarrer Lenz** (Pfarrer, erfunden): „Ich gründe einen Verein. Dort finden junge Arbeiter Gemeinschaft, Bildung und Hilfe in Not.“
+            **Pfarrer Lenz** (Pfarrer, erfunden): „Ich gründe einen Verein. Dort finden junge Gesellen und Arbeiter Gemeinschaft, Bildung und Hilfe in Not.“
 
             **Wilhelm Brandt** (Arbeiter, erfunden): „Ich trete der **Gewerkschaft** bei. Allein bin ich schwach, zusammen sind wir stark.“
 
-            Das sind erfundene Figuren, doch ähnliche Antworten gab es wirklich: Große Firmen wie Krupp in Essen bauten Siedlungen für ihre Arbeiter. Kirchen gründeten Vereine, zum Beispiel Adolph Kolping die katholischen Gesellenvereine. Arbeiter schlossen sich zu Gewerkschaften und Parteien zusammen. Der Staat setzte erste Schutzgesetze, etwa 1839 gegen Kinderarbeit.
+            Die Szene spielt etwas später, um 1870. Das sind erfundene Figuren, doch ähnliche Antworten gab es wirklich: Große Firmen wie Krupp in Essen bauten Siedlungen für ihre Arbeiter. Kirchen gründeten Vereine, zum Beispiel Adolph Kolping ab 1849 die katholischen Gesellenvereine für junge Handwerker. Arbeiter schlossen sich zu Gewerkschaften und Parteien zusammen. Der Staat setzte erste Schutzgesetze, etwa 1839 gegen Kinderarbeit.
           en: |
             **Heinrich Feldmann** (factory owner, invented): “I build company homes for my workers, with a garden and running water.”
 
@@ -67,7 +67,7 @@ blocks:
 
             **Wilhelm Brandt** (worker, invented): “I join the **trade union**. Alone I am weak, together we are strong.”
 
-            These are invented figures, but similar responses really existed: large firms like Krupp in Essen built estates for their workers. Churches founded clubs, for example Adolph Kolping the Catholic journeymen's associations. Workers joined together in trade unions and parties. The state introduced first protective laws, for example in 1839 against child labour.
+            The scene is set somewhat later, around 1870. These are invented figures, but similar responses really existed: large firms like Krupp in Essen built estates for their workers. Churches founded clubs, for example Adolph Kolping from 1849 the Catholic journeymen's associations for young craftsmen. Workers joined together in trade unions and parties. The state introduced first protective laws, for example in 1839 against child labour.
       - type: definition
         term: { de: "Gewerkschaft", en: "Trade union" }
         explanation:
@@ -114,8 +114,8 @@ blocks:
               { de: "Staat", en: "State" },
               { de: "Erste Schutzgesetze wie 1839", en: "First protective laws such as 1839" },
               {
-                de: "Zunächst wenig und kaum kontrolliert. Größere Schritte folgen später.",
-                en: "At first little and hardly checked. Bigger steps follow later.",
+                de: "Zunächst wenig und kaum kontrolliert. Später folgen Kranken-, Unfall- und Rentenversicherung (1880er).",
+                en: "At first little and hardly checked. Later come health, accident and pension insurance (1880s).",
               },
             ]
   - type: section
@@ -255,7 +255,7 @@ blocks:
             info:
               { de: "Nein: Gewerkschaften gehörten den Arbeitern.", en: "No: trade unions belonged to the workers." }
         explanation:
-          de: Ein Urteil braucht einen Grund. Man kann auch anders urteilen, etwa dass Werkswohnungen sofort halfen. Wichtig ist, dass der Grund stimmt.
+          de: Ein Urteil braucht einen Grund. Mit einem anderen Grund wäre ein anderes Urteil möglich, etwa dass Werkswohnungen sofort halfen.
           en: A judgement needs a reason. One can judge differently too, for example that company homes helped at once. What matters is that the reason is sound.
   - type: section
     id: urteil
@@ -263,5 +263,5 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zurück zur Leitfrage: **Welche Antwort half den Arbeitern am meisten?** Schreibe oder sprich mit einem Satz: „Am meisten half …, weil …“ Nutze die Tabelle. Es gibt mehr als eine gute Antwort, aber die Begründung muss zu den Fakten passen."
-          en: "Back to the key question: **Which response helped the workers most?** Write or say one sentence: “Most helpful was …, because …” Use the table. There is more than one good answer, but the reason must fit the facts."
+          de: "Zurück zur Leitfrage: **Welche Antwort half den Arbeitern am meisten?** Sage dir selbst oder deiner Klasse in einem Satz: „Am meisten half …, weil …“ Nutze die Tabelle. Es gibt mehr als eine gute Antwort, aber die Begründung muss zu den Fakten passen."
+          en: "Back to the key question: **Which response helped the workers most?** Say to yourself or your class in one sentence: “Most helpful was …, because …” Use the table. There is more than one good answer, but the reason must fit the facts."

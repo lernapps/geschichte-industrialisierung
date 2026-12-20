@@ -186,8 +186,8 @@ blocks:
         distractors:
           - { de: "Karl der Große, Kaiser", en: "Charlemagne, emperor" }
         explanation:
-          de: Verschiedene Menschen sahen dieselbe Lage verschieden. Die erfundenen Figuren stützen sich auf echte Quellen.
-          en: Different people saw the same situation differently. The invented figures are based on real sources.
+          de: Verschiedene Menschen sahen dieselbe Lage verschieden. Die Figuren sind erfunden und nach typischen Verhältnissen der Zeit gestaltet.
+          en: Different people saw the same situation differently. The figures are invented and shaped after typical conditions of the time.
       - type: number
         id: sf-zeit
         text:
@@ -200,8 +200,8 @@ blocks:
           - answer: 2
             message:
               {
-                de: "2 Stunden ist der Unterschied pro Tag. Gefragt ist die Woche: Rechne mal 6.",
-                en: "2 hours is the difference per day. The question is about the week: multiply by 6.",
+                de: "2 Stunden ist nur der Unterschied pro Tag. Gefragt ist die Woche: Denk an die ganze Woche.",
+                en: "2 hours is the difference per day. The question is about the week: think of the whole week.",
               }
         explanation:
           de: 2 Stunden weniger am Tag mal 6 Tage sind 12 Stunden weniger in der Woche.

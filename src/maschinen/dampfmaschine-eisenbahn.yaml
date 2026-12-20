@@ -58,11 +58,11 @@ blocks:
           de: |
             Im **Kessel** wird Wasser über einem Kohlefeuer heiß. Es wird zu Dampf. Der Dampf nimmt viel mehr Platz ein als Wasser und strömt in den **Zylinder**. Dort drückt er den **Kolben** zur Seite. Eine Stange gibt die Bewegung an das **Schwungrad** weiter. Das Rad dreht sich und treibt Maschinen an, zum Beispiel Spinnmaschinen und Webstühle.
 
-            Frühe Dampfmaschinen pumpten Wasser aus Bergwerken. Verbessert wurden sie von dem Schotten James Watt. Seine Maschinen drehten ab den 1780er-Jahren Räder in Fabriken.
+            Frühe Dampfmaschinen pumpten Wasser aus Bergwerken. Die erste brauchbare baute Thomas Newcomen um 1712. Der Schotte James Watt verbesserte sie. Seine Maschinen drehten ab den 1780er-Jahren Räder in Fabriken.
           en: |
             In the **boiler** water is heated over a coal fire. It turns into steam. Steam takes up much more room than water and flows into the **cylinder**. There it pushes the **piston** to one side. A rod passes the movement to the **flywheel**. The wheel turns and drives machines, for example spinning machines and looms.
 
-            Early steam engines pumped water out of mines. The Scot James Watt improved them. From the 1780s his engines turned wheels in factories.
+            Early steam engines pumped water out of mines. Thomas Newcomen built the first useful one about 1712. The Scot James Watt improved it. From the 1780s his engines turned wheels in factories.
       - type: definition
         term: { de: "Dampfmaschine", en: "Steam engine" }
         explanation:
@@ -80,13 +80,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Arbeit:** Fabriken waren nicht mehr an Flüsse gebunden. Sie entstanden in Städten und nahe bei Kohle. Die Maschine bestimmte den Takt, nicht mehr die Kraft der Menschen.
+            **Arbeit:** Fabriken waren nun weniger an Flüsse gebunden. Sie entstanden in Städten und nahe bei Kohle. Die Maschine bestimmte den Takt, nicht mehr die Kraft der Menschen.
 
-            **Verkehr:** Die erste Eisenbahn mit Dampflok für Reisende und Waren fuhr 1825 in England. Seit 1830 verband eine Strecke die Städte Liverpool und Manchester. Kohle, Eisen und Waren kamen schnell und billig an. Eine frühe Eisenbahn fuhr etwa so schnell wie 4 Postkutschen, ungefähr 40 km in der Stunde.
+            **Verkehr:** Die erste Eisenbahn mit Dampflok für Reisende und Waren fuhr 1825 in England. Seit 1830 verband eine Strecke die Städte Liverpool und Manchester. Kohle, Eisen und Waren kamen schnell und billig an. Eine frühe Eisenbahn war etwa viermal so schnell wie eine Postkutsche, ungefähr 40 km in der Stunde.
           en: |
-            **Work:** Factories no longer had to stand by rivers. They appeared in towns and near coal. The machine set the pace, no longer the strength of people.
+            **Work:** Factories were now less tied to rivers. They appeared in towns and near coal. The machine set the pace, no longer the strength of people.
 
-            **Transport:** The first railway with a steam locomotive for passengers and goods ran in 1825 in England. From 1830 a line joined the cities of Liverpool and Manchester. Coal, iron and goods arrived quickly and cheaply. An early train went about as fast as 4 stagecoaches, roughly 40 km an hour.
+            **Transport:** The first railway with a steam locomotive for passengers and goods ran in 1825 in England. From 1830 a line joined the cities of Liverpool and Manchester. Coal, iron and goods arrived quickly and cheaply. An early train was about four times as fast as a stagecoach, roughly 40 km an hour.
   - type: section
     id: uebung
     title: { de: "Üben", en: "Practise" }
@@ -193,8 +193,8 @@ blocks:
           - answer: 8
             message:
               {
-                de: "8 Stunden braucht die Postkutsche. Gefragt ist die Eisenbahn: Teile 80 durch 40.",
-                en: "8 hours is what the stagecoach needs. The question is about the train: divide 80 by 40.",
+                de: "8 Stunden braucht die Postkutsche. Gefragt ist die Eisenbahn: Rechne mit der Geschwindigkeit der Bahn.",
+                en: "8 hours is what the stagecoach needs. The question is about the train: use the speed of the train.",
               }
         explanation:
           de: 80 geteilt durch 40 ist 2. Die Postkutsche brauchte 8 Stunden, also viermal so lang.

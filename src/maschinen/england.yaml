@@ -68,7 +68,7 @@ blocks:
             Die **Industrialisierung** begann um 1760 in England. Arbeit, die vorher Menschen mit der Hand taten, machten nun Maschinen in Fabriken. Es kamen mehrere Gründe zusammen:
 
             - **Kohle und Eisen:** Beides lag im Land und oft nah beieinander. Kohle gab Energie, Eisen gab Maschinen.
-            - **Kolonien und Handel:** Aus den **Kolonien** kamen **Rohstoffe** wie Baumwolle. Dort und in Europa kauften Menschen die fertigen Stoffe.
+            - **Kolonien und Handel:** Aus den **Kolonien** kamen **Rohstoffe** wie Baumwolle. Die Baumwolle wurde oft von versklavten Menschen auf Plantagen angebaut. Dort und in Europa kauften Menschen die fertigen Stoffe, und Indiens eigene Weber wurden verdrängt.
             - **Geld:** Kaufleute hatten **Kapital**, also Geld zum Anlegen. Sie bezahlten Fabriken und Erfindungen.
             - **Mehr Essen, mehr Menschen:** Neue Anbauweisen brachten höhere Ernten. Menschen vom Land suchten Arbeit in der Stadt.
             - **Erfindungen:** Zuerst die Textilindustrie: Spinnmaschinen und mechanische Webstühle machten Stoffe schnell und billig.
@@ -76,7 +76,7 @@ blocks:
             **Industrialisation** began in England about 1760. Work that people had done by hand was now done by machines in factories. Several reasons came together:
 
             - **Coal and iron:** Both lay in the country, often close together. Coal gave energy, iron gave machines.
-            - **Colonies and trade:** The **colonies** supplied **raw materials** such as cotton. There and in Europe people bought the finished cloth.
+            - **Colonies and trade:** The **colonies** supplied **raw materials** such as cotton. The cotton was often grown by enslaved people on plantations. There and in Europe people bought the finished cloth, and India's own weavers were pushed out.
             - **Money:** Merchants had **capital**, that is money to invest. They paid for factories and inventions.
             - **More food, more people:** New farming methods gave bigger harvests. People from the countryside looked for work in the towns.
             - **Inventions:** First the textile industry: spinning machines and mechanical looms made cloth fast and cheap.
@@ -122,7 +122,7 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Mehr Kohle heißt: mehr Energie für Maschinen und Eisenöfen. Die Kurve steigt nach 1800 besonders steil."
+              de: "Mehr Kohle heißt: mehr Energie für Maschinen und Eisenöfen. Die Zahlen steigen nach 1800 besonders steil."
               en: More coal means more energy for machines and iron furnaces. The numbers rise especially steeply after 1800.
   - type: section
     id: uebung
@@ -213,7 +213,7 @@ blocks:
       - type: number
         id: england-kohle
         text:
-          de: "Wie viel mal so viel Steinkohle wie 1800 wurde 1850 in Großbritannien gefördert? Lies die Tabelle."
+          de: "Wie oft so viel Steinkohle wie 1800 wurde 1850 in Großbritannien gefördert? Lies die Tabelle."
           en: "How many times as much hard coal as in 1800 was mined in Great Britain in 1850? Read the table."
         answer: 5
         tolerance: 0
@@ -221,8 +221,8 @@ blocks:
           - answer: 40
             message:
               {
-                de: "40 ist der Unterschied in Millionen Tonnen. Gefragt ist, wie oft die Menge von 1800 in die von 1850 passt: Teile 50 durch 10.",
-                en: "40 is the difference in million tonnes. The question is how many times the 1800 amount fits into the 1850 amount: divide 50 by 10.",
+                de: "40 ist der Unterschied in Millionen Tonnen. Gefragt ist, wie oft die Menge von 1800 in die von 1850 passt: Vergleiche die beiden Mengen.",
+                en: "40 is the difference in million tonnes. The question is how many times the 1800 amount fits into the 1850 amount: compare the two amounts.",
               }
         explanation:
           de: 50 geteilt durch 10 ist 5. Die Förderung stieg auf das Fünffache.
@@ -230,12 +230,12 @@ blocks:
       - type: true-false
         id: england-eisenbahn
         text:
-          de: "Die Industrialisierung begann mit der Eisenbahn, danach kamen die ersten Fabriken."
-          en: "Industrialisation began with the railway, and the first factories came afterwards."
-        answer: false
+          de: "Am Anfang der Industrialisierung standen Spinnmaschinen in der Textilindustrie."
+          en: "At the start of industrialisation stood spinning machines in the textile industry."
+        answer: true
         explanation:
-          de: Die Industrialisierung begann in der Textilindustrie mit Spinnmaschinen. Die Eisenbahn kam später dazu und trieb sie weiter an.
-          en: Industrialisation began in the textile industry with spinning machines. The railway came later and drove it on.
+          de: Die Industrialisierung begann in der Textilindustrie mit Spinnmaschinen und mechanischen Webstühlen.
+          en: Industrialisation began in the textile industry with spinning machines and mechanical looms.
       - type: ordering
         id: england-kette
         text:
