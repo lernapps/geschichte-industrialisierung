@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Das brauchst du hier, en: What you need here }
+recap: geschichte/merkantilismus
+blocks:
+  - type: section
+    id: wiederholung
+    title: { de: Kannst du das schon?, en: Can you do this already? }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Merkantilismus.** Ich kann erklären, wie der Staat im Merkantilismus die Wirtschaft lenkte, um reich und mächtig zu werden.
+
+            Kurz gesagt: Fürsten im Absolutismus wollten viel Geld in der Staatskasse. Darum förderten sie Manufakturen, also große Werkstätten mit Arbeitsteilung, und verkauften mehr ins Ausland, als sie von dort kauften. Zölle schützten die eigenen Waren.
+          en: |
+            **Mercantilism.** I can explain how the state steered the economy under mercantilism to become rich and powerful.
+
+            In short: absolute rulers wanted a full treasury. So they supported manufactories, large workshops with division of labour, and sold more abroad than they bought. Customs duties protected their own goods.
+      - type: self-test
+        question:
+          de: Warum förderte ein Fürst im Merkantilismus Manufakturen?
+          en: Why did a ruler under mercantilism support manufactories?
+        options:
+          - text:
+              {
+                de: Er wollte mehr Waren verkaufen und so die Staatskasse füllen.,
+                en: He wanted to sell more goods and so fill the treasury.,
+              }
+            correct: true
+            info:
+              {
+                de: "Ja: Waren aus eigenen Werkstätten brachten Geld ins Land.",
+                en: "Yes: goods from his own workshops brought money into the country.",
+              }
+          - text: { de: Er wollte, dass alle Menschen gleich viel verdienen., en: He wanted everyone to earn the same. }
+            correct: false
+            info:
+              {
+                de: "Nein: Es ging dem Staat um seine Macht und sein Geld, nicht um Gleichheit.",
+                en: "No: the state cared about its power and money, not about equality.",
+              }
+          - text:
+              {
+                de: Er wollte die Zünfte stärken und neue Werkstätten verbieten.,
+                en: He wanted to strengthen the guilds and ban new workshops.,
+              }
+            correct: false
+            info:
+              {
+                de: "Nein: Manufakturen waren neue, große Werkstätten, die der Staat gerade förderte.",
+                en: "No: manufactories were new, large workshops that the state promoted.",
+              }
