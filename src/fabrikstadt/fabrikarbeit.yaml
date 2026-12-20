@@ -23,7 +23,7 @@ blocks:
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: 1840, bis: 1900, name: { de: "Fabrikzeit", en: "Factory age" } }
+          abschnitt: { von: 1840, bis: 1900, name: { de: "Fabrikzeit", en: "Factories" } }
           frueher:
             - { name: { de: "Reformation", en: "Reformation" }, jahr: 1517 }
             - { name: { de: "Absolutismus", en: "Absolutism" }, jahr: 1661 }
