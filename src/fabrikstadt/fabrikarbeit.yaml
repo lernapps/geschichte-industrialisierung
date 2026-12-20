@@ -130,6 +130,17 @@ blocks:
         text:
           de: Eine **Fabrikordnung** sind die Regeln, die der Besitzer seinen Arbeitern vorgab. Diese hier ist **erfunden** und nach echten Ordnungen aus der Zeit um 1850 nachgebaut. Sie ist also eine Darstellung von uns, kein Überrest aus der Zeit.
           en: A **factory rule book** is the rules the owner gave his workers. This one is **invented** and rebuilt after real ones from around 1850. So it is a presentation by us, not a remnant from the time.
+      - type: figure
+        image: images/borsig-werk-moabit-1900.jpg
+        alt:
+          de: Historische Luftaufnahme eines Fabrikgeländes mit Backsteingebäuden, Werkstor und einer Kirche im Hintergrund.
+          en: Historic elevated photograph of a factory site with brick buildings, a gate and a church in the background.
+        caption:
+          de: Das Borsig-Werk in Berlin-Moabit um 1900 – Berlin war eine der großen deutschen Fabrikstädte.
+          en: The Borsig works in Berlin-Moabit around 1900 – Berlin was one of Germany's great factory cities.
+        source: https://commons.wikimedia.org/wiki/File:1900_borsig_moabit_01.jpg
+        author: unbekannt
+        licence: gemeinfrei
       - type: quote
         text:
           de: "Die Arbeit beginnt um 6 Uhr morgens und endet um 19 Uhr. Eine Stunde Mittagspause ist erlaubt.
@@ -208,6 +219,17 @@ blocks:
         text:
           de: Auch Kinder arbeiteten in Fabriken, denn Familien brauchten jeden Lohn. Preußen erließ 1839 ein **Regulativ**, also eine Verordnung. Hier steht es in **eigener Nacherzählung**, nicht im Wortlaut.
           en: Children also worked in factories, because families needed every wage. Prussia issued a **regulation** in 1839. Here it stands in **my own retelling**, not in the original words.
+      - type: figure
+        image: images/hine-spinnerin-baumwollspinnerei-1908.jpg
+        alt:
+          de: Schwarz-weiß-Foto eines jungen Mädchens, das an einer langen Spinnmaschine mit vielen Garnspulen arbeitet; daneben ein kleineres Kind.
+          en: Black-and-white photo of a young girl working at a long spinning frame with many bobbins; a smaller child stands beside her.
+        caption:
+          de: "Kinderarbeit: Ein Mädchen bedient 1908 in einer Baumwollspinnerei in North Carolina eine Spinnmaschine."
+          en: "Child labour: in 1908 a girl tends a spinning machine in a cotton mill in North Carolina."
+        source: https://commons.wikimedia.org/wiki/File:Spinner_in_Vivian_Cotton_Mills._Been_at_it_2_years._Where_will_her_good_looks_be_in_10_years%5E_Cherryville,_N.C._-_NARA_-_523111.jpg
+        author: Lewis Wickes Hine
+        licence: gemeinfrei
       - type: quote
         text:
           de: Kinder unter 9 Jahren dürfen in Fabriken nicht arbeiten. Jugendliche unter 16 Jahren dürfen höchstens 10 Stunden am Tag arbeiten. Nachts und sonntags ist ihre Arbeit verboten.

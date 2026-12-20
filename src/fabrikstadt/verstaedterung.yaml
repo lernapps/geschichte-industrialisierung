@@ -105,6 +105,17 @@ blocks:
             **Heinrich Feldmann** (factory owner, invented): “I live up on the hill. The air is better there than by the chimneys.”
 
             "
+      - type: figure
+        image: images/kaiser-tempo-der-gruenderjahre-1865.jpg
+        alt:
+          de: Gemälde einer Baustelle am Stadtrand mit hohen neuen Wohnhäusern und Pferdewagen im Vordergrund.
+          en: Painting of a building site on the city edge with tall new apartment blocks and horse carts in the foreground.
+        caption:
+          de: "„Tempo der Gründerjahre“: Neue Mietshäuser entstehen in Berlin, Gemälde von Friedrich Kaiser, 1865."
+          en: '"Tempo of the Gründerzeit": new tenement blocks going up in Berlin, painting by Friedrich Kaiser, 1865.'
+        source: https://commons.wikimedia.org/wiki/File:Kaiser,_Friedrich_-_Tempo_der_Gr%C3%BCnderjahre.jpg
+        author: Friedrich Kaiser (1815–1889)
+        licence: gemeinfrei
       - type: definition
         term:
           de: Verstädterung

@@ -124,6 +124,17 @@ blocks:
             The scene is set somewhat later, around 1870. These are invented figures, but similar responses really existed: large firms like Krupp in Essen built estates for their workers. Churches founded clubs, for example Adolph Kolping from 1849 the Catholic journeymen's associations for young craftsmen. Workers joined together in trade unions and parties. The state introduced first protective laws, for example in 1839 against child labour.
 
             "
+      - type: figure
+        image: images/krupp-fabrik-essen-1880.jpg
+        alt:
+          de: Breites historisches Panorama einer Fabrikanlage mit vielen rauchenden Schornsteinen.
+          en: Wide historic panorama of a factory complex with many smoking chimneys.
+        caption:
+          de: Die Kruppsche Gussstahlfabrik in Essen 1880 – ein Werk mit tausenden Arbeitern.
+          en: The Krupp cast-steel factory in Essen in 1880 – a works with thousands of workers.
+        source: https://commons.wikimedia.org/wiki/File:Krupp_factory_1880.jpg
+        author: unbekannt
+        licence: gemeinfrei
       - type: definition
         term:
           de: Gewerkschaft

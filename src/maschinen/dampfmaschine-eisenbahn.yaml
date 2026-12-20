@@ -162,6 +162,17 @@ blocks:
             **Transport:** The first railway with a steam locomotive for passengers and goods ran in 1825 in England. From 1830 a line joined the cities of Liverpool and Manchester. Coal, iron and goods arrived quickly and cheaply. An early train was about four times as fast as a stagecoach, roughly 40 km an hour.
 
             "
+      - type: figure
+        image: images/adler-lokomotive-1850er.jpg
+        alt:
+          de: Schwarz-weiße Fotografie einer frühen Dampflokomotive mit hohem Schornstein, großen Speichenrädern und Tender.
+          en: Black-and-white photograph of an early steam locomotive with a tall chimney, large spoked wheels and a tender.
+        caption:
+          de: Die Lokomotive „Adler“ auf einer Fotografie aus den 1850er Jahren. Sie fuhr 1835 als erste Dampflok in Deutschland.
+          en: The locomotive "Adler" in a photograph from the 1850s. In 1835 it was the first steam locomotive to run in Germany.
+        source: https://commons.wikimedia.org/wiki/File:Adler_Originalfoto.jpg
+        author: unbekannt
+        licence: gemeinfrei
   - type: section
     id: uebung
     title:

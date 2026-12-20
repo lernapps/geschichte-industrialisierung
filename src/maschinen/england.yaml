@@ -149,6 +149,17 @@ blocks:
             - **Inventions:** First the textile industry: spinning machines and mechanical looms made cloth fast and cheap.
 
             "
+      - type: figure
+        image: images/mcconnel-spinnerei-manchester-1820.jpg
+        alt:
+          de: Gemälde eines mehrstöckigen Backsteinfabrikgebäudes mit Schornstein an einem Kanal mit Booten.
+          en: Painting of a multi-storey brick factory building with a chimney beside a canal with boats.
+        caption:
+          de: Die Spinnerei McConnel & Company in Manchester um 1820 – eine der ersten großen Baumwollfabriken.
+          en: McConnel & Company's cotton mills in Manchester around 1820 – one of the first large cotton factories.
+        source: https://commons.wikimedia.org/wiki/File:McConnel_%26_Company_mills,_about_1820.jpg
+        author: unbekannt (Aquarell der Zeit; Scan von Stephen)
+        licence: gemeinfrei
       - type: definition
         term:
           de: Industrialisierung

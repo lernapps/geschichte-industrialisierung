@@ -33,6 +33,8 @@ Eigene SVG ohne Text in `src/images/` (Generator nicht im Repo): `dampfmaschine-
 
 ## Sources
 
+Historische Bilder (Fotos, Gemälde) liegen als Originale in `src/images/*.jpg` mit Nachweis (Quelle, Urheber, `gemeinfrei`); aus `vorgaben/bilder/geschichte-industrialisierung/`. Eine gezeichnete historische Person ist nicht erlaubt. Das US-Foto der Spinnerin (Hine, 1908) steht ausdrücklich als US-Foto in der Unterschrift. Das Foto eines Berliner Hinterhofs von 1952 (CC BY-SA) ist nicht eingebaut.
+
 Lernlandkarte Geschichte; Fachliteratur aus dem Gedächtnis (Zollverein 1834, Nürnberg–Fürth 1835, Regulativ 1839, Manifest 1848). Fabrikordnung und alle Figuren sind erfunden und so gekennzeichnet; das Regulativ ist eigene Nacherzählung; das Manifest ist im deutschen Wortlaut zitiert (gemeinfrei). Ungeprüft: Streckeneröffnungen der Karte, Einwohner- und Kohlezahlen (gerundet), Zahl der Kinder in Kinderarbeit heute („mehr als 100 Millionen“).
 
 ## Adding a chapter or round

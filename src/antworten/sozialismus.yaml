@@ -40,6 +40,17 @@ blocks:
         text:
           de: 1848 schrieben **Karl Marx** und **Friedrich Engels** das **Kommunistische Manifest**. Es ist ein Programm, das Arbeiter zum gemeinsamen Handeln aufruft. Das Original von 1848 ist gemeinfrei. Die zwei Sätze stehen hier im Wortlaut der deutschen Ausgabe.
           en: In 1848 **Karl Marx** and **Friedrich Engels** wrote the **Communist Manifesto**. It is a programme that calls workers to act together. The original of 1848 is in the public domain. The two sentences stand here in the wording of the German edition, with an English rendering of my own.
+      - type: figure
+        image: images/karl-marx-1875.jpg
+        alt:
+          de: Schwarz-weiß-Porträt eines älteren Mannes mit langem weißem Bart und Haar, im Anzug auf einem Stuhl sitzend.
+          en: Black-and-white portrait of an older man with a long white beard and hair, seated in a suit on a chair.
+        caption:
+          de: Karl Marx auf einer Fotografie von 1875. Seine Ideen prägten die Arbeiterbewegung.
+          en: Karl Marx in a photograph from 1875. His ideas shaped the labour movement.
+        source: https://commons.wikimedia.org/wiki/File:Karl_Marx_001.jpg
+        author: John Jabez Edwin Mayall (Fotograf, † 1901)
+        licence: gemeinfrei
       - type: quote
         text:
           de: Die Geschichte aller bisherigen Gesellschaft ist die Geschichte von Klassenkämpfen.
