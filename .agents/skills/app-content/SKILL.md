@@ -5,59 +5,43 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Geschichte, Strang `geschichte/revolutionen` der Lernlandkarte (https://lernapps.net/apps/map/geschichte/). Keine Klassenstufe in Texten. Orientierung: Lehrpläne HE, BY, NW laut `.vibe/research-geschichte.md` in lernapps/apps (von hier nicht gelesen, ungeprüft). Die Karte gilt vor dem Lehrplan.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel `maschinen` (src/maschinen/): `recap` (merkantilismus, Wiederholung), `england` (industrialisierung-england: Ich kann erklären, warum die Industrialisierung in England begann), `dampfmaschine-eisenbahn` (dampfmaschine-und-eisenbahn), `deutschland` (industrialisierung-deutschland). Kapitel `fabrikstadt`: `fabrikarbeit`, `verstaedterung`, `soziale-frage`. Kapitel `antworten`: `antworten` (antworten-auf-die-soziale-frage), `sozialismus` (sozialismus-und-kommunismus). Übungs-ids tragen das Seitenkürzel: `england-*`, `dampf-*`, `de-*`, `fa-*`, `vs-*`, `sf-*`, `aw-*`, `sk-*`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Seite: Section `einstieg` (Leitfrage oder Ziel, Stimmen, Bild), erklärende Sections, `uebung` mit mindestens vier Übungen von Erkennen bis Anwenden, am Kapitelende `rueckblick` oder `urteil`. Erste Seite jedes Kapitels: `ZeitstrahlAnzeige` (G-01). Quellen: `quote` mit Herkunft plus Quellenkärtchen als `table` mit `rowHeaders`. Stimmen als `text` „**Name** (Rolle, erfunden): …“. Figuren: Familie Brandt (Wilhelm, Anna, Karl, Lina), Fabrikbesitzer Feldmann, Pfarrer Lenz, alle erfunden. Gegenwartsbezug: Section `heute` auf `sozialismus`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“ (de) und „you“ (en), einfache Sprache. Fachwörter beim ersten Vorkommen auf jeder Seite erklären und einmal als `definition` ins Glossar: Industrialisierung, Kolonie, Rohstoff, Kapital, Dampfmaschine, Lokomotive, Zollverein, Verstädterung, Mietskaserne, Schlafgänger, Soziale Frage, Gewerkschaft, Streik, Sozialismus, Kommunismus, Proletariat. Ein Begriff nur einmal definieren. Jahre: „1850“, „19. Jahrhundert“. Zahlen sind gerundet und heißen „rund“.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Ordnen (`ordering`) ohne Zahl in den Optionen (Beispiel `dampf-ablauf`); Zuordnen (`matching`, Beispiel `aw-zuordnen`, mit Bild `dampf-teile`); Begründung wählen (`multiple-choice`, `england-gruende`); Statistik lesen (`number` mit `mistakes`, `england-kohle`, `de-netz`); Wahr/falsch mit Grund (`true-false`); Urteil (`single-choice` `aw-urteil`, `de-urteil`, `sf-urteil`). Falsche Optionen sind gleich lang und glaubhaft.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Eigene SVG ohne Text in `src/images/` (Generator nicht im Repo): `dampfmaschine-1/2.svg`, `industriestadt-1/2.svg`, gezeigt als `labelled-figure`; Quelle „eigene Zeichnung“, CC0-1.0. Karte: `KarteAnzeige` (G-02, Kopie aus lernapps/geschichte-griechenland, Commit fd1543a) mit Grundkarte Europa (`src/data/europa-grundkarte.yaml`, aus lernapps/geschichte-frankenreich 41bbcaf) und `eisenbahn-gebiete.yaml`/`eisenbahn-orte.yaml`: Strecken stark vereinfacht als gerade Verbindungen. Zeitstrahl: `ZeitstrahlAnzeige` (G-01, Kopie aus geschichte-zeit-und-quellen 1c37655); der Balkenname muss kurz sein, sonst läuft er bei 360 px über.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte Geschichte; Fachliteratur aus dem Gedächtnis (Zollverein 1834, Nürnberg–Fürth 1835, Regulativ 1839, Manifest 1848). Fabrikordnung und alle Figuren sind erfunden und so gekennzeichnet; das Regulativ ist eigene Nacherzählung; das Manifest ist im deutschen Wortlaut zitiert (gemeinfrei). Ungeprüft: Streckeneröffnungen der Karte, Einwohner- und Kohlezahlen (gerundet), Zahl der Kinder in Kinderarbeit heute („mehr als 100 Millionen“).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenz in der Karte suchen. 2. Ordner `src/<kapitel>/` mit `chapter.yaml`, Kapitel in `src/app.yaml` listen. 3. Seitendatei de/en nach dem Muster von `src/maschinen/england.yaml`. 4. Texte in Flow-Maps mit „: “ oder „, “ in Anführungszeichen setzen. 5. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`. 6. Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Texte mit „: “ oder „, “ in Flow-Maps immer in Anführungszeichen (YAML-Fehler).
+- Balkenname des Zeitstrahls kurz halten (Überlauf bei 360 px).
+- Tabellenzellen und `source` brauchen beide Sprachen als Map.
+- `ordering` ohne Ziffern in den Optionen.
