@@ -1,6 +1,0 @@
-# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: Antworten auf die Soziale Frage, en: Answers to the social question }
-summary:
-  de: Was Unternehmer, Kirchen und Arbeiter taten und was Sozialismus und Kommunismus wollten.
-  en: What owners, churches and workers did, and what socialism and communism wanted.
-pages: [antworten, sozialismus]

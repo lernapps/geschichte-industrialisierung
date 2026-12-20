@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: { de: Das brauchst du hier, en: What you need here }
+title: { de: "Das brauchst du hier", en: "What you need here" }
 recap: geschichte/merkantilismus
 blocks:
   - type: section
     id: wiederholung
-    title: { de: Kannst du das schon?, en: Can you do this already? }
+    title: { de: "Kannst du das schon?", en: "Can you do this already?" }
     blocks:
       - type: text
         text:
@@ -32,7 +32,8 @@ blocks:
                 de: "Ja: Waren aus eigenen Werkstätten brachten Geld ins Land.",
                 en: "Yes: goods from his own workshops brought money into the country.",
               }
-          - text: { de: Er wollte, dass alle Menschen gleich viel verdienen., en: He wanted everyone to earn the same. }
+          - text:
+              { de: "Er wollte, dass alle Menschen gleich viel verdienen.", en: "He wanted everyone to earn the same." }
             correct: false
             info:
               {
