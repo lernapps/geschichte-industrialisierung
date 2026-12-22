@@ -108,8 +108,8 @@ blocks:
               en: "10"
       - type: text
         text:
-          de: "Die Arbeitszeit sank also. Trotzdem war sie auch um 1900 noch lang."
-          en: "So working hours went down. Even so, they were still long around 1900."
+          de: "Die Arbeitszeit sank also. Trotzdem war sie auch um 1900 noch lang. Die Tabelle nennt Stunden pro Tag. Für eine Woche musst du alle sechs Arbeitstage zählen: 12 Stunden am Tag sind 72 Stunden in der Woche."
+          en: "So working hours went down. Even so, they were still long around 1900. The table gives hours per day. For a week you have to count all six working days: 12 hours a day are 72 hours a week."
   - type: section
     id: uebung
     title:
@@ -178,8 +178,8 @@ blocks:
               en: The owner set rules and wages, the workers had no say.
             correct: true
             info:
-              de: "Ja: Deshalb schlossen sich Arbeiter später zusammen, in Gewerkschaften. So konnten sie gemeinsam Forderungen stellen."
-              en: "Yes: that is why workers later joined together, in trade unions. This way they could make demands together."
+              de: "Ja: Deshalb schlossen sich viele Arbeiter später zusammen, um gemeinsam Forderungen zu stellen."
+              en: "Yes: that is why many workers later joined together to make demands together."
         explanation:
           de: "Zur Sozialen Frage gehörten niedrige Löhne, lange Arbeitszeit, enges Wohnen, fehlende Absicherung und fehlende Mitsprache."
           en: "The Social Question included low wages, long working hours, cramped homes, no safety net and no say."

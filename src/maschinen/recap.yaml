@@ -48,12 +48,12 @@ blocks:
               de: "Ja: Waren aus eigenen Werkstätten brachten Geld ins Land."
               en: "Yes: goods from his own workshops brought money into the country."
           - text:
-              de: Er wollte die Zünfte stärken und neue Werkstätten verbieten.
-              en: He wanted to strengthen the guilds and ban new workshops.
+              de: Er wollte die Zölle abschaffen, damit fremde Waren billiger werden.
+              en: He wanted to abolish customs duties so that foreign goods became cheaper.
             correct: false
             info:
-              de: "Nein: Manufakturen waren neue, große Werkstätten, die der Staat gerade förderte."
-              en: "No: manufactories were new, large workshops that the state promoted."
+              de: "Nein: Der Staat verlangte Zölle auf fremde Waren, damit die eigenen im Vorteil waren."
+              en: "No: the state charged duties on foreign goods to give its own goods an advantage."
 scope:
   de: "Wiederholung Merkantilismus: Fürsten im Absolutismus lenkten die Wirtschaft, um Geld und Macht zu gewinnen:
     Förderung von Manufakturen mit Arbeitsteilung, mehr ins Ausland verkaufen als dort kaufen, Zölle zum Schutz

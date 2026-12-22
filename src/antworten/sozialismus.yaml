@@ -274,12 +274,12 @@ blocks:
           en: What is true about socialists and communists in the 19th century? Choose everything that is right.
         options:
           - text:
-              de: Alle Sozialisten und Kommunisten wollten Privateigentum an Wohnungen abschaffen.
-              en: All socialists and communists wanted to abolish private ownership of homes.
+              de: Sozialisten wollten, dass jede Fabrik einem einzigen Besitzer gehört.
+              en: Socialists wanted every factory to belong to a single owner.
             correct: false
             info:
-              de: "Nein: Es ging um das Eigentum an Fabriken und Maschinen, den Produktionsmitteln."
-              en: "No: it was about the ownership of factories and machines, the means of production."
+              de: "Nein: Die Fabriken sollten der Gemeinschaft gehören oder von ihr gelenkt werden."
+              en: "No: factories should belong to the community or be steered by it."
           - text:
               de: Marx und Engels hielten eine Revolution der Arbeiter für nötig.
               en: Marx and Engels thought a revolution of the workers necessary.
@@ -288,12 +288,12 @@ blocks:
               de: "Ja: Sie wollten, dass die Arbeiter die Macht übernehmen."
               en: "Yes: they wanted the workers to take power."
           - text:
-              de: Marx und Engels waren selbst Fabrikbesitzer und kannten die Arbeit aus eigener Anschauung.
-              en: Marx and Engels were factory owners themselves and knew the work first-hand.
+              de: Marx und Engels glaubten, dass die Besitzer freiwillig nachgeben werden.
+              en: Marx and Engels believed that the owners would give way of their own accord.
             correct: false
             info:
-              de: "Nein: Engels leitete zwar eine Fabrik seiner Familie, aber Marx war Schriftsteller. Hier zählen ihre Ideen."
-              en: "No: Engels did run a factory for his family, but Marx was a writer. What matters here are their ideas."
+              de: "Nein: Das glaubten sie nicht. Deshalb hielten sie eine Revolution für nötig."
+              en: "No: they did not believe that. So they thought a revolution was needed."
           - text:
               de: Andere Sozialisten wollten ihr Ziel durch Reformen und Wahlen erreichen.
               en: Other socialists wanted to reach their aim through reforms and elections.
@@ -366,8 +366,8 @@ blocks:
               en: Every firm sets its rules alone, no law exists for this.
             correct: false
             info:
-              de: "Nein: Arbeitsrecht legt heute Mindestregeln fest."
-              en: "No: labour law sets minimum rules today."
+              de: "Nein: Gesetze legen heute Mindestregeln fest."
+              en: "No: laws set minimum rules today."
           - text:
               de: Gesetze verbieten Kinderarbeit und schützen Jugendliche bei der Arbeit.
               en: Laws forbid child labour and protect young people at work.

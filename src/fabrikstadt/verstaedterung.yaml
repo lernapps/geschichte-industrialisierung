@@ -22,12 +22,12 @@ blocks:
           de:
             "Auf dieser Seite geht es um zwei Fragen: **Warum wuchsen die Städte so schnell, und wie wohnten die Menschen dort?**
 
-            Wo wohnten die Arbeiter in einer Industriestadt, und wo der Fabrikbesitzer? Das zeigt dir die Zeichnung der Stadt, in der die Familie Brandt lebt.
+            Wo wohnten die Arbeiter in einer Industriestadt, und wo der Fabrikbesitzer? Suche beides in der Zeichnung der Stadt, in der die Familie Brandt lebt.
 
             "
           en: "This page is about two questions: **Why did the towns grow so fast, and how did people live there?**
 
-            Where did the workers live in an industrial town, and where did the factory owner live? The drawing of the Brandt family's town shows you.
+            Where did the workers live in an industrial town, and where did the factory owner live? Find both in the drawing of the Brandt family's town.
 
             "
       - type: labelled-figure
@@ -67,7 +67,7 @@ blocks:
             x: 92
             y: 55
             text:
-              de: Zeche
+              de: Zeche (Kohlebergwerk)
               en: Coal mine
         source:
           de: eigene Zeichnung
@@ -145,8 +145,8 @@ blocks:
           en: A person who rents just a bed for the night, often in another family's home.
       - type: text
         text:
-          de: "Wie schnell konnte eine Industriestadt wachsen? Die Tabelle zeigt es am Beispiel der Stadt Essen."
-          en: "How fast could an industrial town grow? The table shows it using the town of Essen as an example."
+          de: "Wie schnell konnte eine Industriestadt wachsen? Die Tabelle zeigt es am Beispiel der Stadt Essen. Wie viele Male so groß eine Stadt wurde, findest du durch Teilen: die neuere Zahl geteilt durch die ältere. Minus rechnen sagt dir nur, wie viele Menschen dazukamen."
+          en: "How fast could an industrial town grow? The table shows it using the town of Essen as an example. To find how many times as big a town became, you divide: the newer number by the older one. Subtracting only tells you how many people were added."
       - type: table
         caption:
           de: Einwohner der Stadt Essen, gerundet

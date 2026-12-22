@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 5
-failedChecks: { checks-pass: 9, usable-at-360px: 6 }
+failedChecks: { checks-pass: 10, usable-at-360px: 6 }
 ---
 
 # Plan: geschichte-industrialisierung, first version

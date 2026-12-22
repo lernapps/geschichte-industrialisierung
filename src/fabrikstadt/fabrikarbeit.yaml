@@ -24,7 +24,7 @@ blocks:
 
             Auf dieser Seite geht es zuerst um die Arbeit. Am Ende kannst du beschreiben, wie Männer, Frauen und Kinder arbeiteten und warum sie das taten.
 
-            Wann spielt das alles? Das zeigt dir der Zeitstrahl.
+            Wann spielt das alles? Schau auf den Zeitstrahl: In welcher Epoche liegt der Balken?
 
             "
           en:
@@ -32,7 +32,7 @@ blocks:
 
             This page starts with work. At the end you can describe how men, women and children worked and why they did so.
 
-            When does all this happen? The timeline shows you.
+            When does all this happen? Look at the timeline: in which epoch is the bar?
 
             "
       - type: vue-component
@@ -47,23 +47,19 @@ blocks:
               en: Factories
           frueher:
             - name:
-                de: Reformation
-                en: Reformation
-              jahr: 1517
-            - name:
                 de: Absolutismus
                 en: Absolutism
               jahr: 1661
           texte:
             massstab:
-              de: "Maßstab: große Zeitleiste"
+              de: "Maßstab: großer Zeitstrahl"
               en: "Scale: the big timeline"
             kaestchen:
-              de: Der Strahl zeigt die Epochen.
-              en: The line shows the epochs.
+              de: Der Zeitstrahl zeigt die Epochen.
+              en: The timeline shows the epochs.
             satz:
-              de: "Zeitstrahl: Die Fabrikstadt entsteht von etwa 1840 bis 1900, nach Reformation und Absolutismus."
-              en: "Timeline: the factory town grows from about 1840 to 1900, after the Reformation and absolutism."
+              de: "Zeitstrahl: Die Fabrikstadt entsteht von etwa 1840 bis 1900, nach dem Absolutismus."
+              en: "Timeline: the factory town grows from about 1840 to 1900, after absolutism."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -98,8 +94,8 @@ blocks:
               de: Ausschnitt
               en: Close-up
         nojs:
-          de: "Zeitstrahl: Die Fabrikstadt entsteht von etwa 1840 bis 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661)."
-          en: "Timeline: the factory town grows from about 1840 to 1900. Before it come the Reformation (1517) and absolutism (about 1661)."
+          de: "Zeitstrahl: Die Fabrikstadt entsteht von etwa 1840 bis 1900. Davor liegt der Absolutismus (um 1661)."
+          en: "Timeline: the factory town grows from about 1840 to 1900. Before it comes absolutism (about 1661)."
       - type: text
         text:
           de:
@@ -111,7 +107,7 @@ blocks:
 
             **Anna Brandt** (Mutter, erfunden): „Ich nähe und spule zu Hause, solange es hell ist. Spulen heißt: Ich wickle Garn auf. Unsere Tochter **Lina** (8, erfunden) hilft mir dabei.“
 
-            Der Sohn **Karl** (11, erfunden) steht vor Sonnenaufgang auf und geht zu Fuß zur Spinnerei. Das ist eine Fabrik, in der Maschinen Garn spinnen. Dort wechselt er die Spulen. Das sind die Rollen, auf die sich das Garn wickelt. Mittags isst er Brot. Dann arbeitet er bis zum Abend.
+            Der Sohn **Karl** (11, erfunden) steht vor Sonnenaufgang auf und geht zu Fuß zur Spinnerei. Das ist eine Fabrik, in der Maschinen Garn spinnen. Dort wechselt er die Spulen. Das sind die Rollen, auf die sich das Garn wickelt. Mittags isst er Brot. Dann arbeitet er bis zum Abend. Zu Hause hilft er noch bei der Heimarbeit, auch wenn er müde ist.
 
             "
           en:
@@ -123,7 +119,7 @@ blocks:
 
             **Anna Brandt** (mother, invented): “I sew and wind thread at home as long as it is light. Our daughter **Lina** (8, invented) helps me.”
 
-            The son **Karl** (11, invented) gets up before sunrise and walks to the spinning mill. That is a factory where machines spin thread. There he changes the bobbins. These are the rolls that the thread is wound onto. At noon he eats bread. Then he works until evening.
+            The son **Karl** (11, invented) gets up before sunrise and walks to the spinning mill. That is a factory where machines spin thread. There he changes the bobbins. These are the rolls that the thread is wound onto. At noon he eats bread. Then he works until evening. At home he still helps with the home work, even when he is tired.
 
             "
   - type: section
@@ -134,8 +130,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Der Fabrikbesitzer wollte, dass seine Maschinen ohne Unterbrechung laufen. Dafür mussten alle pünktlich sein. Deshalb gab er eine **Fabrikordnung** vor: Regeln für seine Arbeiterinnen und Arbeiter. Die Ordnung auf dieser Seite ist **erfunden**. Wir haben sie nach echten Ordnungen aus der Zeit um 1850 nachgebaut. Sie ist also eine Darstellung von uns und kein Überrest aus der Zeit."
-          en: "The factory owner wanted his machines to run without a break. For that everybody had to be on time. So he set **factory rules**: rules for his workers. The rules on this page are **invented**. We rebuilt them after real rules from around 1850. So they are a presentation by us and not a remnant from the time."
+          de: "Der Fabrikbesitzer wollte, dass seine Maschinen ohne Unterbrechung laufen. Dafür mussten alle pünktlich sein. Deshalb gab er eine **Fabrikordnung** vor: Regeln für seine Arbeiterinnen und Arbeiter. Die Ordnung auf dieser Seite ist **erfunden**. Wir haben sie nach echten Ordnungen aus der Zeit um 1850 nachgebaut. Sie ist also eine Darstellung von uns und kein Überrest aus der Zeit. Wenn du sie liest, beachte: Die Mittagspause zählt nicht zur Arbeitszeit."
+          en: "The factory owner wanted his machines to run without a break. For that everybody had to be on time. So he set **factory rules**: rules for his workers. The rules on this page are **invented**. We rebuilt them after real rules from around 1850. So they are a presentation by us and not a remnant from the time. As you read them, note that the lunch break does not count as working time."
       - type: figure
         image: images/borsig-werk-moabit-1900.jpg
         alt:
@@ -375,12 +371,12 @@ blocks:
           en: Karl (11) works in the spinning mill. What was he allowed by the regulation of 1839?
         options:
           - text:
-              de: Er durfte nur halbtags arbeiten, weil Kinder bis 14 Schulpflicht hatten.
-              en: He was allowed to work only half days because children to 14 had to be at school.
+              de: Er durfte so lange arbeiten wie Erwachsene, nur sonntags nicht.
+              en: He was allowed to work as long as adults, only not on Sundays.
             correct: false
             info:
-              de: "Nein: Die Verordnung nannte keine Halbtagsarbeit."
-              en: "No: the regulation did not mention half-day work."
+              de: "Nein: Bis 16 Jahre waren höchstens 10 Stunden erlaubt, und nachts war die Arbeit verboten."
+              en: "No: up to 16 the limit was 10 hours, and night work was forbidden."
           - text:
               de: Er durfte gar nicht arbeiten, denn Kinderarbeit war überall verboten.
               en: He was not allowed to work at all, since child labour was forbidden everywhere.

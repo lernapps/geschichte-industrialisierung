@@ -31,6 +31,15 @@ Ordnen (`ordering`) ohne Zahl in den Optionen (Beispiel `dampf-ablauf`); Zuordne
 
 Eigene SVG ohne Text in `src/images/` (Generator nicht im Repo): `dampfmaschine-1/2.svg`, `industriestadt-1/2.svg`, gezeigt als `labelled-figure`; Quelle „eigene Zeichnung“, CC0-1.0. Karte: `KarteAnzeige` (G-02, Kopie aus lernapps/geschichte-griechenland, Commit fd1543a) mit Grundkarte Europa (`src/data/europa-grundkarte.yaml`, aus lernapps/geschichte-frankenreich 41bbcaf) und `eisenbahn-gebiete.yaml`/`eisenbahn-orte.yaml`: Strecken stark vereinfacht als gerade Verbindungen. Zeitstrahl: `ZeitstrahlAnzeige` (G-01, Kopie aus geschichte-zeit-und-quellen 1c37655); der Balkenname muss kurz sein, sonst läuft er bei 360 px über.
 
+## Components
+
+One line per component: name, page that introduces it (small scene: what you see, what you operate), use, terms, labels. Later pages only give the task.
+
+- Zeitstrahl (`ZeitstrahlAnzeige`): introduced on `england`; view only. Terms „Zeitstrahl“/"timeline", „Epoche“, „Balken“. Labels „Maßstab: großer Zeitstrahl“, „Ausschnitt“, „Eingetragen“, „Davor schon eingetragen“; earlier mark only Absolutismus (from the recap).
+- Karte (`KarteAnzeige`): introduced on `deutschland`; tap a year button (1835, 1840, 1850, 1870). Terms „Karte“/"map", „Strecke“, „Netz“, „Orte“. Labels: thick border and „(neu)“ for what was added, letters A–D on narrow screens.
+- Schaubild (`labelled-figure`, own drawings): introduced on `dampfmaschine-eisenbahn`; view only. Numbers in circles are „Marken“/"markers", list below the picture; red dot = turn of the wheel. Same label for the same building on every page („Zeche (Kohlebergwerk)“).
+- Kurve: none in this app.
+
 ## Sources
 
 Historische Bilder (Fotos, Gemälde) liegen als Originale in `src/images/*.jpg` mit Nachweis (Quelle, Urheber, `gemeinfrei`); aus `vorgaben/bilder/geschichte-industrialisierung/`. Eine gezeichnete historische Person ist nicht erlaubt. Das US-Foto der Spinnerin (Hine, 1908) steht ausdrücklich als US-Foto in der Unterschrift. Das Foto eines Berliner Hinterhofs von 1952 (CC BY-SA) ist nicht eingebaut.
@@ -47,3 +56,5 @@ Lernlandkarte Geschichte; Fachliteratur aus dem Gedächtnis (Zollverein 1834, N�
 - Balkenname des Zeitstrahls kurz halten (Überlauf bei 360 px).
 - Tabellenzellen und `source` brauchen beide Sprachen als Map.
 - `ordering` ohne Ziffern in den Optionen.
+- Eine Übung zielt nur auf einen Fehler, den dieselbe Seite vorher erklärt hat (auch Rechenwege wie „wie viel mehr“ und „wie viele Male“).
+- Nichts zeigen, was die Seite weder braucht noch erklärt (Marken auf dem Zeitstrahl, Fachwörter in Optionen).

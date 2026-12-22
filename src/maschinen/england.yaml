@@ -21,13 +21,21 @@ blocks:
 
             Auf dieser Seite fragst du zuerst: **Warum begann die Industrialisierung in England?** Am Ende kannst du Gründe nennen und erklären, wie sie zusammenhängen.
 
-            Wann war das? Der Zeitstrahl zeigt es dir.
+            Wann war das? Dafür gibt es den **Zeitstrahl**. Du siehst eine Linie durch die Zeit: Links ist es sehr lange her, rechts ist heute. Die Felder sind die Epochen, also große Zeitabschnitte. Das Zeichen ≈ heißt: Hier ist viel Zeit gekürzt.
+
+            Der dunkle Balken darunter zeigt, um welche Zeit es auf der Seite geht. Im „Ausschnitt“ ist diese Zeit vergrößert. Die Zahl im Kreis gehört zur Liste „Eingetragen“. Unter „Davor schon eingetragen“ steht, was du vielleicht schon kennst.
+
+            Antippen musst du nichts, den Zeitstrahl schaust du nur an. In welcher Epoche liegt der Balken?
           en: |
             **Key question: How did machines, factories and railways change people's lives?**
 
             On this page you first ask: **Why did industrialisation begin in England?** At the end you can name reasons and explain how they are connected.
 
-            When was this? The timeline shows you.
+            When was this? The **timeline** helps you. You see a line through time: on the left is very long ago, on the right is today. The boxes are the epochs, that is long periods of time. The sign ≈ means that a lot of time has been cut short here.
+
+            The dark bar below shows which time the page is about. The “Close-up” shows this time enlarged. The number in the circle belongs to the list “Marked”. “Already marked before” lists what you may know already.
+
+            You do not need to tap anything, you only look at the timeline. In which epoch is the bar?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -40,10 +48,6 @@ blocks:
               en: Industry
           frueher:
             - name:
-                de: Reformation
-                en: Reformation
-              jahr: 1517
-            - name:
                 de: Absolutismus
                 en: Absolutism
               jahr: 1661
@@ -54,14 +58,14 @@ blocks:
               jahr: 1764
           texte:
             massstab:
-              de: "Maßstab: große Zeitleiste"
+              de: "Maßstab: großer Zeitstrahl"
               en: "Scale: the big timeline"
             kaestchen:
-              de: Der Strahl zeigt die Epochen.
-              en: The line shows the epochs.
+              de: Der Zeitstrahl zeigt die Epochen.
+              en: The timeline shows the epochs.
             satz:
-              de: "Zeitstrahl: Die Industrialisierung beginnt um 1760 in England, nach Reformation und Absolutismus."
-              en: "Timeline: industrialisation begins about 1760 in England, after the Reformation and absolutism."
+              de: "Zeitstrahl: Die Industrialisierung beginnt um 1760 in England, nach dem Absolutismus."
+              en: "Timeline: industrialisation begins about 1760 in England, after absolutism."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -96,11 +100,8 @@ blocks:
               de: Ausschnitt
               en: Close-up
         nojs:
-          de: "Zeitstrahl: Die Industrialisierung beginnt um 1760 in England. Davor liegen die Reformation (1517) und
-            der Absolutismus (um 1661)."
-          en:
-            "Timeline: industrialisation begins about 1760 in England. Before it come the Reformation (1517) and absolutism
-            (about 1661)."
+          de: "Zeitstrahl: Die Industrialisierung beginnt um 1760 in England. Davor liegt der Absolutismus (um 1661)."
+          en: "Timeline: industrialisation begins about 1760 in England. Before it comes absolutism (about 1661)."
       - type: text
         text:
           de: |
@@ -199,12 +200,15 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Wie viel Steinkohle holte man in Großbritannien aus der Erde, und wie änderte sich das? Diese Menge nennt
+          de: "Wie viel Steinkohle holte man in Großbritannien aus der Erde, und wie änderte sich das? Diese Menge nennt
             man Förderung. Die Zahlen in der Tabelle sind grob gerundet. Sie stammen aus heutigen Fachbüchern, nicht
-            direkt aus der damaligen Zeit.
-          en: How much hard coal was taken out of the ground in Great Britain, and how did this change? This amount
+            direkt aus der damaligen Zeit. Du kannst zwei Fragen stellen. Wie viel mehr? Dann rechnest du minus:
+            Von 1700 bis 1800 kamen 10 minus 3, also 7 Millionen Tonnen dazu. Wie viele Male so viel? Dann teilst du:
+            10 geteilt durch 3 ist ungefähr 3."
+          en: "How much hard coal was taken out of the ground in Great Britain, and how did this change? This amount
             is called output. The numbers in the table are roughly rounded. They come from today's textbooks, not directly
-            from the time.
+            from the time. You can ask two questions. How much more? Then you subtract: from 1700 to 1800, 10 minus 3,
+            that is 7 million tonnes, were added. How many times as much? Then you divide: 10 divided by 3 is about 3."
       - type: table
         caption:
           de: Steinkohle in Großbritannien, gerundet
@@ -254,12 +258,12 @@ blocks:
             to this page.
         options:
           - text:
-              de: Verbände der Handwerker (Zünfte) schrieben vor, dass Stoffe nur in kleinen Werkstätten entstehen.
-              en: Craftsmen's associations (guilds) ruled that cloth could only be made in small workshops.
+              de: Auf den Dörfern gab es für alle genug Arbeit, darum wollte niemand in die Stadt.
+              en: There was enough work for everyone in the villages, so nobody wanted to go to town.
             correct: false
             info:
-              de: "Nein: Solche Regeln hätten neue Fabriken gebremst. In England galten sie weniger streng."
-              en: "No: rules like these would have held back new factories. In England they were less strict."
+              de: "Nein: Viele fanden auf dem Dorf nicht genug Arbeit und suchten sie in der Stadt."
+              en: "No: many did not find enough work in their village and looked for it in the towns."
           - text:
               de: Kohle und Eisenerz lagen im Land und oft nah beieinander.
               en: Coal and iron ore lay in the country, often close together.
@@ -323,8 +327,8 @@ blocks:
               de: Mehr Menschen, die in der Stadt Arbeit suchten
               en: More people looking for work in the towns
         distractors:
-          - de: Schutz für die Verbände der Handwerker (Zünfte) vor neuer Konkurrenz
-            en: Protection for craftsmen's associations (guilds) from new competition
+          - de: Weniger Menschen, die in der Stadt Arbeit suchten
+            en: Fewer people looking for work in the towns
         explanation:
           de: Jeder Grund gab den Fabriken etwas, das sie brauchten. Erst zusammen machten sie die Industrialisierung
             möglich.

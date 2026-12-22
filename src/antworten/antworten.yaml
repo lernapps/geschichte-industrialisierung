@@ -22,13 +22,13 @@ blocks:
           de: "**Leitfrage: Welche Antwort auf die Soziale Frage half den Arbeitern am meisten?**
 
 
-            Am Ende kannst du die Antworten vergleichen und dein Urteil begründen. Wann entstanden diese Antworten? Das zeigt der Zeitstrahl.
+            Am Ende kannst du die Antworten vergleichen und dein Urteil begründen. Wann entstanden diese Antworten? Suche den Balken auf dem Zeitstrahl.
 
             "
           en: "**Key question: Which response to the social question helped the workers most?**
 
 
-            At the end you can compare the responses and give reasons for your judgement. When did these responses arise? The timeline shows it.
+            At the end you can compare the responses and give reasons for your judgement. When did these responses arise? Find the bar on the timeline.
 
             "
       - type: vue-component
@@ -43,23 +43,19 @@ blocks:
               en: Responses
           frueher:
             - name:
-                de: Reformation
-                en: Reformation
-              jahr: 1517
-            - name:
                 de: Absolutismus
                 en: Absolutism
               jahr: 1661
           texte:
             massstab:
-              de: "Maßstab: große Zeitleiste"
+              de: "Maßstab: großer Zeitstrahl"
               en: "Scale: the big timeline"
             kaestchen:
-              de: Der Strahl zeigt die Epochen.
-              en: The line shows the epochs.
+              de: Der Zeitstrahl zeigt die Epochen.
+              en: The timeline shows the epochs.
             satz:
-              de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von 1839 bis etwa 1900."
-              en: "Timeline: the responses to the Social Question arise from 1839 to about 1900."
+              de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von 1839 bis etwa 1900, nach dem Absolutismus."
+              en: "Timeline: the responses to the Social Question arise from 1839 to about 1900, after absolutism."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -94,8 +90,8 @@ blocks:
               de: Ausschnitt
               en: Close-up
         nojs:
-          de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von 1839 bis etwa 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661)."
-          en: "Timeline: the responses to the Social Question arise from 1839 to about 1900. Before it come the Reformation (1517) and absolutism (about 1661)."
+          de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von 1839 bis etwa 1900. Davor liegt der Absolutismus (um 1661)."
+          en: "Timeline: the responses to the Social Question arise from 1839 to about 1900. Before it comes absolutism (about 1661)."
   - type: section
     id: antworten
     title:
