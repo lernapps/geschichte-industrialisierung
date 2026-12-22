@@ -49,9 +49,13 @@ Warum die Industrialisierung in England begann: Kohle, Kolonien, Geld und neue M
 
 Auf dieser Seite fragst du zuerst: **Warum begann die Industrialisierung in England?** Am Ende kannst du Gründe nennen und erklären, wie sie zusammenhängen.
 
-Wann war das? Der Zeitstrahl zeigt es dir.
+Wann war das? Dafür gibt es den **Zeitstrahl**. Du siehst eine Linie durch die Zeit: Links ist es sehr lange her, rechts ist heute. Die Felder sind die Epochen, also große Zeitabschnitte. Das Zeichen ≈ heißt: Hier ist viel Zeit gekürzt.
 
-Interaktiv: Zeitstrahl: Die Industrialisierung beginnt um 1760 in England. Davor liegen die Reformation (1517) und der Absolutismus (um 1661).
+Der dunkle Balken darunter zeigt, um welche Zeit es auf der Seite geht. Im „Ausschnitt“ ist diese Zeit vergrößert. Die Zahl im Kreis gehört zur Liste „Eingetragen“. Unter „Davor schon eingetragen“ steht, was du vielleicht schon kennst.
+
+Antippen musst du nichts, den Zeitstrahl schaust du nur an. In welcher Epoche liegt der Balken?
+
+Interaktiv: Zeitstrahl: Die Industrialisierung beginnt um 1760 in England. Davor liegt der Absolutismus (um 1661).
 
 Die beiden Familien dieser App leben in Deutschland. Sie erzählen aus einer späteren Zeit, als es in England schon Maschinen gab.
 
@@ -87,7 +91,7 @@ Bild: Gemälde eines mehrstöckigen Backsteinfabrikgebäudes mit Schornstein an 
 
 ### Eine Statistik lesen
 
-Wie viel Steinkohle holte man in Großbritannien aus der Erde, und wie änderte sich das? Diese Menge nennt man Förderung. Die Zahlen in der Tabelle sind grob gerundet. Sie stammen aus heutigen Fachbüchern, nicht direkt aus der damaligen Zeit.
+Wie viel Steinkohle holte man in Großbritannien aus der Erde, und wie änderte sich das? Diese Menge nennt man Förderung. Die Zahlen in der Tabelle sind grob gerundet. Sie stammen aus heutigen Fachbüchern, nicht direkt aus der damaligen Zeit. Du kannst zwei Fragen stellen. Wie viel mehr? Dann rechnest du minus: Von 1700 bis 1800 kamen 10 minus 3, also 7 Millionen Tonnen dazu. Wie viele Male so viel? Dann teilst du: 10 geteilt durch 3 ist ungefähr 3.
 
 Steinkohle in Großbritannien, gerundet:
 - Jahr | Förderung in Millionen Tonnen (rund)
@@ -120,7 +124,7 @@ Feldmann will eine Maschine kaufen, die weder Wasser noch Muskeln antreiben. Wie
 - Aufgabe: Warum begann die Industrialisierung gerade in England? Wähle alle Gründe, die nach dieser Seite zusammenkamen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Verbände der Handwerker (Zünfte) schrieben vor, dass Stoffe nur in kleinen Werkstätten entstehen. – Nein: Solche Regeln hätten neue Fabriken gebremst. In England galten sie weniger streng.
+  - ✗ Auf den Dörfern gab es für alle genug Arbeit, darum wollte niemand in die Stadt. – Nein: Viele fanden auf dem Dorf nicht genug Arbeit und suchten sie in der Stadt.
   - ✓ Kohle und Eisenerz lagen im Land und oft nah beieinander. – Ja: Kohle lieferte Energie, Eisen den Stoff für Maschinen.
   - ✗ Die Bevölkerung schrumpfte, darum brauchte man Maschinen statt Menschen. – Nein: Die Bevölkerung wuchs. Viele Menschen vom Land suchten Arbeit.
   - ✓ Kaufleute hatten Kapital, das sie in Fabriken anlegen konnten. – Ja: Ohne Geld zum Anlegen hätte niemand Fabriken gebaut.

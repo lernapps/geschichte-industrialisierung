@@ -47,19 +47,19 @@ How men, women and children worked for the factories. You read factory rules and
 
 **Key question: How did people live and work in the factory town, and why did their hardship become a question for the whole of society?**
 This page starts with work. At the end you can describe how men, women and children worked and why they did so.
-When does all this happen? The timeline shows you.
+When does all this happen? Look at the timeline: in which epoch is the bar?
 
-Interactive: Timeline: the factory town grows from about 1840 to 1900. Before it come the Reformation (1517) and absolutism (about 1661).
+Interactive: Timeline: the factory town grows from about 1840 to 1900. Before it comes absolutism (about 1661).
 
 The Brandt family (invented) move around 1850 from the village to an industrial town. In the countryside there was not enough money any more. In the town there is work in the factories.
 The father works in the factory. But his wage alone is not enough for the family. So the mother and the children have to earn money or help, too.
 **Wilhelm Brandt** (father, factory worker, invented): “I stand at the machine all day. I may only go when the factory bell rings.”
 **Anna Brandt** (mother, invented): “I sew and wind thread at home as long as it is light. Our daughter **Lina** (8, invented) helps me.”
-The son **Karl** (11, invented) gets up before sunrise and walks to the spinning mill. That is a factory where machines spin thread. There he changes the bobbins. These are the rolls that the thread is wound onto. At noon he eats bread. Then he works until evening.
+The son **Karl** (11, invented) gets up before sunrise and walks to the spinning mill. That is a factory where machines spin thread. There he changes the bobbins. These are the rolls that the thread is wound onto. At noon he eats bread. Then he works until evening. At home he still helps with the home work, even when he is tired.
 
 ### Reading factory rules
 
-The factory owner wanted his machines to run without a break. For that everybody had to be on time. So he set **factory rules**: rules for his workers. The rules on this page are **invented**. We rebuilt them after real rules from around 1850. So they are a presentation by us and not a remnant from the time.
+The factory owner wanted his machines to run without a break. For that everybody had to be on time. So he set **factory rules**: rules for his workers. The rules on this page are **invented**. We rebuilt them after real rules from around 1850. So they are a presentation by us and not a remnant from the time. As you read them, note that the lunch break does not count as working time.
 
 Picture: Historic elevated photograph of a factory site with brick buildings, a gate and a church in the background. Caption: The Borsig works in Berlin-Moabit around 1900 – Berlin was one of Germany's great factory cities.
 
@@ -165,7 +165,7 @@ Compare Karl's day with your own. What is different today? And who do you think 
 - Task: Karl (11) works in the spinning mill. What was he allowed by the regulation of 1839?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ He was allowed to work only half days because children to 14 had to be at school. – No: the regulation did not mention half-day work.
+  - ✗ He was allowed to work as long as adults, only not on Sundays. – No: up to 16 the limit was 10 hours, and night work was forbidden.
   - ✗ He was not allowed to work at all, since child labour was forbidden everywhere. – No: it was forbidden only for children under 9.
   - ✓ He was allowed to work, but at most 10 hours a day and not at night. – Yes: work was forbidden only under 9. Up to the age of 16 the limit was 10 hours.
 - Solution: He was allowed to work, but at most 10 hours a day and not at night.

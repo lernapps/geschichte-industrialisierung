@@ -49,7 +49,9 @@ On this page you see how a **steam engine** works. Afterwards you can explain wh
 
 **Heinrich Feldmann** (factory owner, invented): “A water wheel only turns by a river. I can set up a steam engine wherever I have coal and enough workers live nearby.”
 
-What parts does the engine have, and what moves inside it? The two drawings show you.
+What parts does the engine have, and what moves inside it? Two drawings show you.
+
+In each drawing you see numbers in circles, the **markers**. Below the picture you find which part belongs to which number. The red dot on the wheel shows how far the wheel has turned. You do not need to tap anything. Compare the two pictures: what is different?
 
 Picture: Drawing of a steam engine. Marker 1: the chimney. Marker 2: the boiler on the left. Marker 3: the cylinder in the middle with the piston at the far left. Marker 4: the flywheel on the right. Caption: Own drawing (simplified): the piston is at the left of the cylinder. The steam pushes it to the right. Labels: 1 Chimney, 2 Boiler, 3 Cylinder with piston, 4 Flywheel
 
@@ -73,7 +75,7 @@ The first steam engines pumped water out of mines, because the water got in the 
 
 **Transport:** In 1825 the first railway with a steam locomotive to carry passengers and goods ran in England. From 1830 a line joined the cities of Liverpool and Manchester.
 
-**Speed:** An early train went about 40 km an hour, about four times as fast as a stagecoach. So coal, iron and goods arrived quickly and cheaply. This helped factory owners: they could buy and sell further away.
+**Speed:** An early train went about 40 km an hour, about four times as fast as a stagecoach. To find the travel time, divide the distance by the kilometres per hour of that vehicle. So coal, iron and goods arrived quickly and cheaply. This helped factory owners: they could buy and sell further away.
 
 Picture: Black-and-white photograph of an early steam locomotive with a tall chimney, large spoked wheels and a tender. Caption: The locomotive "Adler" in a photograph from the 1850s. In 1835 it was the first steam locomotive to run in Germany.
 

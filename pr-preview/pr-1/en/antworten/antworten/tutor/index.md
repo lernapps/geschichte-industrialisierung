@@ -47,9 +47,9 @@ What factory owners, churches, the labour movement and the state did about the w
 
 **Key question: Which response to the social question helped the workers most?**
 
-At the end you can compare the responses and give reasons for your judgement. When did these responses arise? The timeline shows it.
+At the end you can compare the responses and give reasons for your judgement. When did these responses arise? Find the bar on the timeline.
 
-Interactive: Timeline: the responses to the Social Question arise from 1839 to about 1900. Before it come the Reformation (1517) and absolutism (about 1661).
+Interactive: Timeline: the responses to the Social Question arise from 1839 to about 1900. Before it comes absolutism (about 1661).
 
 ### Four responses
 

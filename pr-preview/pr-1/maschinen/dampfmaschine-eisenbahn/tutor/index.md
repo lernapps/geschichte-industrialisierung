@@ -49,7 +49,9 @@ Auf dieser Seite siehst du, wie eine **Dampfmaschine** arbeitet. Danach kannst d
 
 **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ein Wasserrad dreht sich nur am Fluss. Eine Dampfmaschine kann ich dort aufstellen, wo ich Kohle habe und wo genug Arbeiterinnen und Arbeiter wohnen.“
 
-Aus welchen Teilen besteht die Maschine, und was bewegt sich darin? Das zeigen die zwei Zeichnungen.
+Aus welchen Teilen besteht die Maschine, und was bewegt sich darin? Das zeigen zwei Zeichnungen.
+
+In jeder Zeichnung siehst du Zahlen in Kreisen, die **Marken**. Unter dem Bild steht, welches Teil zu welcher Zahl gehört. Der rote Punkt am Rad zeigt, wie weit sich das Rad gedreht hat. Antippen musst du nichts. Vergleiche die beiden Bilder: Was ist anders?
 
 Bild: Zeichnung einer Dampfmaschine. Marke 1: der Schornstein. Marke 2: der Kessel links. Marke 3: der Zylinder in der Mitte, darin der Kolben ganz links. Marke 4: das Schwungrad rechts. Bildunterschrift: Eigene Zeichnung (vereinfacht): Der Kolben steht links im Zylinder. Der Dampf drückt ihn nach rechts. Beschriftungen: 1 Schornstein, 2 Kessel, 3 Zylinder mit Kolben, 4 Schwungrad
 
@@ -73,7 +75,7 @@ Die ersten Dampfmaschinen pumpten Wasser aus Bergwerken, denn das Wasser störte
 
 **Verkehr:** 1825 fuhr in England die erste Eisenbahn mit Dampflok, die Reisende und Waren beförderte. Seit 1830 verband eine Strecke die Städte Liverpool und Manchester.
 
-**Tempo:** Eine frühe Eisenbahn fuhr ungefähr 40 km in der Stunde, etwa viermal so schnell wie eine Postkutsche. So kamen Kohle, Eisen und Waren schnell und billig an. Davon hatten die Fabrikbesitzer Vorteile: Sie konnten weiter entfernt einkaufen und verkaufen.
+**Tempo:** Eine frühe Eisenbahn fuhr ungefähr 40 km in der Stunde, etwa viermal so schnell wie eine Postkutsche. Die Fahrzeit findest du, wenn du die Strecke durch die Kilometer pro Stunde dieses Fahrzeugs teilst. So kamen Kohle, Eisen und Waren schnell und billig an. Davon hatten die Fabrikbesitzer Vorteile: Sie konnten weiter entfernt einkaufen und verkaufen.
 
 Bild: Schwarz-weiße Fotografie einer frühen Dampflokomotive mit hohem Schornstein, großen Speichenrädern und Tender. Bildunterschrift: Die Lokomotive „Adler“ auf einer Fotografie aus den 1850er Jahren. Sie fuhr 1835 als erste Dampflok in Deutschland.
 

@@ -51,7 +51,7 @@ Um 1800 bestand Deutschland aus vielen kleinen Staaten. Auch später waren es no
 
 Außerdem fehlte zunächst **Kapital**, also Geld für Fabriken und Eisenbahnstrecken. Erst nach und nach sammelten Banken dieses Geld.
 
-Wie sah eine junge Industriestadt aus? Das zeigt die Zeichnung.
+Wie sah eine junge Industriestadt aus? Suche in der Zeichnung Bahnhof, Fabrik und Zeche.
 
 Bild: Zeichnung einer jungen Industriestadt. Marke 1: der Bahnhof links. Marke 2: die Fabrik mit drei rauchenden Schornsteinen in der Mitte. Marke 3: die Zeche mit Förderturm rechts. Bildunterschrift: Eigene Zeichnung: So beginnt die Industriestadt, in die die Familie Brandt später zieht. Auf den nächsten Seiten wächst sie. Beschriftungen: 1 Bahnhof, 2 Fabrik, 3 Zeche (Kohlebergwerk)
 
@@ -63,13 +63,17 @@ Dazu kam die **Eisenbahn**. 1835 fuhr die erste Strecke zwischen Nürnberg und F
 
 Für Schienen, Lokomotiven und Waggons brauchte man Eisen, später Stahl, und dazu Kohle. Deshalb wuchsen Bergwerke, Stahlwerke und Maschinenfabriken. Die Steinkohle im Ruhrgebiet wurde anfangs noch kaum genutzt. Erst mit Bergbau und Bahn wurde das Ruhrgebiet ein Zentrum. In Berlin baute die Firma Borsig Lokomotiven, in Essen stellte die Firma Krupp Stahl her.
 
-Wo lagen die Strecken, und wie wuchs das Netz? Das zeigt die Karte. Wir haben sie selbst gezeichnet: Gerade Linien verbinden die Städte, der echte Verlauf war anders.
+Wo lagen die Strecken, und wie wuchs das Netz? Das zeigt die **Karte**.
+
+Über der Karte stehen vier Knöpfe mit Jahreszahlen. Tippe einen an: Dann siehst du die Strecken bis zu diesem Jahr. Unter der Karte stehen ein Satz zum Jahr, die Liste der Strecken und die Orte. Ein dicker Rand zeigt, was seit dem Jahr davor neu ist. In der Liste steht dann „(neu)“. Auf schmalen Bildschirmen stehen in der Karte Buchstaben und in der Liste die Namen dazu.
+
+Am Anfang ist 1835 gewählt. Diese Strecke ist so kurz, dass du sie kaum siehst. Wir haben die Karte selbst gezeichnet: Gerade Linien verbinden die Städte, der echte Verlauf war anders.
 
 - **Zollverein**: Ein Zusammenschluss von Staaten, zwischen denen keine Zölle mehr gezahlt werden. Der deutsche Zollverein entstand 1834.
 
 Interaktiv: Karte des Eisenbahnnetzes in Deutschland, stark vereinfacht: 1835 Nürnberg–Fürth. 1840 dazu Leipzig–Dresden, Berlin–Potsdam und München–Augsburg. 1850 dazu Strecken nach Hamburg, Breslau, Köln und ins Ruhrgebiet. 1870 dazu Hauptstrecken nach Frankfurt, Stuttgart und in den Süden.
 
-Wie schnell wurde das Netz länger? Die Tabelle zeigt gerundete Längen.
+Wie schnell wurde das Netz länger? Die Tabelle zeigt gerundete Längen. Wie viel dazukam, rechnest du so aus. Du ziehst die ältere Länge von der neueren ab. Von 1840 bis 1850 sind das 5800 minus 470, also 5330 Kilometer.
 
 Länge des Eisenbahnnetzes in Deutschland, gerundet:
 - Jahr | Länge in Kilometern (rund)
@@ -135,7 +139,7 @@ Deine Antwort bis hier: Maschinen übernahmen viel Handarbeit. Fabriken konnten 
 - Aufgabe: Warum kam die Industrialisierung in Deutschland später in Gang als in England? Wähle die Gründe, die zur Seite passen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Deutschland hatte keine Kolonien und konnte darum keine Waren verkaufen. – Nein: Gehandelt wurde auch ohne Kolonien, vor allem innerhalb Europas.
+  - ✗ In Deutschland gab es keine Kohle im Boden. – Nein: Es gab Kohle, zum Beispiel im Ruhrgebiet. Sie wurde anfangs nur kaum genutzt.
   - ✓ Viele kleine Staaten mit Zollgrenzen hemmten den Handel. – Ja: Erst der Zollverein schuf ab 1834 einen größeren Markt.
   - ✓ Es fehlte zunächst Kapital für Fabriken und Strecken. – Ja: Geld fehlte, bis Banken es von vielen Geldgebern sammelten.
   - ✓ Die Steinkohle im Ruhrgebiet war noch nicht erschlossen. – Ja: Sie wurde erst mit Bergbau und Bahn im Lauf des Jahrhunderts wichtig.

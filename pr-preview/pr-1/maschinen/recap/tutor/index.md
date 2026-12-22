@@ -54,4 +54,4 @@ Die Fürsten wollten mehr Waren ins Ausland verkaufen, als sie von dort kauften.
 Kurztest: Warum förderte ein Fürst im Merkantilismus Manufakturen?
 - Er wollte, dass alle Menschen gleich viel verdienen.: Nein: Es ging dem Staat um seine Macht und sein Geld, nicht um Gleichheit.
 - Er wollte mehr Waren verkaufen und so die Staatskasse füllen. ✓: Ja: Waren aus eigenen Werkstätten brachten Geld ins Land.
-- Er wollte die Zünfte stärken und neue Werkstätten verbieten.: Nein: Manufakturen waren neue, große Werkstätten, die der Staat gerade förderte.
+- Er wollte die Zölle abschaffen, damit fremde Waren billiger werden.: Nein: Der Staat verlangte Zölle auf fremde Waren, damit die eigenen im Vorteil waren.

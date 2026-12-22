@@ -144,9 +144,9 @@ Trotzdem ist die Frage nach gerechter Arbeit nicht beendet. In anderen Ländern 
 - Aufgabe: Was stimmt über Sozialisten und Kommunisten im 19. Jahrhundert? Wähle alles Richtige.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Alle Sozialisten und Kommunisten wollten Privateigentum an Wohnungen abschaffen. – Nein: Es ging um das Eigentum an Fabriken und Maschinen, den Produktionsmitteln.
+  - ✗ Sozialisten wollten, dass jede Fabrik einem einzigen Besitzer gehört. – Nein: Die Fabriken sollten der Gemeinschaft gehören oder von ihr gelenkt werden.
   - ✓ Marx und Engels hielten eine Revolution der Arbeiter für nötig. – Ja: Sie wollten, dass die Arbeiter die Macht übernehmen.
-  - ✗ Marx und Engels waren selbst Fabrikbesitzer und kannten die Arbeit aus eigener Anschauung. – Nein: Engels leitete zwar eine Fabrik seiner Familie, aber Marx war Schriftsteller. Hier zählen ihre Ideen.
+  - ✗ Marx und Engels glaubten, dass die Besitzer freiwillig nachgeben werden. – Nein: Das glaubten sie nicht. Deshalb hielten sie eine Revolution für nötig.
   - ✓ Andere Sozialisten wollten ihr Ziel durch Reformen und Wahlen erreichen. – Ja: Aus dieser Richtung entstanden später Arbeiterparteien.
 - Lösung: Marx und Engels hielten eine Revolution der Arbeiter für nötig.; Andere Sozialisten wollten ihr Ziel durch Reformen und Wahlen erreichen.
 - Erklärung: Sozialisten stritten über den Weg zum Ziel: Revolution oder Reformen.
@@ -174,7 +174,7 @@ Trotzdem ist die Frage nach gerechter Arbeit nicht beendet. In anderen Ländern 
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Gewerkschaften verhandeln mit den Unternehmen über Löhne und Arbeitszeit. – Ja: Sie gehen auf die Arbeiterbewegung zurück.
-  - ✗ Jede Firma legt ihre Regeln allein fest, ein Gesetz gibt es dafür nicht. – Nein: Arbeitsrecht legt heute Mindestregeln fest.
+  - ✗ Jede Firma legt ihre Regeln allein fest, ein Gesetz gibt es dafür nicht. – Nein: Gesetze legen heute Mindestregeln fest.
   - ✓ Gesetze verbieten Kinderarbeit und schützen Jugendliche bei der Arbeit. – Ja: Der Anfang war das Regulativ von 1839.
   - ✓ Versicherungen sichern Menschen bei Krankheit und Alter ab. – Ja: Sie entstanden in den 1880er-Jahren im Deutschen Reich.
 - Lösung: Gewerkschaften verhandeln mit den Unternehmen über Löhne und Arbeitszeit.; Gesetze verbieten Kinderarbeit und schützen Jugendliche bei der Arbeit.; Versicherungen sichern Menschen bei Krankheit und Alter ab.

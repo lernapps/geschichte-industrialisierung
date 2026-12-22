@@ -144,9 +144,9 @@ Still, the question of fair work is not over. In other countries more than 100 m
 - Task: What is true about socialists and communists in the 19th century? Choose everything that is right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ All socialists and communists wanted to abolish private ownership of homes. – No: it was about the ownership of factories and machines, the means of production.
+  - ✗ Socialists wanted every factory to belong to a single owner. – No: factories should belong to the community or be steered by it.
   - ✓ Marx and Engels thought a revolution of the workers necessary. – Yes: they wanted the workers to take power.
-  - ✗ Marx and Engels were factory owners themselves and knew the work first-hand. – No: Engels did run a factory for his family, but Marx was a writer. What matters here are their ideas.
+  - ✗ Marx and Engels believed that the owners would give way of their own accord. – No: they did not believe that. So they thought a revolution was needed.
   - ✓ Other socialists wanted to reach their aim through reforms and elections. – Yes: later workers' parties grew from this direction.
 - Solution: Marx and Engels thought a revolution of the workers necessary.; Other socialists wanted to reach their aim through reforms and elections.
 - Explanation: Socialists argued about the way to their aim: revolution or reforms.
@@ -174,7 +174,7 @@ Still, the question of fair work is not over. In other countries more than 100 m
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Trade unions negotiate with firms about wages and working time. – Yes: they go back to the labour movement.
-  - ✗ Every firm sets its rules alone, no law exists for this. – No: labour law sets minimum rules today.
+  - ✗ Every firm sets its rules alone, no law exists for this. – No: laws set minimum rules today.
   - ✓ Laws forbid child labour and protect young people at work. – Yes: the beginning was the regulation of 1839.
   - ✓ Insurance protects people in illness and old age. – Yes: they arose in the German Empire in the 1880s.
 - Solution: Trade unions negotiate with firms about wages and working time.; Laws forbid child labour and protect young people at work.; Insurance protects people in illness and old age.

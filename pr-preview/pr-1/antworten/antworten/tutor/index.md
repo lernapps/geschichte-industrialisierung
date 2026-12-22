@@ -47,9 +47,9 @@ Was Fabrikbesitzer, Kirchen, Arbeiterbewegung und Staat gegen die Not der Arbeit
 
 **Leitfrage: Welche Antwort auf die Soziale Frage half den Arbeitern am meisten?**
 
-Am Ende kannst du die Antworten vergleichen und dein Urteil begründen. Wann entstanden diese Antworten? Das zeigt der Zeitstrahl.
+Am Ende kannst du die Antworten vergleichen und dein Urteil begründen. Wann entstanden diese Antworten? Suche den Balken auf dem Zeitstrahl.
 
-Interaktiv: Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von 1839 bis etwa 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661).
+Interaktiv: Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von 1839 bis etwa 1900. Davor liegt der Absolutismus (um 1661).
 
 ### Vier Antworten
 

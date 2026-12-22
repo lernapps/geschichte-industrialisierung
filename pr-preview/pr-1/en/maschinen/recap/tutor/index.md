@@ -54,4 +54,4 @@ Rulers wanted to sell more goods abroad than they bought there. That brought mon
 Short test: Why did a ruler under mercantilism support manufactories?
 - He wanted everyone to earn the same.: No: the state cared about its power and money, not about equality.
 - He wanted to sell more goods and so fill the treasury. ✓: Yes: goods from his own workshops brought money into the country.
-- He wanted to strengthen the guilds and ban new workshops.: No: manufactories were new, large workshops that the state promoted.
+- He wanted to abolish customs duties so that foreign goods became cheaper.: No: the state charged duties on foreign goods to give its own goods an advantage.

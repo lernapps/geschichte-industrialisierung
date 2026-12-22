@@ -46,9 +46,9 @@ Warum die Städte durch die Industrialisierung so schnell wuchsen und wie Arbeit
 ### Die Stadt wächst
 
 Auf dieser Seite geht es um zwei Fragen: **Warum wuchsen die Städte so schnell, und wie wohnten die Menschen dort?**
-Wo wohnten die Arbeiter in einer Industriestadt, und wo der Fabrikbesitzer? Das zeigt dir die Zeichnung der Stadt, in der die Familie Brandt lebt.
+Wo wohnten die Arbeiter in einer Industriestadt, und wo der Fabrikbesitzer? Suche beides in der Zeichnung der Stadt, in der die Familie Brandt lebt.
 
-Bild: Zeichnung der Industriestadt. Marke 1: die Villa des Fabrikbesitzers auf einem Hügel links. Marke 2: der Bahnhof. Marke 3: die Fabrik mit Schornsteinen. Marke 4: drei hohe Mietskasernen. Marke 5: die Zeche mit Förderturm rechts. Bildunterschrift: Eigene Zeichnung: Die Industriestadt ist gewachsen. Die Arbeiter wohnen eng, dicht bei Fabrik und Zeche. Beschriftungen: 1 Villa des Fabrikbesitzers, 2 Bahnhof, 3 Fabrik, 4 Mietskasernen, 5 Zeche
+Bild: Zeichnung der Industriestadt. Marke 1: die Villa des Fabrikbesitzers auf einem Hügel links. Marke 2: der Bahnhof. Marke 3: die Fabrik mit Schornsteinen. Marke 4: drei hohe Mietskasernen. Marke 5: die Zeche mit Förderturm rechts. Bildunterschrift: Eigene Zeichnung: Die Industriestadt ist gewachsen. Die Arbeiter wohnen eng, dicht bei Fabrik und Zeche. Beschriftungen: 1 Villa des Fabrikbesitzers, 2 Bahnhof, 3 Fabrik, 4 Mietskasernen, 5 Zeche (Kohlebergwerk)
 
 ### Warum Städte wuchsen und wie man wohnte
 
@@ -68,7 +68,7 @@ Bild: Gemälde einer Baustelle am Stadtrand mit hohen neuen Wohnhäusern und Pfe
 
 - **Schlafgänger**: Ein Mensch, der nur ein Bett für die Nacht mietet, oft in einer fremden Familienwohnung.
 
-Wie schnell konnte eine Industriestadt wachsen? Die Tabelle zeigt es am Beispiel der Stadt Essen.
+Wie schnell konnte eine Industriestadt wachsen? Die Tabelle zeigt es am Beispiel der Stadt Essen. Wie viele Male so groß eine Stadt wurde, findest du durch Teilen: die neuere Zahl geteilt durch die ältere. Minus rechnen sagt dir nur, wie viele Menschen dazukamen.
 
 Einwohner der Stadt Essen, gerundet:
 - Jahr | Einwohner (rund)

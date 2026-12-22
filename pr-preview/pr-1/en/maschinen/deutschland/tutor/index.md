@@ -51,7 +51,7 @@ Around 1800 Germany was made up of many small states. Later there were still 39.
 
 Also, at first there was not enough **capital**, that is money for factories and railway lines. Banks gathered this money only bit by bit.
 
-What did a young industrial town look like? The drawing shows you.
+What did a young industrial town look like? Find the station, the factory and the coal mine in the drawing.
 
 Picture: Drawing of a young industrial town. Marker 1: the railway station on the left. Marker 2: the factory with three smoking chimneys in the middle. Marker 3: the coal mine with a winding tower on the right. Caption: Own drawing: this is how the industrial town begins into which the Brandt family later move. It grows on the next pages. Labels: 1 Railway station, 2 Factory, 3 Coal mine
 
@@ -63,13 +63,17 @@ Then came the **railway**. In 1835 the first line ran between Nuremberg and Für
 
 Rails, locomotives and wagons needed iron, later steel, and coal as well. So mines, steelworks and machine factories grew. At first the hard coal of the Ruhr area was hardly used. Only with mining and the railway did the area become a centre. In Berlin the Borsig company built locomotives, in Essen the Krupp company made steel.
 
-Where did the lines run, and how did the network grow? The map shows you. We drew it ourselves: straight lines join the towns, but the real routes were different.
+Where did the lines run, and how did the network grow? The **map** shows you.
+
+Above the map there are four buttons with years. Tap one: you then see the lines up to that year. Below the map you find a sentence about the year, the list of lines and the places. A thick border shows what is new since the year before. The list then says “(new)”. On narrow screens the map shows letters and the list gives their names.
+
+At the start 1835 is selected. This line is so short that you can hardly see it. We drew the map ourselves: straight lines join the towns, but the real routes were different.
 
 - **Customs union**: A union of states with no customs duties between them. The German customs union began in 1834.
 
-Interactive: Map of the railway network in Germany, greatly simplified: 1835 Nuremberg–Fürth. 1840 added Leipzig–Dresden, Berlin–Potsdam and Munich–Augsburg. 1850 added lines to Hamburg, Breslau, Cologne and through the Ruhr area. 1870 added main lines to Frankfurt, Stuttgart and the south.
+Interactive: Map of the railway network in Germany, greatly simplified: 1835 Nuremberg–Fürth. 1840 added Leipzig–Dresden, Berlin–Potsdam and Munich–Augsburg. 1850 added lines to Hamburg, Breslau, Cologne and into the Ruhr area. 1870 added main lines to Frankfurt, Stuttgart and the south.
 
-How fast did the network get longer? The table shows rounded lengths.
+How fast did the network get longer? The table shows rounded lengths. This is how you work out what was added. Subtract the older length from the newer one. From 1840 to 1850 that is 5800 minus 470, that is 5330 kilometres.
 
 Length of the railway network in Germany, rounded:
 - Year | Length in kilometres (about)
@@ -135,7 +139,7 @@ Your answer so far: machines took over much handwork. Factories could now stand 
 - Task: Why did industrialisation start later in Germany than in England? Choose the reasons that fit the page.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Germany had no colonies and so could not sell any goods. – No: trade also went on without colonies, mostly within Europe.
+  - ✗ There was no coal in the ground in Germany. – No: there was coal, for example in the Ruhr area. It was just hardly used at first.
   - ✓ Many small states with customs borders held back trade. – Yes: only the customs union created a larger market from 1834.
   - ✓ At first capital for factories and lines was lacking. – Yes: money was short until banks gathered it from many investors.
   - ✓ The hard coal of the Ruhr area was not yet opened up. – Yes: it became important only with mining and railway during the century.

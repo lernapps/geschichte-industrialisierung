@@ -47,19 +47,19 @@ Wie Männer, Frauen und Kinder für die Fabriken arbeiteten. Du liest dazu eine 
 
 **Leitfrage: Wie lebten und arbeiteten Menschen in der Fabrikstadt, und warum wurde ihre Not zu einer Frage der ganzen Gesellschaft?**
 Auf dieser Seite geht es zuerst um die Arbeit. Am Ende kannst du beschreiben, wie Männer, Frauen und Kinder arbeiteten und warum sie das taten.
-Wann spielt das alles? Das zeigt dir der Zeitstrahl.
+Wann spielt das alles? Schau auf den Zeitstrahl: In welcher Epoche liegt der Balken?
 
-Interaktiv: Zeitstrahl: Die Fabrikstadt entsteht von etwa 1840 bis 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661).
+Interaktiv: Zeitstrahl: Die Fabrikstadt entsteht von etwa 1840 bis 1900. Davor liegt der Absolutismus (um 1661).
 
 Die Familie Brandt (erfunden) zieht um 1850 vom Dorf in eine Industriestadt. Auf dem Land reichte das Geld nicht mehr. In der Stadt gibt es Arbeit in den Fabriken.
 Der Vater arbeitet in der Fabrik. Sein Lohn allein reicht aber nicht für die Familie. Deshalb müssen auch die Mutter und die Kinder Geld verdienen oder mithelfen.
 **Wilhelm Brandt** (Vater, Fabrikarbeiter, erfunden): „Ich stehe den ganzen Tag an der Maschine. Erst wenn die Fabrikglocke läutet, darf ich gehen.“
 **Anna Brandt** (Mutter, erfunden): „Ich nähe und spule zu Hause, solange es hell ist. Spulen heißt: Ich wickle Garn auf. Unsere Tochter **Lina** (8, erfunden) hilft mir dabei.“
-Der Sohn **Karl** (11, erfunden) steht vor Sonnenaufgang auf und geht zu Fuß zur Spinnerei. Das ist eine Fabrik, in der Maschinen Garn spinnen. Dort wechselt er die Spulen. Das sind die Rollen, auf die sich das Garn wickelt. Mittags isst er Brot. Dann arbeitet er bis zum Abend.
+Der Sohn **Karl** (11, erfunden) steht vor Sonnenaufgang auf und geht zu Fuß zur Spinnerei. Das ist eine Fabrik, in der Maschinen Garn spinnen. Dort wechselt er die Spulen. Das sind die Rollen, auf die sich das Garn wickelt. Mittags isst er Brot. Dann arbeitet er bis zum Abend. Zu Hause hilft er noch bei der Heimarbeit, auch wenn er müde ist.
 
 ### Eine Fabrikordnung lesen
 
-Der Fabrikbesitzer wollte, dass seine Maschinen ohne Unterbrechung laufen. Dafür mussten alle pünktlich sein. Deshalb gab er eine **Fabrikordnung** vor: Regeln für seine Arbeiterinnen und Arbeiter. Die Ordnung auf dieser Seite ist **erfunden**. Wir haben sie nach echten Ordnungen aus der Zeit um 1850 nachgebaut. Sie ist also eine Darstellung von uns und kein Überrest aus der Zeit.
+Der Fabrikbesitzer wollte, dass seine Maschinen ohne Unterbrechung laufen. Dafür mussten alle pünktlich sein. Deshalb gab er eine **Fabrikordnung** vor: Regeln für seine Arbeiterinnen und Arbeiter. Die Ordnung auf dieser Seite ist **erfunden**. Wir haben sie nach echten Ordnungen aus der Zeit um 1850 nachgebaut. Sie ist also eine Darstellung von uns und kein Überrest aus der Zeit. Wenn du sie liest, beachte: Die Mittagspause zählt nicht zur Arbeitszeit.
 
 Bild: Historische Luftaufnahme eines Fabrikgeländes mit Backsteingebäuden, Werkstor und einer Kirche im Hintergrund. Bildunterschrift: Das Borsig-Werk in Berlin-Moabit um 1900 – Berlin war eine der großen deutschen Fabrikstädte.
 
@@ -165,7 +165,7 @@ Vergleiche Karls Tag mit deinem eigenen. Was ist heute anders? Und wer hat wohl 
 - Aufgabe: Karl (11) arbeitet in der Spinnerei. Was durfte er nach dem Regulativ von 1839?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er durfte nur halbtags arbeiten, weil Kinder bis 14 Schulpflicht hatten. – Nein: Die Verordnung nannte keine Halbtagsarbeit.
+  - ✗ Er durfte so lange arbeiten wie Erwachsene, nur sonntags nicht. – Nein: Bis 16 Jahre waren höchstens 10 Stunden erlaubt, und nachts war die Arbeit verboten.
   - ✗ Er durfte gar nicht arbeiten, denn Kinderarbeit war überall verboten. – Nein: Verboten war sie nur für Kinder unter 9 Jahren.
   - ✓ Er durfte arbeiten, aber höchstens 10 Stunden am Tag und nicht nachts. – Ja: Verboten war die Arbeit nur unter 9 Jahren. Bis 16 Jahre galten höchstens 10 Stunden.
 - Lösung: Er durfte arbeiten, aber höchstens 10 Stunden am Tag und nicht nachts.

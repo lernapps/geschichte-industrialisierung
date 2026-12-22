@@ -69,7 +69,7 @@ Working time per day, rough guide values:
 - Around 1850, in many factories | 12
 - Around 1900 | 10
 
-So working hours went down. Even so, they were still long around 1900.
+So working hours went down. Even so, they were still long around 1900. The table gives hours per day. For a week you have to count all six working days: 12 hours a day are 72 hours a week.
 
 ### Practise
 
@@ -115,7 +115,7 @@ In the next chapter you read what people did about it.
   - ✗ The machines were so dear that the workers had to buy them themselves. – No: the machines belonged to the owner.
   - ✓ People who were ill or had an accident got hardly any help and no wage. – Yes: the workers had no safety net.
   - ✓ Women and children often got less for their work than men. – Yes: so often everyone had to earn.
-  - ✓ The owner set rules and wages, the workers had no say. – Yes: that is why workers later joined together, in trade unions. This way they could make demands together.
+  - ✓ The owner set rules and wages, the workers had no say. – Yes: that is why many workers later joined together to make demands together.
 - Solution: People who were ill or had an accident got hardly any help and no wage.; Women and children often got less for their work than men.; The owner set rules and wages, the workers had no say.
 - Explanation: The Social Question included low wages, long working hours, cramped homes, no safety net and no say.
 - Link: [../?via=tutor#sf-noete](../?via=tutor#sf-noete)

@@ -69,7 +69,7 @@ Arbeitszeit am Tag, grobe Richtwerte:
 - Um 1850, in vielen Fabriken | 12
 - Um 1900 | 10
 
-Die Arbeitszeit sank also. Trotzdem war sie auch um 1900 noch lang.
+Die Arbeitszeit sank also. Trotzdem war sie auch um 1900 noch lang. Die Tabelle nennt Stunden pro Tag. Für eine Woche musst du alle sechs Arbeitstage zählen: 12 Stunden am Tag sind 72 Stunden in der Woche.
 
 ### Üben
 
@@ -115,7 +115,7 @@ Was Menschen dagegen taten, liest du im nächsten Kapitel.
   - ✗ Die Maschinen waren so teuer, dass die Arbeiter sie selbst kaufen mussten. – Nein: Die Maschinen gehörten dem Besitzer.
   - ✓ Wer krank war oder einen Unfall hatte, bekam kaum Hilfe und keinen Lohn. – Ja: Die Arbeiter waren nicht abgesichert.
   - ✓ Frauen und Kinder bekamen für ihre Arbeit oft weniger als Männer. – Ja: Darum mussten oft alle mitverdienen.
-  - ✓ Der Besitzer bestimmte Regeln und Lohn, die Arbeiter hatten keine Mitsprache. – Ja: Deshalb schlossen sich Arbeiter später zusammen, in Gewerkschaften. So konnten sie gemeinsam Forderungen stellen.
+  - ✓ Der Besitzer bestimmte Regeln und Lohn, die Arbeiter hatten keine Mitsprache. – Ja: Deshalb schlossen sich viele Arbeiter später zusammen, um gemeinsam Forderungen zu stellen.
 - Lösung: Wer krank war oder einen Unfall hatte, bekam kaum Hilfe und keinen Lohn.; Frauen und Kinder bekamen für ihre Arbeit oft weniger als Männer.; Der Besitzer bestimmte Regeln und Lohn, die Arbeiter hatten keine Mitsprache.
 - Erklärung: Zur Sozialen Frage gehörten niedrige Löhne, lange Arbeitszeit, enges Wohnen, fehlende Absicherung und fehlende Mitsprache.
 - Link: [../?via=tutor#sf-noete](../?via=tutor#sf-noete)

@@ -49,9 +49,13 @@ Why industrialisation began in England: coal, colonies, money and new machines.
 
 On this page you first ask: **Why did industrialisation begin in England?** At the end you can name reasons and explain how they are connected.
 
-When was this? The timeline shows you.
+When was this? The **timeline** helps you. You see a line through time: on the left is very long ago, on the right is today. The boxes are the epochs, that is long periods of time. The sign ≈ means that a lot of time has been cut short here.
 
-Interactive: Timeline: industrialisation begins about 1760 in England. Before it come the Reformation (1517) and absolutism (about 1661).
+The dark bar below shows which time the page is about. The “Close-up” shows this time enlarged. The number in the circle belongs to the list “Marked”. “Already marked before” lists what you may know already.
+
+You do not need to tap anything, you only look at the timeline. In which epoch is the bar?
+
+Interactive: Timeline: industrialisation begins about 1760 in England. Before it comes absolutism (about 1661).
 
 The two families in this app live in Germany. They speak from a later time, when England already had machines.
 
@@ -87,7 +91,7 @@ Picture: Painting of a multi-storey brick factory building with a chimney beside
 
 ### Reading statistics
 
-How much hard coal was taken out of the ground in Great Britain, and how did this change? This amount is called output. The numbers in the table are roughly rounded. They come from today's textbooks, not directly from the time.
+How much hard coal was taken out of the ground in Great Britain, and how did this change? This amount is called output. The numbers in the table are roughly rounded. They come from today's textbooks, not directly from the time. You can ask two questions. How much more? Then you subtract: from 1700 to 1800, 10 minus 3, that is 7 million tonnes, were added. How many times as much? Then you divide: 10 divided by 3 is about 3.
 
 Hard coal in Great Britain, rounded:
 - Year | Output in million tonnes (about)
@@ -120,7 +124,7 @@ Feldmann wants to buy a machine that is driven neither by water nor by muscles. 
 - Task: Why did industrialisation begin in England of all places? Choose all the reasons that came together, according to this page.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Craftsmen's associations (guilds) ruled that cloth could only be made in small workshops. – No: rules like these would have held back new factories. In England they were less strict.
+  - ✗ There was enough work for everyone in the villages, so nobody wanted to go to town. – No: many did not find enough work in their village and looked for it in the towns.
   - ✓ Coal and iron ore lay in the country, often close together. – Yes: coal gave energy, iron gave the material for machines.
   - ✗ The population shrank, so machines were needed instead of people. – No: the population grew. Many people from the countryside looked for work.
   - ✓ Merchants had capital that they could invest in factories. – Yes: without money to invest nobody would have built factories.

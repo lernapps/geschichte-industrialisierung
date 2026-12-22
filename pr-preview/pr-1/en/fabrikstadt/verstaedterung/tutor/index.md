@@ -46,7 +46,7 @@ Why industrialisation made towns grow so fast and how working families lived the
 ### The town grows
 
 This page is about two questions: **Why did the towns grow so fast, and how did people live there?**
-Where did the workers live in an industrial town, and where did the factory owner live? The drawing of the Brandt family's town shows you.
+Where did the workers live in an industrial town, and where did the factory owner live? Find both in the drawing of the Brandt family's town.
 
 Picture: Drawing of the industrial town. Marker 1: the factory owner's villa on a hill on the left. Marker 2: the railway station. Marker 3: the factory with chimneys. Marker 4: three tall tenement blocks. Marker 5: the coal mine with a winding tower on the right. Caption: Own drawing: the industrial town has grown. The workers live crowded together, close to the factory and the coal mine. Labels: 1 Factory owner's villa, 2 Railway station, 3 Factory, 4 Tenement blocks, 5 Coal mine
 
@@ -68,7 +68,7 @@ Picture: Painting of a building site on the city edge with tall new apartment bl
 
 - **Lodger**: A person who rents just a bed for the night, often in another family's home.
 
-How fast could an industrial town grow? The table shows it using the town of Essen as an example.
+How fast could an industrial town grow? The table shows it using the town of Essen as an example. To find how many times as big a town became, you divide: the newer number by the older one. Subtracting only tells you how many people were added.
 
 Inhabitants of the town of Essen, rounded:
 - Year | Inhabitants (about)
