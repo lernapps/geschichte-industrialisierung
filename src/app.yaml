@@ -6,15 +6,29 @@ title:
   en: Industrialisation and the Social Question
 intro:
   de: |
-    Im 19. Jahrhundert verändern Maschinen, Fabriken und Eisenbahnen das Leben der Menschen. Du begleitest zwei **erfundene** Familien, nach typischen Verhältnissen der Zeit gestaltet: die Arbeiterfamilie **Brandt**, die vom Dorf in die Industriestadt zieht, und den Fabrikbesitzer **Feldmann**. Echte Menschen sprechen nur mit Worten aus Quellen.
+    Im 19. Jahrhundert verändern Maschinen, Fabriken und Eisenbahnen das Leben der Menschen. Du begleitest zwei **erfundene** Familien. Sie leben so, wie es damals oft war: Die Arbeiterfamilie **Brandt** zieht vom Dorf in die Industriestadt. Der Fabrikbesitzer **Feldmann** will dort mit Maschinen Geld verdienen. Echte Menschen sprechen nur mit Worten aus Quellen.
 
-    Du lernst, warum die Industrialisierung in England begann, wie Deutschland Industrieland wurde, wie Arbeiter lebten und welche Antworten es auf ihre Not gab.
+    Du lernst, warum die Industrialisierung in England begann und wie Deutschland ein Industrieland wurde. Du erfährst, wie Arbeiterinnen und Arbeiter lebten und wie Menschen auf ihre Not antworteten.
   en: |
-    In the 19th century machines, factories and railways change people's lives. You follow two **invented** families shaped after typical conditions of the time: the working family **Brandt**, who move from the village to the industrial town, and the factory owner **Feldmann**. Real people speak only with words from sources.
+    In the 19th century machines, factories and railways change people's lives. You follow two **invented** families. They live in ways that were common at the time: the working family **Brandt** move from the village to the industrial town. The factory owner **Feldmann** wants to earn money there with machines. Real people speak only with words from sources.
 
-    You learn why industrialisation began in England, how Germany became an industrial country, how workers lived and which answers people found to their hardship.
+    You learn why industrialisation began in England and how Germany became an industrial country. You find out how workers lived and how people answered their hardship.
 languages: [de, en]
 chapters: [maschinen, fabrikstadt, antworten]
+scope:
+  out:
+    - {
+        de: "Die Weltkriege und das 20. Jahrhundert als eigenes Thema",
+        en: "The world wars and the 20th century as a topic of their own",
+      }
+    - {
+        de: "Die Französische Revolution und die Revolution von 1848",
+        en: "The French Revolution and the revolutions of 1848",
+      }
+    - {
+        de: "Der Imperialismus und die Aufteilung der Welt in Kolonien",
+        en: "Imperialism and the division of the world into colonies",
+      }
 sources:
   - title:
       {

@@ -3,10 +3,13 @@ title:
   de: Fabrikarbeit im 19. Jahrhundert
   en: Factory work in the 19th century
 description:
-  de: Wie Männer, Frauen und Kinder in Fabriken arbeiteten, gezeigt an einer Fabrikordnung und einem Kinderschutz-Verordnung.
-  en: How men, women and children worked in factories, shown through factory rules and a child-protection regulation.
+  de: "Wie Männer, Frauen und Kinder für die Fabriken arbeiteten. Du liest dazu eine Fabrikordnung und eine Verordnung zum Schutz von Kindern."
+  en: "How men, women and children worked for the factories. You read factory rules and a regulation that protected children."
 competencies:
   - fabrikarbeit
+scope:
+  de: "Die Seite handelt von der Arbeit für die Fabriken um 1850. Die erfundene Familie Brandt zieht vom Dorf in eine Industriestadt, weil das Geld auf dem Land nicht reichte. Wilhelm arbeitet an der Maschine, Anna näht und spult zu Hause, Lina hilft ihr, Karl arbeitet in der Spinnerei. Alle helfen, weil ein Lohn nicht reicht. Eine erfundene, nach echten Vorbildern nachgebaute Fabrikordnung zeigt lange Arbeitszeit, Strafen und keine Mitsprache; der Besitzer will, dass die Maschinen ohne Unterbrechung laufen. Ein Nachbau ist eine Darstellung, kein Überrest. Kinder arbeiteten, weil Familien jeden Lohn brauchten und Fabrikbesitzer ihnen weniger zahlen mussten. Das preußische Regulativ von 1839 verbot Fabrikarbeit unter 9 Jahren, erlaubte bis 16 Jahre höchstens 10 Stunden und verbot Nacht- und Sonntagsarbeit. Es half nur zum Teil: wenig Kontrollen, falsche Altersangaben."
+  en: "The page is about work for the factories around 1850. The invented Brandt family move from the village to an industrial town because there was not enough money in the countryside. Wilhelm works at a machine, Anna sews and winds thread at home, Lina helps her, Karl works in a spinning mill. Everyone helps because one wage is not enough. Invented factory rules, rebuilt after real ones, show long hours, fines and no say; the owner wants the machines to run without a break. A rebuild is a presentation, not a remnant. Children worked because families needed every wage and factory owners could pay them less. The Prussian regulation of 1839 forbade factory work under the age of 9, allowed at most 10 hours up to 16, and forbade night and Sunday work. It helped only in part: few inspections, false ages."
 blocks:
   - type: section
     id: einstieg
@@ -19,15 +22,17 @@ blocks:
           de:
             "**Leitfrage: Wie lebten und arbeiteten Menschen in der Fabrikstadt, und warum wurde ihre Not zu einer Frage der ganzen Gesellschaft?**
 
+            Auf dieser Seite geht es zuerst um die Arbeit. Am Ende kannst du beschreiben, wie Männer, Frauen und Kinder arbeiteten und warum sie das taten.
 
-            Hier beginnst du mit der Arbeit in der Fabrik. Am Ende kannst du beschreiben, wie Männer, Frauen und Kinder arbeiteten.
+            Wann spielt das alles? Das zeigt dir der Zeitstrahl.
 
             "
           en:
             "**Key question: How did people live and work in the factory town, and why did their hardship become a question for the whole of society?**
 
+            This page starts with work. At the end you can describe how men, women and children worked and why they did so.
 
-            Here you start with work in the factory. At the end you can describe how men, women and children worked.
+            When does all this happen? The timeline shows you.
 
             "
       - type: vue-component
@@ -89,6 +94,9 @@ blocks:
             davor:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
         nojs:
           de: "Zeitstrahl: Die Fabrikstadt entsteht von etwa 1840 bis 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661)."
           en: "Timeline: the factory town grows from about 1840 to 1900. Before it come the Reformation (1517) and absolutism (about 1661)."
@@ -97,27 +105,25 @@ blocks:
           de:
             "Die Familie Brandt (erfunden) zieht um 1850 vom Dorf in eine Industriestadt. Auf dem Land reichte das Geld nicht mehr. In der Stadt gibt es Arbeit in den Fabriken.
 
+            Der Vater arbeitet in der Fabrik. Sein Lohn allein reicht aber nicht für die Familie. Deshalb müssen auch die Mutter und die Kinder Geld verdienen oder mithelfen.
 
-            **Wilhelm Brandt** (Vater, Fabrikarbeiter, erfunden): „Ich stehe den ganzen Tag an der Maschine. Die Fabrikglocke sagt mir, wann ich gehen darf.“
+            **Wilhelm Brandt** (Vater, Fabrikarbeiter, erfunden): „Ich stehe den ganzen Tag an der Maschine. Erst wenn die Fabrikglocke läutet, darf ich gehen.“
 
+            **Anna Brandt** (Mutter, erfunden): „Ich nähe und spule zu Hause, solange es hell ist. Spulen heißt: Ich wickle Garn auf. Unsere Tochter **Lina** (8, erfunden) hilft mir dabei.“
 
-            **Anna Brandt** (Mutter, erfunden): „Ich nähe und spule zu Hause, solange es hell ist. Die Tochter **Lina** (8, erfunden) hilft mir dabei.“
-
-
-            Sohn **Karl** (11, erfunden) steht vor Sonnenaufgang auf, geht zu Fuß zur Fabrik, isst mittags Brot und arbeitet bis zum Abend.
+            Der Sohn **Karl** (11, erfunden) steht vor Sonnenaufgang auf und geht zu Fuß zur Spinnerei. Das ist eine Fabrik, in der Maschinen Garn spinnen. Dort wechselt er die Spulen. Das sind die Rollen, auf die sich das Garn wickelt. Mittags isst er Brot. Dann arbeitet er bis zum Abend.
 
             "
           en:
             "The Brandt family (invented) move around 1850 from the village to an industrial town. In the countryside there was not enough money any more. In the town there is work in the factories.
 
+            The father works in the factory. But his wage alone is not enough for the family. So the mother and the children have to earn money or help, too.
 
-            **Wilhelm Brandt** (father, factory worker, invented): “I stand at the machine all day. The factory bell tells me when I may go.”
-
+            **Wilhelm Brandt** (father, factory worker, invented): “I stand at the machine all day. I may only go when the factory bell rings.”
 
             **Anna Brandt** (mother, invented): “I sew and wind thread at home as long as it is light. Our daughter **Lina** (8, invented) helps me.”
 
-
-            Son **Karl** (11, invented) gets up before sunrise, walks to the factory, eats bread at noon and works until evening.
+            The son **Karl** (11, invented) gets up before sunrise and walks to the spinning mill. That is a factory where machines spin thread. There he changes the bobbins. These are the rolls that the thread is wound onto. At noon he eats bread. Then he works until evening.
 
             "
   - type: section
@@ -128,8 +134,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Eine **Fabrikordnung** sind die Regeln, die der Besitzer seinen Arbeitern vorgab. Diese hier ist **erfunden** und nach echten Ordnungen aus der Zeit um 1850 nachgebaut. Sie ist also eine Darstellung von uns, kein Überrest aus der Zeit.
-          en: A **factory rule book** is the rules the owner gave his workers. This one is **invented** and rebuilt after real ones from around 1850. So it is a presentation by us, not a remnant from the time.
+          de: "Der Fabrikbesitzer wollte, dass seine Maschinen ohne Unterbrechung laufen. Dafür mussten alle pünktlich sein. Deshalb gab er eine **Fabrikordnung** vor: Regeln für seine Arbeiterinnen und Arbeiter. Die Ordnung auf dieser Seite ist **erfunden**. Wir haben sie nach echten Ordnungen aus der Zeit um 1850 nachgebaut. Sie ist also eine Darstellung von uns und kein Überrest aus der Zeit."
+          en: "The factory owner wanted his machines to run without a break. For that everybody had to be on time. So he set **factory rules**: rules for his workers. The rules on this page are **invented**. We rebuilt them after real rules from around 1850. So they are a presentation by us and not a remnant from the time."
       - type: figure
         image: images/borsig-werk-moabit-1900.jpg
         alt:
@@ -169,7 +175,7 @@ blocks:
             "
         origin:
           author:
-            de: Fabrikant Feldmann (erfunden)
+            de: "Fabrikbesitzer Feldmann (erfunden)"
             en: Factory owner Feldmann (invented)
           work:
             de: Fabrikordnung, nachgebaut nach Ordnungen der Zeit
@@ -179,6 +185,10 @@ blocks:
           de: eigener Nachbau, eigene Formulierung
           en: own rebuild, own wording
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "Wer hat die Fabrikordnung geschrieben, für wen und wozu? Das Quellenkärtchen beantwortet diese Fragen. Es fragt auch nach Überrest oder Tradition: Ein Überrest ist aus der Zeit selbst übrig geblieben. Eine Tradition wurde geschrieben, um späteren Menschen etwas zu berichten."
+          en: "Who wrote the factory rules, for whom and why? The source card answers these questions. It also asks about remnant or tradition: a remnant is something left over from the time itself. A tradition was written to tell later people about something."
       - type: table
         caption:
           de: Quellenkärtchen zur Fabrikordnung
@@ -200,11 +210,11 @@ blocks:
           - - de: Für wen?
               en: For whom?
             - de: Die Arbeiterinnen und Arbeiter der Fabrik
-              en: The women and men workers of the factory
+              en: "The workers of the factory"
           - - de: Warum?
               en: Why?
-            - de: Der Besitzer will Pünktlichkeit und Ordnung durchsetzen.
-              en: The owner wants to enforce punctuality and order.
+            - de: "Der Besitzer will Pünktlichkeit und Ordnung durchsetzen, damit die Maschinen laufen."
+              en: "The owner wants people to be on time and keep order, so that the machines keep running."
           - - de: Überrest oder Tradition?
               en: Remnant or tradition?
             - de: "Weder noch: ein Nachbau. Echte Fabrikordnungen sind Überreste."
@@ -217,8 +227,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Auch Kinder arbeiteten in Fabriken, denn Familien brauchten jeden Lohn. Preußen erließ 1839 ein **Regulativ**, also eine Verordnung. Hier steht es in **eigener Nacherzählung**, nicht im Wortlaut.
-          en: Children also worked in factories, because families needed every wage. Prussia issued a **regulation** in 1839. Here it stands in **my own retelling**, not in the original words.
+          de: "Auch Kinder arbeiteten in Fabriken. Die Familien brauchten jeden Lohn. Und die Fabrikbesitzer stellten Kinder ein, weil sie ihnen weniger zahlen mussten als Erwachsenen. 1839 griff der Staat Preußen ein: Er erließ ein **Regulativ**, also eine Verordnung. Du liest es hier in **eigener Nacherzählung**, nicht im Wortlaut."
+          en: "Children worked in factories, too. Families needed every wage. And factory owners took on children because they could pay them less than adults. In 1839 the state of Prussia stepped in: it issued a **regulation**. Here you read it in **our own words**, not the original ones."
       - type: figure
         image: images/hine-spinnerin-baumwollspinnerei-1908.jpg
         alt:
@@ -248,8 +258,8 @@ blocks:
         licence: CC0-1.0
       - type: text
         text:
-          de: "Die Verordnung half nur zum Teil. Der Staat wollte auch gesunde Rekruten und Kinder, die lesen konnten. Es gab wenige Kontrollen, und Eltern meldeten ihre Kinder oft älter. **Karl Brandt** (Sohn, 11, erfunden): „Ich wechsle Spulen an der Spinnmaschine. Wer schläft, wird geschlagen.“"
-          en: "The regulation helped only in part. The state also wanted healthy recruits and children who could read. There were few inspections, and parents often gave their children as older. **Karl Brandt** (son, 11, invented): “I change bobbins at the spinning machine. Whoever sleeps is beaten.”"
+          de: "Warum schützte der Staat die Kinder? Die Fabrikarbeit schadete ihnen. Wer den ganzen Tag arbeitete, lernte kaum lesen. Der Staat wollte aber später gesunde Soldaten haben und Menschen, die lesen konnten.\n\nDie Verordnung half aber nur zum Teil. Der Staat kontrollierte nur selten. Und viele Eltern gaben ihre Kinder als älter aus, weil die Familie den Lohn brauchte. Deshalb arbeiten auch Kinder wie Karl noch von früh bis abends.\n\n**Karl Brandt** (Sohn, 11, erfunden): „Ich wechsle Spulen an der Spinnmaschine. Wer einschläft, wird geschlagen.“"
+          en: "Why did the state protect children? Factory work harmed them. Those who worked all day hardly learned to read. But later the state wanted healthy soldiers and people who could read.\n\nBut the regulation helped only in part. The state seldom checked. And many parents said their children were older than they were, because the family needed the wage. So children like Karl still work from early till evening.\n\n**Karl Brandt** (son, 11, invented): “I change bobbins at the spinning machine. Whoever falls asleep is beaten.”"
   - type: section
     id: uebung
     title:
@@ -269,31 +279,31 @@ blocks:
         mistakes:
           - answer: 78
             message:
-              de: 78 Stunden ergeben sich, wenn du die Pause mitzählst. Die Pause ist keine Arbeitszeit.
-              en: 78 hours comes out if you count the break. The break is not working time.
+              de: "78 Stunden kommen heraus, wenn du die Pause mitzählst. Die Pause ist aber keine Arbeitszeit."
+              en: "You get 78 hours if you count the break. But the break is not working time."
         explanation:
-          de: 13 Stunden Anwesenheit minus 1 Stunde Pause sind 12 Stunden. 12 mal 6 sind 72 Stunden.
-          en: 13 hours at the factory minus 1 hour break is 12 hours. 12 times 6 is 72 hours.
+          de: "Wilhelm ist 13 Stunden in der Fabrik. Ohne die Pause sind das 12 Arbeitsstunden. 12 mal 6 sind 72 Stunden."
+          en: "Wilhelm spends 13 hours at the factory. Without the break that is 12 working hours. 12 times 6 is 72 hours."
       - type: single-choice
         id: fa-quelle
         text:
-          de: Ein Mitschüler nutzt die Fabrikordnung dieser Seite als Beweis, wie streng Fabriken wirklich waren. Was ist dagegen zu sagen?
-          en: A classmate uses the factory rules of this page as proof of how strict factories really were. What can be said against this?
+          de: "Ein Mitschüler sagt: „Die Fabrikordnung dieser Seite beweist, wie streng Fabriken wirklich waren.“ Was kannst du dagegen sagen?"
+          en: "A classmate says: “The factory rules on this page prove how strict factories really were.” What can you say against this?"
         options:
-          - text:
-              de: Sie ist ein Nachbau von uns. Als Beweis brauchte man echte Fabrikordnungen aus der Zeit.
-              en: It is a rebuild by us. As proof one would need real factory rules from the time.
-            correct: true
-            info:
-              de: "Ja: Eine Quelle stammt aus der Zeit selbst, ein Nachbau ist eine Darstellung."
-              en: "Yes: a source comes from the time itself, a rebuild is a presentation."
           - text:
               de: Fabrikordnungen wurden nie aufgeschrieben, darum gibt es keine echten.
               en: Factory rules were never written down, so no real ones exist.
             correct: false
             info:
-              de: "Nein: Es gibt echte Ordnungen, oft als Aushang erhalten."
-              en: "No: real rules exist, often surviving as notices."
+              de: "Nein: Es gibt echte Fabrikordnungen. Oft sind sie als Aushang erhalten."
+              en: "No: real factory rules exist. Often they have survived as notices."
+          - text:
+              de: "Wir haben sie selbst nachgebaut. Als Beweis braucht man echte Fabrikordnungen aus der Zeit."
+              en: "We rebuilt them ourselves. As proof you need real factory rules from the time."
+            correct: true
+            info:
+              de: "Ja: Eine Quelle stammt aus der Zeit selbst, ein Nachbau ist eine Darstellung."
+              en: "Yes: a source comes from the time itself, a rebuild is a presentation."
           - text:
               de: Eine einzelne Ordnung sagt nichts, nur Briefe von Arbeitern zählen als Quelle.
               en: A single set of rules says nothing, only letters by workers count as sources.
@@ -307,23 +317,9 @@ blocks:
       - type: multiple-choice
         id: fa-ordnung
         text:
-          de: Lies die Fabrikordnung noch einmal. Was lässt sich aus ihr schließen? Wähle alle Schlüsse, die der Text trägt.
-          en: Read the factory rules again. What can be concluded from them? Choose all conclusions the text supports.
+          de: "Lies die Fabrikordnung noch einmal. Was kannst du aus ihr schließen? Wähle alle Schlüsse, die zum Text passen."
+          en: "Read the factory rules again. What can you conclude from them? Choose all conclusions that fit the text."
         options:
-          - text:
-              de: Der Besitzer legte Arbeitszeit und Strafen allein fest.
-              en: The owner fixed working time and fines alone.
-            correct: true
-            info:
-              de: "Ja: Von Mitsprache der Arbeiter steht nichts da."
-              en: "Yes: nothing is said of a say for the workers."
-          - text:
-              de: Pünktlichkeit war dem Besitzer wichtig, Zuspätkommen kostete Lohn.
-              en: Punctuality mattered to the owner, being late cost wages.
-            correct: true
-            info:
-              de: "Ja: Ein Viertel des Tageslohns war die Strafe."
-              en: "Yes: a quarter of the day's wage was the fine."
           - text:
               de: Die Arbeiter hatten über den Tag verteilt mehrere längere Pausen.
               en: The workers had several longer breaks spread over the day.
@@ -332,15 +328,29 @@ blocks:
               de: "Nein: Nur eine Stunde Mittagspause ist genannt."
               en: "No: only one hour's lunch break is mentioned."
           - text:
+              de: "Der Besitzer bestimmte allein über Arbeitszeit und Strafen."
+              en: "The owner alone decided on working hours and fines."
+            correct: true
+            info:
+              de: "Ja: Dass die Arbeiter mitreden durften, steht nirgends."
+              en: "Yes: nowhere do the rules say that the workers had a say."
+          - text:
               de: Wer krank war, bekam laut Ordnung weiter seinen Lohn.
               en: Whoever was ill kept the wage according to the rules.
             correct: false
             info:
               de: "Nein: Davon steht nichts da. Wer fehlte, wurde sogar entlassen."
               en: "No: nothing of that is said. Whoever was absent was even dismissed."
+          - text:
+              de: Pünktlichkeit war dem Besitzer wichtig, Zuspätkommen kostete Lohn.
+              en: Punctuality mattered to the owner, being late cost wages.
+            correct: true
+            info:
+              de: "Ja: Ein Viertel des Tageslohns war die Strafe."
+              en: "Yes: a quarter of the day's wage was the fine."
         explanation:
-          de: Die Ordnung zeigt lange Arbeitszeit, Kontrolle und Strafen. Sie zeigt aber nur die Sicht des Besitzers.
-          en: The rules show long hours, control and fines. But they show only the owner's view.
+          de: "Die Ordnung zeigt lange Arbeitszeit, Kontrolle und Strafen. Sie zeigt aber nur, was der Besitzer wollte."
+          en: "The rules show long hours, control and fines. But they show only what the owner wanted."
         material:
           - type: quote
             text:
@@ -348,7 +358,7 @@ blocks:
               en: Work begins at 6 in the morning and ends at 7 in the evening. One hour's lunch break is allowed. Whoever comes late pays a fine of a quarter of the day's wage. Whoever is absent without permission is dismissed.
             origin:
               author:
-                de: Fabrikant Feldmann (erfunden)
+                de: "Fabrikbesitzer Feldmann (erfunden)"
                 en: Factory owner Feldmann (invented)
               work:
                 de: Fabrikordnung, nachgebaut
@@ -365,13 +375,6 @@ blocks:
           en: Karl (11) works in the spinning mill. What was he allowed by the regulation of 1839?
         options:
           - text:
-              de: Er durfte arbeiten, aber höchstens 10 Stunden am Tag und nicht nachts.
-              en: He was allowed to work, but at most 10 hours a day and not at night.
-            correct: true
-            info:
-              de: "Ja: Unter 9 Jahren war es verboten, bis 16 galt das Höchstmaß."
-              en: "Yes: under 9 it was forbidden, up to 16 the maximum applied."
-          - text:
               de: Er durfte nur halbtags arbeiten, weil Kinder bis 14 Schulpflicht hatten.
               en: He was allowed to work only half days because children to 14 had to be at school.
             correct: false
@@ -385,9 +388,16 @@ blocks:
             info:
               de: "Nein: Verboten war sie nur für Kinder unter 9 Jahren."
               en: "No: it was forbidden only for children under 9."
+          - text:
+              de: Er durfte arbeiten, aber höchstens 10 Stunden am Tag und nicht nachts.
+              en: He was allowed to work, but at most 10 hours a day and not at night.
+            correct: true
+            info:
+              de: "Ja: Verboten war die Arbeit nur unter 9 Jahren. Bis 16 Jahre galten höchstens 10 Stunden."
+              en: "Yes: work was forbidden only under 9. Up to the age of 16 the limit was 10 hours."
         explanation:
-          de: Die Grenze lag bei 9 Jahren, bis 16 galt höchstens 10 Stunden. Kontrollen gab es kaum.
-          en: The limit was 9 years, up to 16 a maximum of 10 hours applied. Inspections were hardly done.
+          de: "Arbeiten durfte man ab 9 Jahren. Bis 16 Jahre waren höchstens 10 Stunden erlaubt. Der Staat kontrollierte das aber kaum."
+          en: "Children could work from the age of 9. Up to 16 they could work at most 10 hours. But the state hardly checked this."
       - type: matching
         id: fa-familie
         text:
@@ -419,8 +429,8 @@ blocks:
               de: Mithilfe bei der Heimarbeit der Mutter
               en: Helping with her mother's home work
         explanation:
-          de: Fast alle in der Familie mussten zum Einkommen beitragen, nicht nur der Vater.
-          en: Almost everyone in the family had to add to the income, not only the father.
+          de: "Ein Lohn reichte nicht. Deshalb mussten fast alle in der Familie helfen, Geld zu verdienen."
+          en: "One wage was not enough. So almost everyone in the family had to help earn money."
       - type: ordering
         id: fa-tag
         text:
@@ -440,14 +450,18 @@ blocks:
           - de: Heimweg und müde bei der Heimarbeit helfen
             en: Walking home and, tired, helping with the home work
         explanation:
-          de: Der Tag bestand fast nur aus Arbeit. Für Spielen und Schule blieb kaum Zeit.
-          en: The day was almost only work. There was hardly any time for play or school.
+          de: "Karls Tag bestand fast nur aus Arbeit, weil die Familie seinen Lohn brauchte. Für Spielen und Schule blieb kaum Zeit."
+          en: "Karl's day was almost only work, because the family needed his wage. There was hardly any time for play or school."
   - type: section
     id: vergleich
     title:
       de: Dein Tag und Karls Tag
       en: Your day and Karl's day
     blocks:
+      - type: text
+        text:
+          de: "Wie viel Zeit hatte Karl für Schule, Spiel und Familie, und wie ist das bei einem Kind heute? Die Tabelle stellt beide Tage nebeneinander."
+          en: "How much time did Karl have for school, play and family, and what is it like for a child today? The table puts the two days side by side."
       - type: table
         caption:
           de: Ein Tag damals und heute im Vergleich
@@ -481,5 +495,5 @@ blocks:
               en: Free time, family
       - type: text
         text:
-          de: Vergleiche Karls Tag mit deinem eigenen. Was ist heute anders, und wer hat dafür gesorgt, dass es anders ist?
-          en: Compare Karl's day with your own. What is different today, and who made it different?
+          de: "Vergleiche Karls Tag mit deinem eigenen. Was ist heute anders? Und wer hat wohl dafür gesorgt?"
+          en: "Compare Karl's day with your own. What is different today? And who do you think made it different?"

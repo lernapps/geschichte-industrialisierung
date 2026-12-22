@@ -16,18 +16,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Leitfrage: Wie veränderten Maschinen, Fabriken und Eisenbahnen das Leben der Menschen?**
+          de: |
+            **Leitfrage: Wie veränderten Maschinen, Fabriken und Eisenbahnen das Leben der Menschen?**
 
+            Auf dieser Seite fragst du zuerst: **Warum begann die Industrialisierung in England?** Am Ende kannst du Gründe nennen und erklären, wie sie zusammenhängen.
 
-            Auf dieser Seite fragst du zuerst: **Warum begann die Industrialisierung in England?** Am Ende der Seite kannst du Gründe nennen und einordnen.
+            Wann war das? Der Zeitstrahl zeigt es dir.
+          en: |
+            **Key question: How did machines, factories and railways change people's lives?**
 
-            "
-          en: "**Key question: How did machines, factories and railways change people's lives?**
+            On this page you first ask: **Why did industrialisation begin in England?** At the end you can name reasons and explain how they are connected.
 
-
-            On this page you ask first: **Why did industrialisation begin in England?** At the end you can name the reasons and sort them.
-
-            "
+            When was this? The timeline shows you.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -92,25 +92,29 @@ blocks:
             davor:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
         nojs:
-          de: "Zeitstrahl: Die Industrialisierung beginnt um 1760 in England. Davor liegen die Reformation (1517) und der Absolutismus (um 1661)."
-          en: "Timeline: industrialisation begins about 1760 in England. Before it come the Reformation (1517) and absolutism (about 1661)."
+          de: "Zeitstrahl: Die Industrialisierung beginnt um 1760 in England. Davor liegen die Reformation (1517) und
+            der Absolutismus (um 1661)."
+          en:
+            "Timeline: industrialisation begins about 1760 in England. Before it come the Reformation (1517) and absolutism
+            (about 1661)."
       - type: text
         text:
-          de:
-            "**Wilhelm Brandt** (Tagelöhner im Dorf, erfunden): „Meine Frau spinnt abends Garn am Spinnrad. Für ein Hemd braucht sie Tage.“
+          de: |
+            Die beiden Familien dieser App leben in Deutschland. Sie erzählen aus einer späteren Zeit, als es in England schon Maschinen gab.
 
+            **Wilhelm Brandt** (Tagelöhner im Dorf, erfunden): „Ich arbeite nur, wenn ein Bauer mich für einen Tag braucht. Deshalb spinnt meine Frau abends Garn am Spinnrad. Für ein Hemd braucht sie Tage.“
 
-            **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich war in England. Dort spinnt eine Maschine so viel wie viele Spinnräder. Das will ich auch.“
+            **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich war in England. Dort spinnt eine Maschine so viel wie viele Spinnräder. So eine Maschine will ich auch. Dann kann ich viel Garn verkaufen und gut verdienen.“
+          en: |
+            The two families in this app live in Germany. They speak from a later time, when England already had machines.
 
-            "
-          en:
-            '**Wilhelm Brandt** (day labourer in the village, invented): "My wife spins thread on the spinning wheel in the evenings. A shirt takes her days."
+            **Wilhelm Brandt** (day labourer in the village, invented): "I only have work when a farmer needs me for a day. So my wife spins thread on the spinning wheel in the evenings. A shirt takes her days."
 
-
-            **Heinrich Feldmann** (factory owner, invented): "I have been to England. There one machine spins as much as many spinning wheels. I want that too."
-
-            '
+            **Heinrich Feldmann** (factory owner, invented): "I have been to England. There one machine spins as much as many spinning wheels. I want a machine like that too. Then I can sell lots of thread and earn well."
   - type: section
     id: gruende
     title:
@@ -119,36 +123,34 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Die **Industrialisierung** begann um 1760 in England. Arbeit, die vorher Menschen mit der Hand taten, machten nun Maschinen in Fabriken. Es kamen mehrere Gründe zusammen:
+          de: |
+            Die **Industrialisierung** begann um 1760 in England. Vorher stellten Menschen die Dinge mit der Hand her. Nun übernahmen Maschinen in Fabriken diese Arbeit. Dafür mussten mehrere Dinge zusammenkommen:
 
+            - **Kohle und Eisen:** Beide gab es im Land, oft nah beieinander. Kohle lieferte Energie, aus Eisen baute man Maschinen.
 
-            - **Kohle und Eisen:** Beides lag im Land und oft nah beieinander. Kohle gab Energie, Eisen gab Maschinen.
+            - **Kolonien und Handel:** Aus den **Kolonien** kamen **Rohstoffe** wie Baumwolle. Die Baumwolle mussten oft versklavte Menschen auf Plantagen anbauen. Sie wurden dazu gezwungen.
 
-            - **Kolonien und Handel:** Aus den **Kolonien** kamen **Rohstoffe** wie Baumwolle. Die Baumwolle wurde oft von versklavten Menschen auf Plantagen angebaut. Dort und in Europa kauften Menschen die fertigen Stoffe, und Indiens eigene Weber wurden verdrängt.
+            - **Käufer:** Menschen in Europa und in den Kolonien kauften die Stoffe aus den englischen Fabriken. Diese Stoffe waren billig. Auch in Indien wurden sie gekauft. Deshalb verloren viele indische Weber ihre Arbeit.
 
-            - **Geld:** Kaufleute hatten **Kapital**, also Geld zum Anlegen. Sie bezahlten Fabriken und Erfindungen.
+            - **Geld:** Kaufleute hatten **Kapital**, also Geld zum Anlegen. Sie steckten es in Fabriken und Erfindungen, weil sie damit mehr Geld verdienen wollten.
 
-            - **Mehr Essen, mehr Menschen:** Neue Anbauweisen brachten höhere Ernten. Menschen vom Land suchten Arbeit in der Stadt.
+            - **Mehr Essen, mehr Menschen:** Neue Anbauweisen brachten höhere Ernten. Deshalb lebten immer mehr Menschen im Land. Viele fanden auf dem Dorf nicht genug Arbeit und suchten sie in der Stadt.
 
-            - **Erfindungen:** Zuerst die Textilindustrie: Spinnmaschinen und mechanische Webstühle machten Stoffe schnell und billig.
+            - **Erfindungen:** Am Anfang standen Stoffe. Zuerst machten Spinnmaschinen aus Baumwolle schnell viel Garn. Nun mussten die Weber schneller weben. Dafür gab es mechanische Webstühle. So entstanden große Fabriken, die Stoffe schnell und billig herstellten. Fabrikbesitzer konnten deshalb mehr verkaufen.
+          en: |
+            **Industrialisation** began in England about 1760. Before that, people made things by hand. Now machines in factories took over this work. For this, several things had to come together:
 
-            "
-          en:
-            "**Industrialisation** began in England about 1760. Work that people had done by hand was now done by machines in factories. Several reasons came together:
+            - **Coal and iron:** The country had both, often close together. Coal gave energy, and iron was used to build machines.
 
+            - **Colonies and trade:** The **colonies** supplied **raw materials** such as cotton. Enslaved people often had to grow the cotton on plantations. They were forced to do it.
 
-            - **Coal and iron:** Both lay in the country, often close together. Coal gave energy, iron gave machines.
+            - **Buyers:** People in Europe and in the colonies bought cloth from English factories. It was cheap. People in India bought it too. So many Indian weavers lost their work.
 
-            - **Colonies and trade:** The **colonies** supplied **raw materials** such as cotton. The cotton was often grown by enslaved people on plantations. There and in Europe people bought the finished cloth, and India's own weavers were pushed out.
+            - **Money:** Merchants had **capital**, that is money to invest. They put it into factories and inventions because they wanted to earn more money.
 
-            - **Money:** Merchants had **capital**, that is money to invest. They paid for factories and inventions.
+            - **More food, more people:** New farming methods gave bigger harvests. So more and more people lived in the country. Many did not find enough work in their village and looked for it in the towns.
 
-            - **More food, more people:** New farming methods gave bigger harvests. People from the countryside looked for work in the towns.
-
-            - **Inventions:** First the textile industry: spinning machines and mechanical looms made cloth fast and cheap.
-
-            "
+            - **Inventions:** Cloth came first. First, spinning machines quickly made lots of thread from cotton. Now weaving had to get faster. Mechanical looms did this. So large factories appeared that made cloth fast and cheaply. As a result, factory owners could sell more.
       - type: figure
         image: images/mcconnel-spinnerei-manchester-1820.jpg
         alt:
@@ -186,7 +188,8 @@ blocks:
           de: Kapital
           en: Capital
         explanation:
-          de: Geld oder Besitz, den man einsetzt, um damit Fabriken, Maschinen oder Waren zu bezahlen und Gewinn zu machen.
+          de: Geld oder Besitz, den man einsetzt, um damit Fabriken, Maschinen oder Waren zu bezahlen und Gewinn zu
+            machen.
           en: Money or property used to pay for factories, machines or goods in order to make a profit.
   - type: section
     id: statistik
@@ -196,8 +199,12 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Die Tabelle zeigt, wie viel Steinkohle in Großbritannien gefördert wurde. Die Zahlen sind grobe, gerundete Richtwerte aus Fachbüchern. Eine Statistik ist eine Darstellung von Zahlen, keine Quelle aus der Zeit selbst.
-          en: The table shows how much hard coal was mined in Great Britain. The numbers are rough, rounded guide values from textbooks. A statistic is a presentation of numbers, not a source from the time itself.
+          de: Wie viel Steinkohle holte man in Großbritannien aus der Erde, und wie änderte sich das? Diese Menge nennt
+            man Förderung. Die Zahlen in der Tabelle sind grob gerundet. Sie stammen aus heutigen Fachbüchern, nicht
+            direkt aus der damaligen Zeit.
+          en: How much hard coal was taken out of the ground in Great Britain, and how did this change? This amount
+            is called output. The numbers in the table are roughly rounded. They come from today's textbooks, not directly
+            from the time.
       - type: table
         caption:
           de: Steinkohle in Großbritannien, gerundet
@@ -227,8 +234,11 @@ blocks:
         blocks:
           - type: text
             text:
-              de: "Mehr Kohle heißt: mehr Energie für Maschinen und Eisenöfen. Die Zahlen steigen nach 1800 besonders steil."
-              en: More coal means more energy for machines and iron furnaces. The numbers rise especially steeply after 1800.
+              de:
+                Maschinen und Eisenöfen brauchten Energie, und die kam aus Kohle. Deshalb wurde immer mehr Kohle gefördert,
+                nach 1800 besonders viel mehr.
+              en: Machines and iron furnaces needed energy, and it came from coal. So more and more coal was mined, and
+                the rise was especially big after 1800.
   - type: section
     id: uebung
     title:
@@ -238,9 +248,18 @@ blocks:
       - type: multiple-choice
         id: england-gruende
         text:
-          de: Warum begann die Industrialisierung gerade in England? Wähle alle Gründe, die laut Seite zusammenkamen.
-          en: Why did industrialisation begin in England of all places? Choose all reasons that, according to the page, came together.
+          de: Warum begann die Industrialisierung gerade in England? Wähle alle Gründe, die nach dieser Seite zusammenkamen.
+          en:
+            Why did industrialisation begin in England of all places? Choose all the reasons that came together, according
+            to this page.
         options:
+          - text:
+              de: Verbände der Handwerker (Zünfte) schrieben vor, dass Stoffe nur in kleinen Werkstätten entstehen.
+              en: Craftsmen's associations (guilds) ruled that cloth could only be made in small workshops.
+            correct: false
+            info:
+              de: "Nein: Solche Regeln hätten neue Fabriken gebremst. In England galten sie weniger streng."
+              en: "No: rules like these would have held back new factories. In England they were less strict."
           - text:
               de: Kohle und Eisenerz lagen im Land und oft nah beieinander.
               en: Coal and iron ore lay in the country, often close together.
@@ -248,6 +267,13 @@ blocks:
             info:
               de: "Ja: Kohle lieferte Energie, Eisen den Stoff für Maschinen."
               en: "Yes: coal gave energy, iron gave the material for machines."
+          - text:
+              de: Die Bevölkerung schrumpfte, darum brauchte man Maschinen statt Menschen.
+              en: The population shrank, so machines were needed instead of people.
+            correct: false
+            info:
+              de: "Nein: Die Bevölkerung wuchs. Viele Menschen vom Land suchten Arbeit."
+              en: "No: the population grew. Many people from the countryside looked for work."
           - text:
               de: Kaufleute hatten Kapital, das sie in Fabriken anlegen konnten.
               en: Merchants had capital that they could invest in factories.
@@ -262,23 +288,10 @@ blocks:
             info:
               de: "Ja: Rohstoffe kamen ins Land, fertige Stoffe fanden Käufer."
               en: "Yes: raw materials came in, finished cloth found buyers."
-          - text:
-              de: Die Zünfte schrieben vor, dass Stoffe nur in kleinen Werkstätten entstehen.
-              en: The guilds ruled that cloth could only be made in small workshops.
-            correct: false
-            info:
-              de: "Nein: Solche Regeln hemmten neue Fabriken. In England galten sie weniger streng."
-              en: "No: such rules held back new factories. In England they were less strict."
-          - text:
-              de: Die Bevölkerung schrumpfte, darum brauchte man Maschinen statt Menschen.
-              en: The population shrank, so machines were needed instead of people.
-            correct: false
-            info:
-              de: "Nein: Die Bevölkerung wuchs. Viele Menschen vom Land suchten Arbeit."
-              en: "No: the population grew. Many people from the countryside looked for work."
         explanation:
-          de: Kein einzelner Grund erklärt es. Kohle, Eisen, Handel, Geld und eine wachsende Bevölkerung kamen in England zusammen.
-          en: No single reason explains it. Coal, iron, trade, money and a growing population came together in England.
+          de: Ein einzelner Grund reicht nicht. In England kamen Kohle, Eisen, Handel, Geld und immer mehr Menschen
+            zusammen.
+          en: One reason alone is not enough. In England coal, iron, trade, money and more and more people came together.
       - type: matching
         id: england-zuordnen
         text:
@@ -307,42 +320,39 @@ blocks:
               de: Höhere Ernten
               en: Bigger harvests
             right:
-              de: Menschen konnten auf Arbeit in der Stadt umsteigen
-              en: People could turn to work in towns
+              de: Mehr Menschen, die in der Stadt Arbeit suchten
+              en: More people looking for work in the towns
         distractors:
-          - de: Der Schutz der Zünfte vor neuer Konkurrenz
-            en: Protection of the guilds from new competition
+          - de: Schutz für die Verbände der Handwerker (Zünfte) vor neuer Konkurrenz
+            en: Protection for craftsmen's associations (guilds) from new competition
         explanation:
-          de: Jeder Grund löste ein anderes Problem der Fabriken. Zusammen machten sie die Industrialisierung möglich.
-          en: Each reason solved a different problem of the factories. Together they made industrialisation possible.
+          de: Jeder Grund gab den Fabriken etwas, das sie brauchten. Erst zusammen machten sie die Industrialisierung
+            möglich.
+          en: Each reason gave the factories something they needed. Only together did they make industrialisation possible.
       - type: number
         id: england-kohle
         text:
-          de: Wie oft so viel Steinkohle wie 1800 wurde 1850 in Großbritannien gefördert? Lies die Tabelle.
-          en: How many times as much hard coal as in 1800 was mined in Great Britain in 1850? Read the table.
+          de: "Lies die Tabelle: Das Wievielfache der Steinkohle von 1800 wurde 1850 in Großbritannien gefördert?"
+          en: "Read the table: how many times as much hard coal was mined in Great Britain in 1850 as in 1800?"
         answer: 5
         tolerance: 0
         mistakes:
           - answer: 40
             message:
-              de: "40 ist der Unterschied in Millionen Tonnen. Gefragt ist, wie oft die Menge von 1800 in die von 1850 passt: Vergleiche die beiden Mengen."
-              en: "40 is the difference in million tonnes. The question is how many times the 1800 amount fits into the 1850 amount: compare the two amounts."
+              de: "40 ist der Unterschied in Millionen Tonnen. Gefragt ist, wie oft die Menge von 1800 in die von 1850
+                passt: Vergleiche die beiden Mengen."
+              en: "40 is the difference in million tonnes. The question is how many times the 1800 amount fits into the
+                1850 amount: compare the two amounts."
         explanation:
           de: 50 geteilt durch 10 ist 5. Die Förderung stieg auf das Fünffache.
           en: 50 divided by 10 is 5. Output rose five-fold.
       - type: single-choice
         id: england-eisenbahn
         text:
-          de: "Ein Mitschüler sagt: „Die Industrialisierung war eine einzelne Erfindung.“ Was entgegnest du mit Hilfe der Seite?"
-          en: "A classmate says: “Industrialisation was a single invention.” What do you answer, using the page?"
+          de: "Ein Mitschüler sagt: „Die Industrialisierung war eine einzige Erfindung.“ Was antwortest du mit Hilfe
+            dieser Seite?"
+          en: "A classmate says: “Industrialisation was one single invention.” What do you answer, using this page?"
         options:
-          - text:
-              de: "Mehrere Dinge griffen ineinander: Spinnmaschinen, Webstühle, Kohle, Geld und Handel."
-              en: "Several things interlocked: spinning machines, looms, coal, money and trade."
-            correct: true
-            info:
-              de: "Ja: Die Seite zeigt eine Kette von Gründen und Erfindungen."
-              en: "Yes: the page shows a chain of reasons and inventions."
           - text:
               de: Es war vor allem eine Erfindung, die Spinnmaschine, alles andere folgte von selbst.
               en: It was mainly one invention, the spinning machine, and everything else followed by itself.
@@ -355,16 +365,23 @@ blocks:
               en: There were several inventions, but the king decided where they were used.
             correct: false
             info:
-              de: "Nein: Unternehmer entschieden mit ihrem Geld, nicht der König."
-              en: "No: owners decided with their money, not the king."
+              de: "Nein: Fabrikbesitzer und Kaufleute entschieden, wofür sie ihr Geld ausgaben, nicht der König."
+              en: "No: factory owners and merchants decided what to spend their money on, not the king."
+          - text:
+              de: Mehrere Dinge griffen ineinander, zum Beispiel Maschinen, Kohle, Geld und Handel.
+              en: Several things worked together, for example machines, coal, money and trade.
+            correct: true
+            info:
+              de: "Ja: Die Seite zeigt eine Kette von Gründen und Erfindungen."
+              en: "Yes: the page shows a chain of reasons and inventions."
         explanation:
-          de: Die Industrialisierung war ein Zusammenspiel vieler Dinge.
-          en: Industrialisation was an interplay of many things.
+          de: Bei der Industrialisierung wirkten viele Dinge zusammen.
+          en: In industrialisation many things worked together.
       - type: ordering
         id: england-kette
         text:
-          de: Wie hing in England eins mit dem nächsten zusammen? Bringe die Schritte der Reihe nach.
-          en: How did one step lead to the next in England? Put the steps in order.
+          de: Wie führte in England ein Schritt zum nächsten? Bringe die Schritte in die richtige Reihenfolge.
+          en: How did one step lead to the next in England? Put the steps in the right order.
         items:
           - de: Baumwolle kommt aus den Kolonien nach England
             en: Cotton comes from the colonies to England
@@ -375,8 +392,10 @@ blocks:
           - de: Große Fabriken mit Maschinen entstehen
             en: Large factories with machines appear
         explanation:
-          de: Eine Erfindung zog die nächste nach. Mehr Garn brauchte schnelleres Weben, und am Ende standen viele Maschinen unter einem Dach.
-          en: One invention led to the next. More thread needed faster weaving, and in the end many machines stood under one roof.
+          de: Ein Schritt zog den nächsten nach sich. Weil es viel Garn gab, musste man schneller weben. Am Ende standen
+            viele Maschinen unter einem Dach.
+          en: One step led to the next. Because there was lots of thread, weaving had to get faster. In the end many
+            machines stood under one roof.
   - type: section
     id: ausblick
     title:
@@ -385,5 +404,21 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Feldmann will eine Maschine kaufen, die nicht von Wasser oder Muskeln angetrieben wird. Wie sie arbeitet, siehst du auf der nächsten Seite.
-          en: Feldmann wants to buy a machine that is not driven by water or muscles. You see how it works on the next page.
+          de: Feldmann will eine Maschine kaufen, die weder Wasser noch Muskeln antreiben. Wie sie arbeitet, siehst
+            du auf der nächsten Seite.
+          en: Feldmann wants to buy a machine that is driven neither by water nor by muscles. On the next page you see
+            how it works.
+scope:
+  de: "Die Seite erklärt, warum die Industrialisierung um 1760 in England begann. Industrialisierung heißt: Maschinen
+    in Fabriken übernehmen Arbeit, die vorher mit der Hand getan wurde. Gründe: Kohle und Eisen oft nah beieinander;
+    Rohstoffe wie Baumwolle aus Kolonien, oft von versklavten Menschen angebaut; Käufer für Stoffe in Europa und
+    den Kolonien, weil die billigen Stoffe auch in Indien gekauft wurden, verloren viele indische Weber ihre Arbeit;
+    Kapital von Kaufleuten, die daran verdienen wollten; höhere Ernten, mehr Menschen, Arbeitsuche in der Stadt;
+    Spinnmaschinen und mechanische Webstühle. Steinkohle in Großbritannien rund 3 (1700), 10 (1800), 50 (1850) Millionen
+    Tonnen."
+  en: "The page explains why industrialisation began in England about 1760. Industrialisation means that machines
+    in factories take over work that was done by hand before. Reasons: coal and iron often close together; raw materials
+    such as cotton from colonies, often grown by enslaved people; buyers for cloth in Europe and the colonies, and
+    because the cheap cloth was bought in India too, many Indian weavers lost their work; capital from merchants
+    who wanted to earn from it; bigger harvests, more people, the search for work in towns; spinning machines and
+    mechanical looms. Hard coal in Great Britain about 3 (1700), 10 (1800), 50 (1850) million tonnes."

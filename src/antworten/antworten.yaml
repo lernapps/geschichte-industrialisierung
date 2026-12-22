@@ -1,10 +1,13 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
   de: Antworten auf die Soziale Frage
-  en: Responses to the social question
+  en: Responses to the Social Question
 description:
-  de: Was Unternehmer, Kirchen, Arbeiterbewegung und Staat gegen die Not der Arbeiter taten, und was davon am meisten half.
-  en: What owners, churches, the labour movement and the state did against the workers' hardship, and what helped most.
+  de: Was Fabrikbesitzer, Kirchen, Arbeiterbewegung und Staat gegen die Not der Arbeiterinnen und Arbeiter taten, und was davon am meisten half.
+  en: What factory owners, churches, the labour movement and the state did about the workers' hardship, and what helped most.
+scope:
+  de: "Die Seite zeigt vier Antworten auf die Soziale Frage, also auf die Not der Arbeiterinnen und Arbeiter (lange Arbeitszeit, wenig Lohn, kaum Hilfe bei Krankheit) und die Frage, wer helfen soll. Fabrikbesitzer bauten Werkswohnungen und Krankenkassen, zum Beispiel Krupp in Essen: Sie wollten gute Leute im Werk halten, manche fühlten sich auch verantwortlich; die Arbeiter blieben aber abhängig. Kirchen gründeten Vereine wie die Gesellenvereine von Adolph Kolping (ab 1849): Sie halfen aus christlicher Nächstenliebe und wollten junge Menschen beim Glauben halten; Lohn und Arbeitszeit änderten sie kaum. Die Arbeiterbewegung gründete Gewerkschaften und Parteien und streikte, weil ein Einzelner leicht zu ersetzen war; anfangs wurde sie behindert. Der Staat begrenzte 1839 in Preußen die Kinderarbeit, zunächst wenig kontrolliert, und führte in den 1880er-Jahren Kranken-, Unfall- und Rentenversicherung ein, auch um die Arbeiter für sich zu gewinnen und dem Sozialismus Anhänger zu nehmen. Welche Antwort am meisten half, ist ein Urteil mit Begründung."
+  en: "The page shows four responses to the Social Question, that is, to the workers' hardship (long hours, low wages, hardly any help in illness) and the question of who should help. Factory owners built company homes and sickness funds, for example Krupp in Essen: they wanted to keep good people in the works, some also felt responsible; but the workers stayed dependent. Churches founded clubs such as Adolph Kolping's journeymen's associations (from 1849): they helped out of Christian charity and wanted young people to keep their faith; they hardly changed wages and working time. The labour movement founded trade unions and parties and went on strike because a single worker was easy to replace; at first it was hindered. The state limited child labour in Prussia in 1839, at first hardly checked, and in the 1880s introduced health, accident and pension insurance, also to win the workers over and to draw followers away from socialism. Which response helped most is a judgement that needs reasons."
 competencies:
   - antworten-auf-die-soziale-frage
 blocks:
@@ -19,13 +22,13 @@ blocks:
           de: "**Leitfrage: Welche Antwort auf die Soziale Frage half den Arbeitern am meisten?**
 
 
-            Am Ende kannst du die Antworten vergleichen und begründet urteilen.
+            Am Ende kannst du die Antworten vergleichen und dein Urteil begründen. Wann entstanden diese Antworten? Das zeigt der Zeitstrahl.
 
             "
           en: "**Key question: Which response to the social question helped the workers most?**
 
 
-            At the end you can compare the responses and make a reasoned judgement.
+            At the end you can compare the responses and give reasons for your judgement. When did these responses arise? The timeline shows it.
 
             "
       - type: vue-component
@@ -33,7 +36,7 @@ blocks:
         props:
           massstab: gross
           abschnitt:
-            von: 1840
+            von: 1839
             bis: 1900
             name:
               de: Antworten
@@ -55,8 +58,8 @@ blocks:
               de: Der Strahl zeigt die Epochen.
               en: The line shows the epochs.
             satz:
-              de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von etwa 1840 bis 1900."
-              en: "Timeline: the responses to the social question arise from about 1840 to 1900."
+              de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von 1839 bis etwa 1900."
+              en: "Timeline: the responses to the Social Question arise from 1839 to about 1900."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -87,9 +90,12 @@ blocks:
             davor:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
         nojs:
-          de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von etwa 1840 bis 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661)."
-          en: "Timeline: the responses to the social question arise from about 1840 to 1900. Before it come the Reformation (1517) and absolutism (about 1661)."
+          de: "Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von 1839 bis etwa 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661)."
+          en: "Timeline: the responses to the Social Question arise from 1839 to about 1900. Before it come the Reformation (1517) and absolutism (about 1661)."
   - type: section
     id: antworten
     title:
@@ -99,29 +105,43 @@ blocks:
       - type: text
         text:
           de:
-            "**Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich baue Werkswohnungen für meine Arbeiter, mit Garten und fließendem Wasser.“
+            "Viele Arbeiterinnen und Arbeiter arbeiteten lange für wenig Lohn. Wer krank wurde, bekam kaum Hilfe. Wie kann man diese Not lindern, und wer muss dafür sorgen? Das ist die **Soziale Frage**.
 
 
-            **Pfarrer Lenz** (Pfarrer, erfunden): „Ich gründe einen Verein. Dort finden junge Gesellen und Arbeiter Gemeinschaft, Bildung und Hilfe in Not.“
+            Vier Gruppen gaben darauf Antworten: Fabrikbesitzer, Kirchen, die Arbeiter selbst und der Staat. Jede hatte eigene Ziele und Gründe.
 
 
-            **Wilhelm Brandt** (Arbeiter, erfunden): „Ich trete der **Gewerkschaft** bei. Allein bin ich schwach, zusammen sind wir stark.“
-
-
-            Die Szene spielt etwas später, um 1870. Das sind erfundene Figuren, doch ähnliche Antworten gab es wirklich: Große Firmen wie Krupp in Essen bauten Siedlungen für ihre Arbeiter. Kirchen gründeten Vereine, zum Beispiel Adolph Kolping ab 1849 die katholischen Gesellenvereine für junge Handwerker. Arbeiter schlossen sich zu Gewerkschaften und Parteien zusammen. Der Staat setzte erste Schutzgesetze, etwa 1839 gegen Kinderarbeit.
+            Die drei Personen, die hier sprechen, sind erfunden. Ähnliche Antworten gab es aber wirklich. Die Szene spielt um 1870.
 
             "
           en:
-            "**Heinrich Feldmann** (factory owner, invented): “I build company homes for my workers, with a garden and running water.”
+            "Many workers worked long hours for low wages. Those who fell ill got hardly any help. How can this hardship be eased, and who has to see to it? That is the **Social Question**.
 
 
-            **Pastor Lenz** (pastor, invented): “I found a club. There young workers find company, education and help in need.”
+            Four groups gave responses: factory owners, churches, the workers themselves and the state. Each had its own aims and reasons.
 
 
-            **Wilhelm Brandt** (worker, invented): “I join the **trade union**. Alone I am weak, together we are strong.”
+            The three people who speak here are invented. But similar responses really existed. The scene is set around 1870.
+
+            "
+      - type: text
+        text:
+          de: "**Die Fabrikbesitzer**
 
 
-            The scene is set somewhat later, around 1870. These are invented figures, but similar responses really existed: large firms like Krupp in Essen built estates for their workers. Churches founded clubs, for example Adolph Kolping from 1849 the Catholic journeymen's associations for young craftsmen. Workers joined together in trade unions and parties. The state introduced first protective laws, for example in 1839 against child labour.
+            **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich baue Werkswohnungen für meine Arbeiter, mit Garten und fließendem Wasser.“
+
+
+            Fabrikbesitzer brauchten Menschen, die ihre Arbeit gut kannten und blieben. Deshalb bauten sie Werkswohnungen: Wohnungen, die der Firma gehörten. Sie richteten auch Kassen ein, die bei Krankheit Geld zahlten. Beides sollte die Arbeiter an die Firma binden. Denn wer die Arbeit verlor, verlor oft auch die Wohnung. Manche Besitzer fühlten sich auch für ihre Leute verantwortlich. So baute die große Firma Krupp in Essen Siedlungen für ihre Arbeiter.
+
+            "
+          en: "**The factory owners**
+
+
+            **Heinrich Feldmann** (factory owner, invented): “I build company homes for my workers, with a garden and running water.”
+
+
+            Factory owners needed people who knew their work well and stayed. So they built company homes: homes that belonged to the firm. They also set up funds that paid money in case of illness. Both were meant to tie the workers to the firm. Whoever lost the job often lost the home too. Some owners also felt responsible for their people. For example, the large firm Krupp in Essen built estates for its workers.
 
             "
       - type: figure
@@ -135,20 +155,86 @@ blocks:
         source: https://commons.wikimedia.org/wiki/File:Krupp_factory_1880.jpg
         author: unbekannt
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "**Die Kirchen**
+
+
+            **Pfarrer Lenz** (Pfarrer, erfunden): „Ich gründe einen Verein. Dort finden junge Gesellen und Arbeiter Gemeinschaft, Bildung und Hilfe in Not.“
+
+
+            Gesellen sind junge Handwerker, die ausgelernt haben. Für viele Christen war es eine Pflicht, Menschen in Not zu helfen. Die Kirchen wollten auch, dass junge Menschen in der fremden Stadt Halt finden und beim Glauben bleiben. Deshalb gründeten sie Vereine. Ein Beispiel sind die katholischen Gesellenvereine für junge Handwerker, die Adolph Kolping ab 1849 aufbaute.
+
+            "
+          en: "**The churches**
+
+
+            **Pastor Lenz** (pastor, invented): “I am founding a club. There young journeymen and workers find company, education and help in need.”
+
+
+            Journeymen are young craftsmen who have finished their training. Many Christians saw it as a duty to help people in need. The churches also wanted young people to find support in the unfamiliar town and to keep their faith. That is why they founded clubs. One example is the Catholic journeymen's associations for young craftsmen, which Adolph Kolping built up from 1849.
+
+            "
+      - type: text
+        text:
+          de: "**Die Arbeiter**
+
+
+            **Wilhelm Brandt** (Arbeiter, erfunden): „Ich trete der **Gewerkschaft** bei. Allein bin ich schwach, zusammen sind wir stark.“
+
+
+            Wer allein mehr Lohn verlangte, wurde leicht durch andere ersetzt. Deshalb schlossen sich Arbeiterinnen und Arbeiter zu Gewerkschaften und Parteien zusammen. Ihr Ziel waren höherer Lohn, kürzere Arbeitszeit und Mitsprache. Dieses Zusammengehen nennt man **Arbeiterbewegung**.
+
+            "
+          en: "**The workers**
+
+
+            **Wilhelm Brandt** (worker, invented): “I am joining the **trade union**. Alone I am weak, together we are strong.”
+
+
+            A worker who asked for a higher wage alone was easily replaced by others. That is why workers joined together in trade unions and parties. Their aims were higher wages, shorter hours and a say. This joining together is called the **labour movement**.
+
+            "
       - type: definition
         term:
           de: Gewerkschaft
           en: Trade union
         explanation:
-          de: Ein Zusammenschluss von Arbeitern, die gemeinsam bessere Löhne und Arbeitsbedingungen fordern.
-          en: A union of workers who together demand better wages and working conditions.
+          de: Ein Zusammenschluss von Arbeiterinnen und Arbeitern, die gemeinsam bessere Löhne und Arbeitsbedingungen fordern.
+          en: An association of workers who together demand better wages and working conditions.
       - type: definition
         term:
           de: Streik
           en: Strike
         explanation:
-          de: Arbeiter legen gemeinsam die Arbeit nieder, um Forderungen durchzusetzen.
-          en: Workers stop work together to press their demands.
+          de: Arbeiterinnen und Arbeiter legen gemeinsam die Arbeit nieder, um ihre Forderungen durchzusetzen.
+          en: Workers stop work together to push through their demands.
+      - type: text
+        text:
+          de: "**Der Staat**
+
+
+            Der Staat begann mit Regeln zum Schutz. 1839 begrenzte Preußen die Kinderarbeit mit einer Verordnung, dem Regulativ, denn die Arbeit in der Fabrik schadete den Kindern. Viele Familien schickten ihre Kinder trotzdem, weil sie das Geld brauchten.
+
+
+            In den 1880er-Jahren führte der Staat Versicherungen für Krankheit, Unfall und Alter ein. Er wollte die Not lindern. Er wollte aber auch die Arbeiter für sich gewinnen, damit sie sich nicht den Sozialisten anschlossen. Diese wollten die Gesellschaft gerechter ordnen. Mehr darüber erfährst du auf der nächsten Seite.
+
+
+            Wer tat was gegen die Not, und wo lagen die Grenzen? Das zeigt die Tabelle.
+
+            "
+          en: "**The state**
+
+
+            The state began with rules for protection. In 1839 Prussia limited child labour with a regulation, because factory work harmed the children. Many families still sent their children because they needed the money.
+
+
+            In the 1880s the state introduced insurance for illness, accident and old age. It wanted to ease the hardship. But it also wanted to win the workers over, so that they would not join the socialists. The socialists wanted a fairer society. You find out more on the next page.
+
+
+            Who did what about the hardship, and where were the limits? The table shows it.
+
+            "
       - type: table
         caption:
           de: Die Antworten im Vergleich
@@ -162,30 +248,30 @@ blocks:
             en: Limit
         rowHeaders: true
         rows:
-          - - de: Unternehmer
-              en: Owners
+          - - de: Fabrikbesitzer
+              en: Factory owners
             - de: Werkswohnungen, Kassen für Kranke
               en: Company homes, funds for the sick
-            - de: Nur wer dort arbeitete, bekam Hilfe. Die Arbeiter blieben vom Besitzer abhängig.
-              en: Only those who worked there got help. Workers stayed dependent on the owner.
+            - de: Nur wer dort arbeitete, bekam Hilfe. Deshalb blieben die Arbeiter vom Besitzer abhängig.
+              en: Only those who worked there got help. So the workers stayed dependent on the owner.
           - - de: Kirchen
               en: Churches
             - de: Vereine, Hilfe in Not, Bildung
               en: Clubs, help in need, education
-            - de: Sie linderten Not, änderten aber Lohn und Arbeitszeit nicht.
-              en: They eased hardship but did not change wages and working time.
+            - de: Sie linderten die Not, änderten aber Lohn und Arbeitszeit nicht.
+              en: They eased the hardship but did not change wages and working time.
           - - de: Arbeiterbewegung
               en: Labour movement
             - de: Gewerkschaften, Streiks, Parteien
               en: Trade unions, strikes, parties
-            - de: Anfangs verfolgt und schwach. Erfolg brauchte Jahre.
-              en: At first persecuted and weak. Success took years.
+            - de: Anfangs wurde sie behindert und war schwach. Der Erfolg brauchte Jahre.
+              en: At first it was hindered and weak. Success took years.
           - - de: Staat
               en: State
-            - de: Erste Schutzgesetze wie 1839
-              en: First protective laws such as 1839
-            - de: Zunächst wenig und kaum kontrolliert. Später folgen Kranken-, Unfall- und Rentenversicherung (1880er).
-              en: At first little and hardly checked. Later come health, accident and pension insurance (1880s).
+            - de: Verordnung zum Kinderschutz (1839), später Versicherungen (1880er-Jahre)
+              en: Regulation protecting children (1839), later insurance (1880s)
+            - de: Am Anfang half er wenig und kontrollierte kaum, ob die Verordnung eingehalten wurde.
+              en: At the start it helped little and hardly checked whether the regulation was obeyed.
   - type: section
     id: uebung
     title:
@@ -195,8 +281,8 @@ blocks:
       - type: matching
         id: aw-zuordnen
         text:
-          de: Ordne jede Antwort dem richtigen Handelnden zu.
-          en: Match each response with the right actor.
+          de: Wer tat was? Ordne jede Antwort der richtigen Gruppe zu.
+          en: Who did what? Match each response with the right group.
         pairs:
           - left:
               de: Werkswohnungen mit Garten bauen
@@ -217,14 +303,14 @@ blocks:
               de: Gewerkschaft
               en: Trade union
           - left:
-              de: Kinderarbeit gesetzlich begrenzen
+              de: Kinderarbeit durch ein Gesetz begrenzen
               en: Limiting child labour by law
             right:
               de: Staat
               en: State
         explanation:
           de: Jede Gruppe half auf ihre Art. Keine löste die Soziale Frage allein.
-          en: Each group helped in its own way. None solved the social question alone.
+          en: Each group helped in its own way. None solved the Social Question alone.
       - type: multiple-choice
         id: aw-grenzen
         text:
@@ -239,35 +325,42 @@ blocks:
               de: "Ja: Wer entlassen wurde, konnte auch die Wohnung verlieren."
               en: "Yes: whoever was dismissed could lose the home too."
           - text:
-              de: Vereine der Kirchen linderten Not, änderten aber Lohn und Arbeitszeit kaum.
+              de: Der Staat verbot alle Fabriken, bis die Not beendet war.
+              en: The state banned all factories until the hardship was over.
+            correct: false
+            info:
+              de: "Nein: Der Staat setzte nur erste Regeln zum Schutz."
+              en: "No: the state only set first rules for protection."
+          - text:
+              de: Vereine der Kirchen linderten die Not, änderten aber Lohn und Arbeitszeit kaum.
               en: Church clubs eased hardship but hardly changed wages and working time.
             correct: true
             info:
-              de: "Ja: Sie halfen im Einzelfall."
-              en: "Yes: they helped in single cases."
+              de: "Ja: Sie halfen einzelnen Menschen."
+              en: "Yes: they helped individual people."
           - text:
               de: Gewerkschaften wurden anfangs behindert und blieben lange schwach.
               en: Trade unions were hindered at first and stayed weak for a long time.
             correct: true
             info:
               de: "Ja: Erfolge brauchten Jahre."
-              en: "Yes: successes took years."
-          - text:
-              de: Der Staat verbot alle Fabriken, bis die Not beendet war.
-              en: The state banned all factories until the hardship was over.
-            correct: false
-            info:
-              de: "Nein: Der Staat setzte nur erste Schutzregeln."
-              en: "No: the state only set first protective rules."
+              en: "Yes: success took years."
         explanation:
           de: Jede Antwort hatte Grenzen. Darum ergänzten sie sich.
           en: Every response had limits. That is why they complemented each other.
       - type: single-choice
         id: aw-werk
         text:
-          de: Feldmann baut Werkswohnungen für seine Arbeiter. Welche Folge hatte das für die Arbeiter auch?
-          en: Feldmann builds company homes for his workers. What was a result of this for the workers as well?
+          de: Feldmann baut Werkswohnungen für seine Arbeiter. Was bedeutete das für die Arbeiter auch?
+          en: Feldmann builds company homes for his workers. What else did this mean for the workers?
         options:
+          - text:
+              de: Die Arbeiter bestimmten nun, welchen Lohn der Besitzer zahlen musste.
+              en: The workers now decided what wage the owner had to pay.
+            correct: false
+            info:
+              de: "Nein: Mitsprache beim Lohn kam erst durch Gewerkschaften."
+              en: "No: a say in wages came only through trade unions."
           - text:
               de: Wer die Arbeit verlor, verlor oft auch die Wohnung und blieb vom Besitzer abhängig.
               en: Whoever lost the job often lost the home too and stayed dependent on the owner.
@@ -276,59 +369,38 @@ blocks:
               de: "Ja: Hilfe und Abhängigkeit gingen zusammen."
               en: "Yes: help and dependence went together."
           - text:
-              de: Die Arbeiter bestimmten nun, welchen Lohn der Besitzer zahlen musste.
-              en: The workers now decided what wage the owner had to pay.
+              de: Die Wohnungen gehörten bald den Arbeitern, und die Miete fiel weg.
+              en: The homes soon belonged to the workers, and there was no more rent.
             correct: false
             info:
-              de: "Nein: Mitsprache bei Lohn kam erst durch Gewerkschaften."
-              en: "No: a say in wages came only through trade unions."
-          - text:
-              de: Die Wohnungen gehörten bald den Arbeitern, die Miete fiel weg.
-              en: The homes soon belonged to the workers, rent was dropped.
-            correct: false
-            info:
-              de: "Nein: Die Wohnungen blieben im Besitz der Firma."
+              de: "Nein: Die Wohnungen gehörten weiter der Firma."
               en: "No: the homes stayed the firm's property."
         explanation:
-          de: Werkswohnungen halfen, banden aber an den Besitzer.
-          en: Company homes helped, but tied people to the owner.
+          de: Werkswohnungen halfen den Arbeitern, banden sie aber an den Besitzer.
+          en: Company homes helped the workers, but tied them to the owner.
       - type: ordering
         id: aw-gewerkschaft
         text:
           de: Wie konnte eine Gewerkschaft etwas erreichen? Bringe die Schritte in die richtige Reihenfolge.
           en: How could a trade union achieve something? Put the steps in order.
         items:
-          - de: Arbeiter erleben dieselbe Not
-            en: Workers experience the same hardship
-          - de: Sie schließen sich zusammen und zahlen Beiträge
-            en: They join together and pay contributions
+          - de: Arbeiterinnen und Arbeiter erleben dieselbe Not
+            en: Workers suffer the same hardship
+          - de: Sie schließen sich zu einer Gewerkschaft zusammen
+            en: They join together in a trade union
           - de: Sie verhandeln oder streiken gemeinsam
             en: They negotiate or strike together
-          - de: Besitzer geben bei Lohn oder Arbeitszeit nach
-            en: Owners give way on wages or working time
+          - de: Die Fabrikbesitzer geben bei Lohn oder Arbeitszeit nach
+            en: The factory owners give way on wages or working time
         explanation:
-          de: Gemeinsam hatten die Arbeiter Druck, den ein Einzelner nicht hatte.
-          en: Together the workers had a pressure that one person did not have.
+          de: Gemeinsam konnten die Arbeiter Druck machen. Einer allein konnte das nicht.
+          en: Together the workers could put on pressure. One person alone could not.
       - type: multiple-choice
         id: aw-urteil
         text:
-          de: "Du urteilst: „Die Gewerkschaften halfen den Arbeitern langfristig am meisten.“ Welche Begründungen passen zu den Fakten? Wähle alle."
+          de: "Du urteilst: „Die Gewerkschaften halfen den Arbeitern auf lange Sicht am meisten.“ Welche Begründungen passen zu den Fakten? Wähle alle."
           en: "You judge: “The trade unions helped the workers most in the long run.” Which reasons fit the facts? Choose all."
         options:
-          - text:
-              de: Sie konnten Lohn und Arbeitszeit für viele zugleich verbessern, nicht nur für einzelne.
-              en: They could improve wages and working time for many at once, not only for single people.
-            correct: true
-            info:
-              de: "Ja: Das ändert die Regeln, nicht nur Einzelfälle."
-              en: "Yes: that changes the rules, not only single cases."
-          - text:
-              de: Die Arbeiter waren in ihnen nicht vom Besitzer abhängig wie bei Werkswohnungen.
-              en: In them the workers were not dependent on the owner as with company homes.
-            correct: true
-            info:
-              de: "Ja: Gewerkschaften gehörten den Arbeitern selbst."
-              en: "Yes: trade unions belonged to the workers themselves."
           - text:
               de: Sie waren von Anfang an stark, weil der Staat sie überall förderte.
               en: They were strong from the start because the state supported them everywhere.
@@ -337,12 +409,26 @@ blocks:
               de: "Nein: Sie wurden anfangs behindert."
               en: "No: they were hindered at first."
           - text:
+              de: Sie konnten Lohn und Arbeitszeit für viele zugleich verbessern, nicht nur für einzelne.
+              en: They could improve wages and working time for many at once, not only for single people.
+            correct: true
+            info:
+              de: "Ja: Das ändert die Regeln, nicht nur Einzelfälle."
+              en: "Yes: that changes the rules, not only single cases."
+          - text:
               de: Sie halfen sofort jeder Familie, weil sie Wohnungen bauten.
               en: They helped every family at once because they built homes.
             correct: false
             info:
-              de: "Nein: Wohnungen bauten vor allem Unternehmer."
-              en: "No: it was mainly owners who built homes."
+              de: "Nein: Wohnungen bauten vor allem Fabrikbesitzer."
+              en: "No: it was mainly factory owners who built homes."
+          - text:
+              de: Die Gewerkschaften gehörten den Arbeitern selbst. Anders als Werkswohnungen machten sie nicht vom Besitzer abhängig.
+              en: Trade unions belonged to the workers themselves. Unlike company homes, they did not make workers depend on the owner.
+            correct: true
+            info:
+              de: "Ja: Die Arbeiter bestimmten dort selbst mit."
+              en: "Yes: there the workers had a say of their own."
         explanation:
           de: Ein Urteil braucht Gründe, die zu den Fakten passen. Mit anderen Gründen wäre auch ein anderes Urteil möglich.
           en: A judgement needs reasons that fit the facts. With other reasons a different judgement would also be possible.
@@ -354,5 +440,5 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zurück zur Leitfrage: **Welche Antwort half den Arbeitern am meisten?** Sage dir selbst oder deiner Klasse in einem Satz: „Am meisten half …, weil …“ Nutze die Tabelle. Es gibt mehr als eine gute Antwort, aber die Begründung muss zu den Fakten passen."
-          en: "Back to the key question: **Which response helped the workers most?** Say to yourself or your class in one sentence: “Most helpful was …, because …” Use the table. There is more than one good answer, but the reason must fit the facts."
+          de: "Zurück zur Leitfrage: **Welche Antwort half den Arbeitern am meisten?** Sage dir selbst oder deiner Klasse in einem Satz: „Am meisten half …, weil …“ Nutze dafür die Tabelle. Es gibt mehr als eine gute Antwort. Deine Begründung muss aber zu den Fakten passen."
+          en: "Back to the key question: **Which response helped the workers most?** Say to yourself or your class in one sentence: “Most helpful was …, because …” Use the table. There is more than one good answer. But your reason must fit the facts."
