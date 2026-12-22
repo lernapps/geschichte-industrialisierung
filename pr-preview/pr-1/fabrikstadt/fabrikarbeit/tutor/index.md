@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Industrialisie
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,27 +41,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Fabrikarbeit im 19. Jahrhundert“
 
-Wie Männer, Frauen und Kinder in Fabriken arbeiteten, gezeigt an einer Fabrikordnung und einem Kinderschutz-Verordnung.
+Wie Männer, Frauen und Kinder für die Fabriken arbeiteten. Du liest dazu eine Fabrikordnung und eine Verordnung zum Schutz von Kindern.
 
 ### Die Familie Brandt zieht in die Stadt
 
 **Leitfrage: Wie lebten und arbeiteten Menschen in der Fabrikstadt, und warum wurde ihre Not zu einer Frage der ganzen Gesellschaft?**
-
-Hier beginnst du mit der Arbeit in der Fabrik. Am Ende kannst du beschreiben, wie Männer, Frauen und Kinder arbeiteten.
+Auf dieser Seite geht es zuerst um die Arbeit. Am Ende kannst du beschreiben, wie Männer, Frauen und Kinder arbeiteten und warum sie das taten.
+Wann spielt das alles? Das zeigt dir der Zeitstrahl.
 
 Interaktiv: Zeitstrahl: Die Fabrikstadt entsteht von etwa 1840 bis 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661).
 
 Die Familie Brandt (erfunden) zieht um 1850 vom Dorf in eine Industriestadt. Auf dem Land reichte das Geld nicht mehr. In der Stadt gibt es Arbeit in den Fabriken.
-
-**Wilhelm Brandt** (Vater, Fabrikarbeiter, erfunden): „Ich stehe den ganzen Tag an der Maschine. Die Fabrikglocke sagt mir, wann ich gehen darf.“
-
-**Anna Brandt** (Mutter, erfunden): „Ich nähe und spule zu Hause, solange es hell ist. Die Tochter **Lina** (8, erfunden) hilft mir dabei.“
-
-Sohn **Karl** (11, erfunden) steht vor Sonnenaufgang auf, geht zu Fuß zur Fabrik, isst mittags Brot und arbeitet bis zum Abend.
+Der Vater arbeitet in der Fabrik. Sein Lohn allein reicht aber nicht für die Familie. Deshalb müssen auch die Mutter und die Kinder Geld verdienen oder mithelfen.
+**Wilhelm Brandt** (Vater, Fabrikarbeiter, erfunden): „Ich stehe den ganzen Tag an der Maschine. Erst wenn die Fabrikglocke läutet, darf ich gehen.“
+**Anna Brandt** (Mutter, erfunden): „Ich nähe und spule zu Hause, solange es hell ist. Spulen heißt: Ich wickle Garn auf. Unsere Tochter **Lina** (8, erfunden) hilft mir dabei.“
+Der Sohn **Karl** (11, erfunden) steht vor Sonnenaufgang auf und geht zu Fuß zur Spinnerei. Das ist eine Fabrik, in der Maschinen Garn spinnen. Dort wechselt er die Spulen. Das sind die Rollen, auf die sich das Garn wickelt. Mittags isst er Brot. Dann arbeitet er bis zum Abend.
 
 ### Eine Fabrikordnung lesen
 
-Eine **Fabrikordnung** sind die Regeln, die der Besitzer seinen Arbeitern vorgab. Diese hier ist **erfunden** und nach echten Ordnungen aus der Zeit um 1850 nachgebaut. Sie ist also eine Darstellung von uns, kein Überrest aus der Zeit.
+Der Fabrikbesitzer wollte, dass seine Maschinen ohne Unterbrechung laufen. Dafür mussten alle pünktlich sein. Deshalb gab er eine **Fabrikordnung** vor: Regeln für seine Arbeiterinnen und Arbeiter. Die Ordnung auf dieser Seite ist **erfunden**. Wir haben sie nach echten Ordnungen aus der Zeit um 1850 nachgebaut. Sie ist also eine Darstellung von uns und kein Überrest aus der Zeit.
 
 Bild: Historische Luftaufnahme eines Fabrikgeländes mit Backsteingebäuden, Werkstor und einer Kirche im Hintergrund. Bildunterschrift: Das Borsig-Werk in Berlin-Moabit um 1900 – Berlin war eine der großen deutschen Fabrikstädte.
 
@@ -71,19 +71,21 @@ Bild: Historische Luftaufnahme eines Fabrikgeländes mit Backsteingebäuden, Wer
 > 
 > Singen, Schwatzen und Rauchen in den Arbeitsräumen sind verboten.
 >
-> – Fabrikant Feldmann (erfunden), Fabrikordnung, nachgebaut nach Ordnungen der Zeit, 1850
+> – Fabrikbesitzer Feldmann (erfunden), Fabrikordnung, nachgebaut nach Ordnungen der Zeit, 1850
+
+Wer hat die Fabrikordnung geschrieben, für wen und wozu? Das Quellenkärtchen beantwortet diese Fragen. Es fragt auch nach Überrest oder Tradition: Ein Überrest ist aus der Zeit selbst übrig geblieben. Eine Tradition wurde geschrieben, um späteren Menschen etwas zu berichten.
 
 Quellenkärtchen zur Fabrikordnung:
 - Was? | Eine Fabrikordnung, erfunden und nachgebaut
 - Wer? | Fabrikbesitzer Feldmann (erfunden)
 - Wann? | Um 1850
 - Für wen? | Die Arbeiterinnen und Arbeiter der Fabrik
-- Warum? | Der Besitzer will Pünktlichkeit und Ordnung durchsetzen.
+- Warum? | Der Besitzer will Pünktlichkeit und Ordnung durchsetzen, damit die Maschinen laufen.
 - Überrest oder Tradition? | Weder noch: ein Nachbau. Echte Fabrikordnungen sind Überreste.
 
 ### Kinderarbeit und eine Verordnung
 
-Auch Kinder arbeiteten in Fabriken, denn Familien brauchten jeden Lohn. Preußen erließ 1839 ein **Regulativ**, also eine Verordnung. Hier steht es in **eigener Nacherzählung**, nicht im Wortlaut.
+Auch Kinder arbeiteten in Fabriken. Die Familien brauchten jeden Lohn. Und die Fabrikbesitzer stellten Kinder ein, weil sie ihnen weniger zahlen mussten als Erwachsenen. 1839 griff der Staat Preußen ein: Er erließ ein **Regulativ**, also eine Verordnung. Du liest es hier in **eigener Nacherzählung**, nicht im Wortlaut.
 
 Bild: Schwarz-weiß-Foto eines jungen Mädchens, das an einer langen Spinnmaschine mit vielen Garnspulen arbeitet; daneben ein kleineres Kind. Bildunterschrift: Kinderarbeit: Ein Mädchen bedient 1908 in einer Baumwollspinnerei in North Carolina eine Spinnmaschine.
 
@@ -91,7 +93,11 @@ Bild: Schwarz-weiß-Foto eines jungen Mädchens, das an einer langen Spinnmaschi
 >
 > – Preußische Regierung, Regulativ über die Beschäftigung jugendlicher Arbeiter in Fabriken (eigene Nacherzählung), 1839
 
-Die Verordnung half nur zum Teil. Der Staat wollte auch gesunde Rekruten und Kinder, die lesen konnten. Es gab wenige Kontrollen, und Eltern meldeten ihre Kinder oft älter. **Karl Brandt** (Sohn, 11, erfunden): „Ich wechsle Spulen an der Spinnmaschine. Wer schläft, wird geschlagen.“
+Warum schützte der Staat die Kinder? Die Fabrikarbeit schadete ihnen. Wer den ganzen Tag arbeitete, lernte kaum lesen. Der Staat wollte aber später gesunde Soldaten haben und Menschen, die lesen konnten.
+
+Die Verordnung half aber nur zum Teil. Der Staat kontrollierte nur selten. Und viele Eltern gaben ihre Kinder als älter aus, weil die Familie den Lohn brauchte. Deshalb arbeiten auch Kinder wie Karl noch von früh bis abends.
+
+**Karl Brandt** (Sohn, 11, erfunden): „Ich wechsle Spulen an der Spinnmaschine. Wer einschläft, wird geschlagen.“
 
 ### Üben
 
@@ -109,47 +115,49 @@ Die Verordnung half nur zum Teil. Der Staat wollte auch gesunde Rekruten und Kin
 
 ### Dein Tag und Karls Tag
 
+Wie viel Zeit hatte Karl für Schule, Spiel und Familie, und wie ist das bei einem Kind heute? Die Tabelle stellt beide Tage nebeneinander.
+
 Ein Tag damals und heute im Vergleich:
 - Tageszeit | Karl, um 1850 | Kind heute
 - Vormittag | Arbeit in der Fabrik | Schule
 - Nachmittag | Arbeit in der Fabrik | Hausaufgaben, Spiel, Freunde
 - Abend | Müde, Heimarbeit | Freizeit, Familie
 
-Vergleiche Karls Tag mit deinem eigenen. Was ist heute anders, und wer hat dafür gesorgt, dass es anders ist?
+Vergleiche Karls Tag mit deinem eigenen. Was ist heute anders? Und wer hat wohl dafür gesorgt?
 
 ### Aufgabe fa-stunden
 
 - Aufgabe: Nach der Fabrikordnung arbeitet Wilhelm an jedem Arbeitstag von 6 Uhr bis 19 Uhr und hat eine Stunde Pause. Er arbeitet sechs Tage die Woche. Wie viele Stunden arbeitet er pro Woche?
 - Antwortformat: eine Zahl eintippen (Stunden)
 - Lösung: 72 Stunden
-- Erklärung: 13 Stunden Anwesenheit minus 1 Stunde Pause sind 12 Stunden. 12 mal 6 sind 72 Stunden.
+- Erklärung: Wilhelm ist 13 Stunden in der Fabrik. Ohne die Pause sind das 12 Arbeitsstunden. 12 mal 6 sind 72 Stunden.
 - Typische Fehler und was die App sagt:
-  - 78: 78 Stunden ergeben sich, wenn du die Pause mitzählst. Die Pause ist keine Arbeitszeit.
+  - 78: 78 Stunden kommen heraus, wenn du die Pause mitzählst. Die Pause ist aber keine Arbeitszeit.
 - Link: [../?via=tutor#fa-stunden](../?via=tutor#fa-stunden)
 
 ### Aufgabe fa-quelle
 
-- Aufgabe: Ein Mitschüler nutzt die Fabrikordnung dieser Seite als Beweis, wie streng Fabriken wirklich waren. Was ist dagegen zu sagen?
+- Aufgabe: Ein Mitschüler sagt: „Die Fabrikordnung dieser Seite beweist, wie streng Fabriken wirklich waren.“ Was kannst du dagegen sagen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie ist ein Nachbau von uns. Als Beweis brauchte man echte Fabrikordnungen aus der Zeit. – Ja: Eine Quelle stammt aus der Zeit selbst, ein Nachbau ist eine Darstellung.
-  - ✗ Fabrikordnungen wurden nie aufgeschrieben, darum gibt es keine echten. – Nein: Es gibt echte Ordnungen, oft als Aushang erhalten.
+  - ✗ Fabrikordnungen wurden nie aufgeschrieben, darum gibt es keine echten. – Nein: Es gibt echte Fabrikordnungen. Oft sind sie als Aushang erhalten.
+  - ✓ Wir haben sie selbst nachgebaut. Als Beweis braucht man echte Fabrikordnungen aus der Zeit. – Ja: Eine Quelle stammt aus der Zeit selbst, ein Nachbau ist eine Darstellung.
   - ✗ Eine einzelne Ordnung sagt nichts, nur Briefe von Arbeitern zählen als Quelle. – Nein: Auch Ordnungen, Gesetze und Gegenstände sind Quellen. Sie zeigen die Sicht des Besitzers.
-- Lösung: Sie ist ein Nachbau von uns. Als Beweis brauchte man echte Fabrikordnungen aus der Zeit.
+- Lösung: Wir haben sie selbst nachgebaut. Als Beweis braucht man echte Fabrikordnungen aus der Zeit.
 - Erklärung: Eine Quelle stammt aus der Zeit. Ein Nachbau von heute ist eine Darstellung.
 - Link: [../?via=tutor#fa-quelle](../?via=tutor#fa-quelle)
 
 ### Aufgabe fa-ordnung
 
-- Aufgabe: Lies die Fabrikordnung noch einmal. Was lässt sich aus ihr schließen? Wähle alle Schlüsse, die der Text trägt.
+- Aufgabe: Lies die Fabrikordnung noch einmal. Was kannst du aus ihr schließen? Wähle alle Schlüsse, die zum Text passen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Besitzer legte Arbeitszeit und Strafen allein fest. – Ja: Von Mitsprache der Arbeiter steht nichts da.
-  - ✓ Pünktlichkeit war dem Besitzer wichtig, Zuspätkommen kostete Lohn. – Ja: Ein Viertel des Tageslohns war die Strafe.
   - ✗ Die Arbeiter hatten über den Tag verteilt mehrere längere Pausen. – Nein: Nur eine Stunde Mittagspause ist genannt.
+  - ✓ Der Besitzer bestimmte allein über Arbeitszeit und Strafen. – Ja: Dass die Arbeiter mitreden durften, steht nirgends.
   - ✗ Wer krank war, bekam laut Ordnung weiter seinen Lohn. – Nein: Davon steht nichts da. Wer fehlte, wurde sogar entlassen.
-- Lösung: Der Besitzer legte Arbeitszeit und Strafen allein fest.; Pünktlichkeit war dem Besitzer wichtig, Zuspätkommen kostete Lohn.
-- Erklärung: Die Ordnung zeigt lange Arbeitszeit, Kontrolle und Strafen. Sie zeigt aber nur die Sicht des Besitzers.
+  - ✓ Pünktlichkeit war dem Besitzer wichtig, Zuspätkommen kostete Lohn. – Ja: Ein Viertel des Tageslohns war die Strafe.
+- Lösung: Der Besitzer bestimmte allein über Arbeitszeit und Strafen.; Pünktlichkeit war dem Besitzer wichtig, Zuspätkommen kostete Lohn.
+- Erklärung: Die Ordnung zeigt lange Arbeitszeit, Kontrolle und Strafen. Sie zeigt aber nur, was der Besitzer wollte.
 - Link: [../?via=tutor#fa-ordnung](../?via=tutor#fa-ordnung)
 
 ### Aufgabe fa-kinder
@@ -157,11 +165,11 @@ Vergleiche Karls Tag mit deinem eigenen. Was ist heute anders, und wer hat dafü
 - Aufgabe: Karl (11) arbeitet in der Spinnerei. Was durfte er nach dem Regulativ von 1839?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er durfte arbeiten, aber höchstens 10 Stunden am Tag und nicht nachts. – Ja: Unter 9 Jahren war es verboten, bis 16 galt das Höchstmaß.
   - ✗ Er durfte nur halbtags arbeiten, weil Kinder bis 14 Schulpflicht hatten. – Nein: Die Verordnung nannte keine Halbtagsarbeit.
   - ✗ Er durfte gar nicht arbeiten, denn Kinderarbeit war überall verboten. – Nein: Verboten war sie nur für Kinder unter 9 Jahren.
+  - ✓ Er durfte arbeiten, aber höchstens 10 Stunden am Tag und nicht nachts. – Ja: Verboten war die Arbeit nur unter 9 Jahren. Bis 16 Jahre galten höchstens 10 Stunden.
 - Lösung: Er durfte arbeiten, aber höchstens 10 Stunden am Tag und nicht nachts.
-- Erklärung: Die Grenze lag bei 9 Jahren, bis 16 galt höchstens 10 Stunden. Kontrollen gab es kaum.
+- Erklärung: Arbeiten durfte man ab 9 Jahren. Bis 16 Jahre waren höchstens 10 Stunden erlaubt. Der Staat kontrollierte das aber kaum.
 - Link: [../?via=tutor#fa-kinder](../?via=tutor#fa-kinder)
 
 ### Aufgabe fa-familie
@@ -169,7 +177,7 @@ Vergleiche Karls Tag mit deinem eigenen. Was ist heute anders, und wer hat dafü
 - Aufgabe: Wer in der Familie Brandt arbeitete wo und wie?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Wilhelm – Arbeit an einer Maschine in der Fabrik; Anna – Nähen und Spulen zu Hause; Karl – Spulen wechseln als Hilfsarbeiter in der Spinnerei; Lina – Mithilfe bei der Heimarbeit der Mutter
-- Erklärung: Fast alle in der Familie mussten zum Einkommen beitragen, nicht nur der Vater.
+- Erklärung: Ein Lohn reichte nicht. Deshalb mussten fast alle in der Familie helfen, Geld zu verdienen.
 - Link: [../?via=tutor#fa-familie](../?via=tutor#fa-familie)
 
 ### Aufgabe fa-tag
@@ -177,5 +185,5 @@ Vergleiche Karls Tag mit deinem eigenen. Was ist heute anders, und wer hat dafü
 - Aufgabe: Wie sieht ein Arbeitstag von Karl aus? Bringe ihn in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Aufstehen vor Sonnenaufgang, 2. Fußweg zur Fabrik, 3. Spulen wechseln an der Maschine, 4. Kurze Mittagspause mit Brot, 5. Weiterarbeit bis zum Abend, 6. Heimweg und müde bei der Heimarbeit helfen
-- Erklärung: Der Tag bestand fast nur aus Arbeit. Für Spielen und Schule blieb kaum Zeit.
+- Erklärung: Karls Tag bestand fast nur aus Arbeit, weil die Familie seinen Lohn brauchte. Für Spielen und Schule blieb kaum Zeit.
 - Link: [../?via=tutor#fa-tag](../?via=tutor#fa-tag)

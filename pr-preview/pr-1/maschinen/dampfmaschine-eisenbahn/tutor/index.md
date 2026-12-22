@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Industrialisie
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,7 +47,9 @@ Wie eine Dampfmaschine arbeitet und wie Dampfmaschine und Eisenbahn Arbeit und V
 
 Auf dieser Seite siehst du, wie eine **Dampfmaschine** arbeitet. Danach kannst du erklären, was sie und die Eisenbahn veränderten.
 
-**Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ein Wasserrad dreht sich nur am Fluss. Eine Dampfmaschine kann ich dorthin stellen, wo ich Arbeiter und Kohle habe.“
+**Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ein Wasserrad dreht sich nur am Fluss. Eine Dampfmaschine kann ich dort aufstellen, wo ich Kohle habe und wo genug Arbeiterinnen und Arbeiter wohnen.“
+
+Aus welchen Teilen besteht die Maschine, und was bewegt sich darin? Das zeigen die zwei Zeichnungen.
 
 Bild: Zeichnung einer Dampfmaschine. Marke 1: der Schornstein. Marke 2: der Kessel links. Marke 3: der Zylinder in der Mitte, darin der Kolben ganz links. Marke 4: das Schwungrad rechts. Bildunterschrift: Eigene Zeichnung (vereinfacht): Der Kolben steht links im Zylinder. Der Dampf drückt ihn nach rechts. Beschriftungen: 1 Schornstein, 2 Kessel, 3 Zylinder mit Kolben, 4 Schwungrad
 
@@ -53,9 +57,11 @@ Bild: Dieselbe Dampfmaschine, nun steht der Kolben rechts im Zylinder und das Sc
 
 ### So arbeitet die Dampfmaschine
 
-Im **Kessel** wird Wasser über einem Kohlefeuer heiß. Es wird zu Dampf. Der Dampf nimmt viel mehr Platz ein als Wasser und strömt in den **Zylinder**. Dort drückt er den **Kolben** zur Seite. Eine Stange gibt die Bewegung an das **Schwungrad** weiter. Das Rad dreht sich und treibt Maschinen an, zum Beispiel Spinnmaschinen und Webstühle.
+Im **Kessel** heizt ein Kohlefeuer Wasser, bis es zu Dampf wird. Dampf braucht viel mehr Platz als Wasser. Deshalb drängt er in den **Zylinder** und drückt dort den **Kolben** zur Seite.
 
-Frühe Dampfmaschinen pumpten Wasser aus Bergwerken. Die erste brauchbare baute Thomas Newcomen um 1712. Der Schotte James Watt verbesserte sie. Seine Maschinen drehten ab den 1780er-Jahren Räder in Fabriken.
+Eine Stange gibt diese Bewegung an das **Schwungrad** weiter. Das Rad dreht sich und treibt Maschinen an, zum Beispiel Spinnmaschinen und Webstühle.
+
+Die ersten Dampfmaschinen pumpten Wasser aus Bergwerken, denn das Wasser störte beim Abbau. Thomas Newcomen baute um 1712 die erste brauchbare. Der Schotte James Watt verbesserte sie. Ab den 1780er-Jahren drehten seine Maschinen auch Räder in Fabriken.
 
 - **Dampfmaschine**: Eine Maschine, in der Wasserdampf einen Kolben bewegt. Daraus entsteht Kraft für Fabriken, Schiffe und Lokomotiven.
 
@@ -63,9 +69,11 @@ Frühe Dampfmaschinen pumpten Wasser aus Bergwerken. Die erste brauchbare baute 
 
 ### Was änderte sich?
 
-**Arbeit:** Fabriken waren nun weniger an Flüsse gebunden. Sie entstanden in Städten und nahe bei Kohle. Die Maschine bestimmte den Takt, nicht mehr die Kraft der Menschen.
+**Arbeit:** Fabriken mussten nun nicht mehr an einem Fluss stehen. Viele Fabrikbesitzer bauten sie deshalb in Städten und nahe bei der Kohle. In der Fabrik bestimmte jetzt die Maschine, wie schnell gearbeitet wurde. Die Arbeiterinnen und Arbeiter mussten mithalten.
 
-**Verkehr:** Die erste Eisenbahn mit Dampflok für Reisende und Waren fuhr 1825 in England. Seit 1830 verband eine Strecke die Städte Liverpool und Manchester. Kohle, Eisen und Waren kamen schnell und billig an. Eine frühe Eisenbahn war etwa viermal so schnell wie eine Postkutsche, ungefähr 40 km in der Stunde.
+**Verkehr:** 1825 fuhr in England die erste Eisenbahn mit Dampflok, die Reisende und Waren beförderte. Seit 1830 verband eine Strecke die Städte Liverpool und Manchester.
+
+**Tempo:** Eine frühe Eisenbahn fuhr ungefähr 40 km in der Stunde, etwa viermal so schnell wie eine Postkutsche. So kamen Kohle, Eisen und Waren schnell und billig an. Davon hatten die Fabrikbesitzer Vorteile: Sie konnten weiter entfernt einkaufen und verkaufen.
 
 Bild: Schwarz-weiße Fotografie einer frühen Dampflokomotive mit hohem Schornstein, großen Speichenrädern und Tender. Bildunterschrift: Die Lokomotive „Adler“ auf einer Fotografie aus den 1850er Jahren. Sie fuhr 1835 als erste Dampflok in Deutschland.
 
@@ -83,14 +91,14 @@ Bild: Schwarz-weiße Fotografie einer frühen Dampflokomotive mit hohem Schornst
 
 ### Wie geht es weiter?
 
-**Wilhelm Brandt** (Tagelöhner, erfunden): „Ich habe heute den ersten Zug gesehen. Ohne Pferd, und er raucht.“ Wie die Eisenbahn und die Fabriken nach Deutschland kamen, erfährst du jetzt.
+**Wilhelm Brandt** (Tagelöhner, erfunden): „Ich habe heute den ersten Zug gesehen. Er fährt ohne Pferd, und er raucht.“ Wie kamen Eisenbahn und Fabriken nach Deutschland? Das erfährst du auf der nächsten Seite.
 
 ### Aufgabe dampf-teile
 
 - Aufgabe: Benenne die Teile der Dampfmaschine. Ordne jeder Marke den richtigen Namen zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: 1 – Schornstein; 2 – Kessel; 3 – Zylinder mit Kolben; 4 – Schwungrad
-- Erklärung: Im Kessel entsteht der Dampf, im Zylinder bewegt er den Kolben, und das Schwungrad dreht sich weiter.
+- Erklärung: Im Kessel entsteht der Dampf. Im Zylinder bewegt er den Kolben, und der Kolben dreht das Schwungrad.
 - Link: [../?via=tutor#dampf-teile](../?via=tutor#dampf-teile)
 
 ### Aufgabe dampf-ablauf
@@ -98,19 +106,19 @@ Bild: Schwarz-weiße Fotografie einer frühen Dampflokomotive mit hohem Schornst
 - Aufgabe: Wie arbeitet die Dampfmaschine? Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Das Kohlefeuer erhitzt das Wasser im Kessel, 2. Das Wasser wird zu Dampf, 3. Der Dampf drückt den Kolben im Zylinder zur Seite, 4. Das Schwungrad dreht sich und treibt Maschinen an
-- Erklärung: Zuerst entsteht der Dampf, dann bewegt er den Kolben, und am Ende steht die Drehung des Rades.
+- Erklärung: Zuerst entsteht der Dampf. Dann bewegt er den Kolben, und zum Schluss dreht sich das Rad.
 - Link: [../?via=tutor#dampf-ablauf](../?via=tutor#dampf-ablauf)
 
 ### Aufgabe dampf-standort
 
-- Aufgabe: Warum konnte Feldmann seine Fabrik mit Dampfmaschine mitten in die Stadt bauen, ein Wasserrad aber nicht?
+- Aufgabe: Warum konnte Feldmann eine Fabrik mit Dampfmaschine mitten in die Stadt bauen, eine Fabrik mit Wasserrad aber nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Dampfmaschine brauchte kein fließendes Wasser, sondern Kohle und Wasser im Kessel. – Ja: Ein Wasserrad braucht die Kraft eines Flusses, die Dampfmaschine nicht.
   - ✗ Die Dampfmaschine war kleiner als ein Wasserrad und passte darum in jede Stadt. – Nein: Es ging nicht um die Größe, sondern darum, woher die Kraft kam.
+  - ✓ Die Dampfmaschine brauchte kein fließendes Wasser, sondern Kohle und Wasser im Kessel. – Ja: Ein Wasserrad braucht die Kraft eines Flusses, die Dampfmaschine nicht.
   - ✗ Die Dampfmaschine lief mit Muskelkraft von Arbeitern, die in der Stadt wohnten. – Nein: Sie lief mit Dampf aus verbrannter Kohle.
 - Lösung: Die Dampfmaschine brauchte kein fließendes Wasser, sondern Kohle und Wasser im Kessel.
-- Erklärung: Die Dampfmaschine machte die Standortwahl freier: Fabriken entstanden dort, wo Kohle, Arbeiter und Bahn zusammentrafen.
+- Erklärung: Mit der Dampfmaschine konnten Fabrikbesitzer den Ort freier wählen. Sie bauten dort, wo sie Kohle, Arbeiterinnen und Arbeiter und die Bahn fanden.
 - Link: [../?via=tutor#dampf-standort](../?via=tutor#dampf-standort)
 
 ### Aufgabe dampf-bahn
@@ -118,10 +126,10 @@ Bild: Schwarz-weiße Fotografie einer frühen Dampflokomotive mit hohem Schornst
 - Aufgabe: Was war die wichtigste Folge der Eisenbahn für die Fabriken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kohle, Eisen und fertige Waren kamen schneller und billiger an ihr Ziel. – Ja: Das senkte die Kosten und erweiterte den Markt.
   - ✗ Die Bahn ersetzte die Dampfmaschine, weil sie die Fabriken antrieb. – Nein: Die Lokomotive ist selbst eine Dampfmaschine. Sie fuhr, trieb aber keine Fabrik an.
   - ✗ Die Bahn machte Kohle überflüssig, weil sie Waren ohne Brennstoff beförderte. – Nein: Lokomotiven brauchten viel Kohle und ließen den Bedarf wachsen.
-- Lösung: Kohle, Eisen und fertige Waren kamen schneller und billiger an ihr Ziel.
+  - ✓ Kohle, Eisen und fertige Waren kamen schneller und billiger ans Ziel. – Ja: Das senkte die Kosten und erweiterte den Markt.
+- Lösung: Kohle, Eisen und fertige Waren kamen schneller und billiger ans Ziel.
 - Erklärung: Die Bahn verband Rohstoffe, Fabriken und Käufer.
 - Link: [../?via=tutor#dampf-bahn](../?via=tutor#dampf-bahn)
 

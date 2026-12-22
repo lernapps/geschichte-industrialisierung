@@ -65,7 +65,7 @@
       "path": "fabrikstadt/soziale-frage/",
       "title": {
         "de": "Die Soziale Frage",
-        "en": "The social question"
+        "en": "The Social Question"
       },
       "competencies": [
         "soziale-frage"
@@ -75,7 +75,7 @@
       "path": "antworten/antworten/",
       "title": {
         "de": "Antworten auf die Soziale Frage",
-        "en": "Responses to the social question"
+        "en": "Responses to the Social Question"
       },
       "competencies": [
         "antworten-auf-die-soziale-frage"

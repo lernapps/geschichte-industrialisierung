@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Industrialisation and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,21 +47,29 @@ How Germany became an industrial country: the customs union, railways, coal and 
 
 Here you ask: **How did Germany become an industrial country?** Afterwards you can explain what part the railway and the customs union played.
 
-Around 1800 Germany had many small states, later 39 in the German Confederation. At every border traders had to pay **customs duty**. That made goods expensive. Also **capital** was short, that is money for factories and lines, until banks gathered it. England, by contrast, was one single market without customs borders inside.
+Around 1800 Germany was made up of many small states. Later there were still 39. They had joined in the German Confederation but remained separate states. At the borders traders had to pay **customs duty**, a charge on their goods. That made goods expensive and harder to sell. England, by contrast, had no customs borders inside the country.
+
+Also, at first there was not enough **capital**, that is money for factories and railway lines. Banks gathered this money only bit by bit.
+
+What did a young industrial town look like? The drawing shows you.
 
 Picture: Drawing of a young industrial town. Marker 1: the railway station on the left. Marker 2: the factory with three smoking chimneys in the middle. Marker 3: the coal mine with a winding tower on the right. Caption: Own drawing: this is how the industrial town begins into which the Brandt family later move. It grows on the next pages. Labels: 1 Railway station, 2 Factory, 3 Coal mine
 
 ### The customs union and the railway
 
-In 1834 Prussia and many other states founded the **customs union** (Zollverein). Customs duties between them fell. Goods and coal could now be traded across a large area.
+In 1834 Prussia and many other states founded the **customs union** (Zollverein). Their governments wanted trade to grow and their states to earn from it. So they ended the duties between each other. Now goods and coal could be traded more easily across a large area.
 
-The **railway** made this a boom. In 1835 the first line ran between Nuremberg and Fürth. Rails, locomotives and wagons needed iron, later steel, and coal. So mining, steelworks and engineering grew. The Ruhr area with its hard coal became a centre. In Berlin Borsig built locomotives, in Essen Krupp made steel.
+Then came the **railway**. In 1835 the first line ran between Nuremberg and Fürth. Business owners and investors built more lines because they wanted to earn money from transport.
+
+Rails, locomotives and wagons needed iron, later steel, and coal as well. So mines, steelworks and machine factories grew. At first the hard coal of the Ruhr area was hardly used. Only with mining and the railway did the area become a centre. In Berlin the Borsig company built locomotives, in Essen the Krupp company made steel.
+
+Where did the lines run, and how did the network grow? The map shows you. We drew it ourselves: straight lines join the towns, but the real routes were different.
 
 - **Customs union**: A union of states with no customs duties between them. The German customs union began in 1834.
 
 Interactive: Map of the railway network in Germany, greatly simplified: 1835 Nuremberg–Fürth. 1840 added Leipzig–Dresden, Berlin–Potsdam and Munich–Augsburg. 1850 added lines to Hamburg, Breslau, Cologne and through the Ruhr area. 1870 added main lines to Frankfurt, Stuttgart and the south.
 
-The map is our own **presentation**: lines are drawn as straight links between towns, not as the real route. The table shows rounded lengths of the network.
+How fast did the network get longer? The table shows rounded lengths.
 
 Length of the railway network in Germany, rounded:
 - Year | Length in kilometres (about)
@@ -82,20 +92,24 @@ Length of the railway network in Germany, rounded:
 
 ### Looking back at the chapter
 
-**Key question: How did machines, factories and railways change people's lives?** Your answer so far: machines replaced handwork, factories now stood by coal and railway, and railways made goods quick and cheap. In the next chapter you see what that meant for people.
+**Key question: How did machines, factories and railways change people's lives?**
+
+Your answer so far: machines took over much handwork. Factories could now stand where there was coal and a railway. The railway carried goods quickly and cheaply. In the next chapter you see what that meant for people.
 
 - Exercise `de-urteil` (below)
+
+- Exercise `de-lage-motive` (below)
 
 ### Exercise de-zollverein
 
 - Task: What did the customs union of 1834 change for a factory owner who wanted to sell cloth in several German states?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Between the member states duties fell, so his market grew larger. – Yes: one large area without customs borders helped selling.
-  - ✗ The states now had a common ruler who fixed the prices. – No: the states stayed independent. Only the duties were made common.
+  - ✗ The states now had a common ruler who fixed the prices. – No: the states stayed independent. They agreed together on the duties.
   - ✗ Duties remained, but only on goods from Prussia. – No: inside the union the duties fell for all members.
+  - ✓ Between the member states duties fell, so his market grew larger. – Yes: one large area without customs borders helped selling.
 - Solution: Between the member states duties fell, so his market grew larger.
-- Explanation: The customs union was an economic union, not a new state. It helped, but did not solve every problem.
+- Explanation: The customs union was a union for trade, not a new state. It helped, but did not solve every problem.
 - Link: [../?via=tutor#de-zollverein](../?via=tutor#de-zollverein)
 
 ### Exercise de-netz
@@ -103,9 +117,9 @@ Length of the railway network in Germany, rounded:
 - Task: Read the table: about how many kilometres of rails were added from 1850 to 1870?
 - Answer format: type a number (kilometres)
 - Solution: 12,800 kilometres (allowed difference: 300 kilometres)
-- Explanation: 18600 minus 5800 is about 12800 kilometres. In 20 years more than twice as much network appeared as before.
+- Explanation: 18600 minus 5800 is about 12800 kilometres. In these 20 years more than twice as much was added as existed in 1850.
 - Typical mistakes and what the app says:
-  - 18600: 18600 km was the whole network in 1870. The question is what was added since 1850: only what was newly added counts.
+  - 18600: 18600 km was the whole network in 1870. The question is only about what was added since 1850.
 - Link: [../?via=tutor#de-netz](../?via=tutor#de-netz)
 
 ### Exercise de-folgen
@@ -113,7 +127,7 @@ Length of the railway network in Germany, rounded:
 - Task: Match what the railway meant for industry.
 - Answer format: match each item on the left with one on the right
 - Solution: Building rails – much iron and steel needed; Steam locomotives – much hard coal needed; New lines – Goods reached buyers faster; Borsig in Berlin – built locomotives
-- Explanation: The railway was both customer and means of transport. It drove mining, steel and engineering.
+- Explanation: The railway bought iron and coal and also carried goods. So it drove on mining, steelworks and machine factories.
 - Link: [../?via=tutor#de-folgen](../?via=tutor#de-folgen)
 
 ### Exercise de-holte-auf
@@ -121,12 +135,12 @@ Length of the railway network in Germany, rounded:
 - Task: Why did industrialisation start later in Germany than in England? Choose the reasons that fit the page.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many small states with customs borders held back trade. – Yes: only the customs union created a larger market from 1834.
-  - ✓ At first capital for factories and lines was lacking. – Yes: money was short until banks and joint-stock companies gathered it.
-  - ✓ The hard coal of the Ruhr area was not yet opened up. – Yes: it became important only with mining and railway during the century.
   - ✗ Germany had no colonies and so could not sell any goods. – No: trade also went on without colonies, mostly within Europe.
+  - ✓ Many small states with customs borders held back trade. – Yes: only the customs union created a larger market from 1834.
+  - ✓ At first capital for factories and lines was lacking. – Yes: money was short until banks gathered it from many investors.
+  - ✓ The hard coal of the Ruhr area was not yet opened up. – Yes: it became important only with mining and railway during the century.
 - Solution: Many small states with customs borders held back trade.; At first capital for factories and lines was lacking.; The hard coal of the Ruhr area was not yet opened up.
-- Explanation: Customs borders, little capital and coal not yet used held Germany back. Railway and customs union helped it catch up.
+- Explanation: Customs borders, little capital and coal that was hardly used yet held Germany back. The customs union and the railway helped it catch up.
 - Link: [../?via=tutor#de-holte-auf](../?via=tutor#de-holte-auf)
 
 ### Exercise de-ruhr
@@ -134,8 +148,8 @@ Length of the railway network in Germany, rounded:
 - Task: Why did building the railway make the demand for coal and iron grow?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Rails, locomotives and wagons were made of iron, and the locomotives ran on coal. – Yes: the railway was a major customer for mining and the iron industry.
   - ✗ The railway made roads unnecessary, so more iron was needed for bridges. – No: roads stayed important. The reason lies in building the railway itself.
+  - ✓ Rails, locomotives and wagons were made of iron, and the locomotives ran on coal. – Yes: the railway was a major customer for mining and the iron industry.
   - ✗ Because of duties iron had to be imported from England and paid for with coal. – No: German works increasingly delivered themselves, also thanks to the customs union.
 - Solution: Rails, locomotives and wagons were made of iron, and the locomotives ran on coal.
 - Explanation: Rails, locomotives and wagons needed iron and coal. So the railway drove mining and industry.
@@ -146,9 +160,21 @@ Length of the railway network in Germany, rounded:
 - Task: Which statement sums up the chapter best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Steam engine, coal and railway drove each other on and made factories possible. – Yes: machine, fuel and transport hung together.
   - ✗ The steam engine was the decisive invention, the other things only followed. – No: without coal, railway and money it would hardly have taken effect.
   - ✗ Germany began industrialisation first, England followed later. – No: it began in England and came to Germany later.
-- Solution: Steam engine, coal and railway drove each other on and made factories possible.
-- Explanation: Industrialisation was an interplay of many things.
+  - ✓ Steam engine, coal and railway drove each other on and helped factories to grow. – Yes: machine, fuel and transport were connected.
+- Solution: Steam engine, coal and railway drove each other on and helped factories to grow.
+- Explanation: In industrialisation many things worked together.
 - Link: [../?via=tutor#de-urteil](../?via=tutor#de-urteil)
+
+### Exercise de-lage-motive
+
+- Task: Describe in your own words what the situation in Germany was like before the customs union and what led people to end customs duties and build railways.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The situation: many states with customs borders, expensive goods, little capital. Source: [/maschinen/deutschland/#einstieg](../../../maschinen/deutschland/#einstieg)
+  - P2 (content) The motives: more trade, and states and business owners wanted to earn from it. Source: [/maschinen/deutschland/#erklaerung](../../../maschinen/deutschland/#erklaerung)
+  - P3 (form) Full sentences with a reason (because …, so …).
+- Model answer: Germany was made up of many states. At the borders traders had to pay customs duty. That made goods expensive and harder to sell. There was also not enough money for factories and lines. The governments wanted trade to grow and their states to earn from it. So in 1834 many of them founded the customs union and ended the duties between each other. Business owners and investors built railways because they wanted to earn money from transport. Factory owners could now sell their goods faster and across a larger area.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#de-lage-motive](../?via=tutor#de-lage-motive)

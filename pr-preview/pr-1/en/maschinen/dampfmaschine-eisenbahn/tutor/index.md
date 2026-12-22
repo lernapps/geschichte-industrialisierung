@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Industrialisation and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,7 +47,9 @@ How a steam engine works and how the steam engine and the railway changed work a
 
 On this page you see how a **steam engine** works. Afterwards you can explain what it and the railway changed.
 
-**Heinrich Feldmann** (factory owner, invented): “A water wheel only turns by a river. I can put a steam engine wherever I have workers and coal.”
+**Heinrich Feldmann** (factory owner, invented): “A water wheel only turns by a river. I can set up a steam engine wherever I have coal and enough workers live nearby.”
+
+What parts does the engine have, and what moves inside it? The two drawings show you.
 
 Picture: Drawing of a steam engine. Marker 1: the chimney. Marker 2: the boiler on the left. Marker 3: the cylinder in the middle with the piston at the far left. Marker 4: the flywheel on the right. Caption: Own drawing (simplified): the piston is at the left of the cylinder. The steam pushes it to the right. Labels: 1 Chimney, 2 Boiler, 3 Cylinder with piston, 4 Flywheel
 
@@ -53,9 +57,11 @@ Picture: The same steam engine, now the piston is at the right of the cylinder a
 
 ### How the steam engine works
 
-In the **boiler** water is heated over a coal fire. It turns into steam. Steam takes up much more room than water and flows into the **cylinder**. There it pushes the **piston** to one side. A rod passes the movement to the **flywheel**. The wheel turns and drives machines, for example spinning machines and looms.
+In the **boiler** a coal fire heats water until it turns into steam. Steam needs much more room than water. So it pushes into the **cylinder** and moves the **piston** there to one side.
 
-Early steam engines pumped water out of mines. Thomas Newcomen built the first useful one about 1712. The Scot James Watt improved it. From the 1780s his engines turned wheels in factories.
+A rod passes this movement on to the **flywheel**. The wheel turns and drives machines, for example spinning machines and looms.
+
+The first steam engines pumped water out of mines, because the water got in the way of mining. Thomas Newcomen built the first useful one about 1712. The Scot James Watt improved it. From the 1780s his engines also turned wheels in factories.
 
 - **Steam engine**: A machine in which steam moves a piston. This makes power for factories, ships and locomotives.
 
@@ -63,9 +69,11 @@ Early steam engines pumped water out of mines. Thomas Newcomen built the first u
 
 ### What changed?
 
-**Work:** Factories were now less tied to rivers. They appeared in towns and near coal. The machine set the pace, no longer the strength of people.
+**Work:** Factories no longer had to stand by a river. So many factory owners built them in towns and close to coal. In the factory the machine now set how fast people worked. The workers had to keep up.
 
-**Transport:** The first railway with a steam locomotive for passengers and goods ran in 1825 in England. From 1830 a line joined the cities of Liverpool and Manchester. Coal, iron and goods arrived quickly and cheaply. An early train was about four times as fast as a stagecoach, roughly 40 km an hour.
+**Transport:** In 1825 the first railway with a steam locomotive to carry passengers and goods ran in England. From 1830 a line joined the cities of Liverpool and Manchester.
+
+**Speed:** An early train went about 40 km an hour, about four times as fast as a stagecoach. So coal, iron and goods arrived quickly and cheaply. This helped factory owners: they could buy and sell further away.
 
 Picture: Black-and-white photograph of an early steam locomotive with a tall chimney, large spoked wheels and a tender. Caption: The locomotive "Adler" in a photograph from the 1850s. In 1835 it was the first steam locomotive to run in Germany.
 
@@ -83,14 +91,14 @@ Picture: Black-and-white photograph of an early steam locomotive with a tall chi
 
 ### What comes next?
 
-**Wilhelm Brandt** (day labourer, invented): “Today I saw the first train. No horse, and it smokes.” How the railway and the factories came to Germany, you learn next.
+**Wilhelm Brandt** (day labourer, invented): “Today I saw my first train. It runs without a horse, and it smokes.” How did the railway and factories come to Germany? You find out on the next page.
 
 ### Exercise dampf-teile
 
 - Task: Name the parts of the steam engine. Match each marker with the right name.
 - Answer format: match each item on the left with one on the right
 - Solution: 1 – Chimney; 2 – Boiler; 3 – Cylinder with piston; 4 – Flywheel
-- Explanation: The steam is made in the boiler, moves the piston in the cylinder, and the flywheel keeps turning.
+- Explanation: The steam is made in the boiler. In the cylinder it moves the piston, and the piston turns the flywheel.
 - Link: [../?via=tutor#dampf-teile](../?via=tutor#dampf-teile)
 
 ### Exercise dampf-ablauf
@@ -98,19 +106,19 @@ Picture: Black-and-white photograph of an early steam locomotive with a tall chi
 - Task: How does the steam engine work? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The coal fire heats the water in the boiler, 2. The water turns into steam, 3. The steam pushes the piston in the cylinder aside, 4. The flywheel turns and drives machines
-- Explanation: First the steam is made, then it moves the piston, and at the end the wheel turns.
+- Explanation: First the steam is made. Then it moves the piston, and at the end the wheel turns.
 - Link: [../?via=tutor#dampf-ablauf](../?via=tutor#dampf-ablauf)
 
 ### Exercise dampf-standort
 
-- Task: Why could Feldmann build his factory with a steam engine in the middle of a town, but not one with a water wheel?
+- Task: Why could Feldmann build a factory with a steam engine in the middle of a town, but not a factory with a water wheel?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The steam engine needed no flowing water, only coal and water in the boiler. – Yes: a water wheel needs the force of a river, the steam engine does not.
   - ✗ The steam engine was smaller than a water wheel and so fitted into any town. – No: it was not about size but about where the power came from.
+  - ✓ The steam engine needed no flowing water, only coal and water in the boiler. – Yes: a water wheel needs the force of a river, the steam engine does not.
   - ✗ The steam engine ran on the muscle power of workers who lived in the town. – No: it ran on steam from burnt coal.
 - Solution: The steam engine needed no flowing water, only coal and water in the boiler.
-- Explanation: The steam engine freed the choice of place: factories appeared where coal, workers and railway met.
+- Explanation: With the steam engine, factory owners could choose the place more freely. They built where they found coal, workers and the railway.
 - Link: [../?via=tutor#dampf-standort](../?via=tutor#dampf-standort)
 
 ### Exercise dampf-bahn
@@ -118,11 +126,11 @@ Picture: Black-and-white photograph of an early steam locomotive with a tall chi
 - Task: What was the most important result of the railway for the factories?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Coal, iron and finished goods reached their goal faster and more cheaply. – Yes: that lowered costs and widened the market.
   - ✗ The railway replaced the steam engine because it drove the factories. – No: the locomotive is itself a steam engine. It travelled but did not drive a factory.
   - ✗ The railway made coal unnecessary because it carried goods without fuel. – No: locomotives needed much coal and made the demand grow.
-- Solution: Coal, iron and finished goods reached their goal faster and more cheaply.
-- Explanation: The railway joined raw materials, factories and buyers.
+  - ✓ Coal, iron and finished goods arrived faster and more cheaply. – Yes: that lowered costs and widened the market.
+- Solution: Coal, iron and finished goods arrived faster and more cheaply.
+- Explanation: The railway connected raw materials, factories and buyers.
 - Link: [../?via=tutor#dampf-bahn](../?via=tutor#dampf-bahn)
 
 ### Exercise dampf-fahrzeit

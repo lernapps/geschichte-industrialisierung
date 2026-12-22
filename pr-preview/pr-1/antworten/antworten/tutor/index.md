@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Industrialisie
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,38 +41,62 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Antworten auf die Soziale Frage“
 
-Was Unternehmer, Kirchen, Arbeiterbewegung und Staat gegen die Not der Arbeiter taten, und was davon am meisten half.
+Was Fabrikbesitzer, Kirchen, Arbeiterbewegung und Staat gegen die Not der Arbeiterinnen und Arbeiter taten, und was davon am meisten half.
 
 ### Wer hilft den Arbeitern?
 
 **Leitfrage: Welche Antwort auf die Soziale Frage half den Arbeitern am meisten?**
 
-Am Ende kannst du die Antworten vergleichen und begründet urteilen.
+Am Ende kannst du die Antworten vergleichen und dein Urteil begründen. Wann entstanden diese Antworten? Das zeigt der Zeitstrahl.
 
-Interaktiv: Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von etwa 1840 bis 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661).
+Interaktiv: Zeitstrahl: Die Antworten auf die Soziale Frage entstehen von 1839 bis etwa 1900. Davor liegen die Reformation (1517) und der Absolutismus (um 1661).
 
 ### Vier Antworten
 
+Viele Arbeiterinnen und Arbeiter arbeiteten lange für wenig Lohn. Wer krank wurde, bekam kaum Hilfe. Wie kann man diese Not lindern, und wer muss dafür sorgen? Das ist die **Soziale Frage**.
+
+Vier Gruppen gaben darauf Antworten: Fabrikbesitzer, Kirchen, die Arbeiter selbst und der Staat. Jede hatte eigene Ziele und Gründe.
+
+Die drei Personen, die hier sprechen, sind erfunden. Ähnliche Antworten gab es aber wirklich. Die Szene spielt um 1870.
+
+**Die Fabrikbesitzer**
+
 **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich baue Werkswohnungen für meine Arbeiter, mit Garten und fließendem Wasser.“
 
-**Pfarrer Lenz** (Pfarrer, erfunden): „Ich gründe einen Verein. Dort finden junge Gesellen und Arbeiter Gemeinschaft, Bildung und Hilfe in Not.“
-
-**Wilhelm Brandt** (Arbeiter, erfunden): „Ich trete der **Gewerkschaft** bei. Allein bin ich schwach, zusammen sind wir stark.“
-
-Die Szene spielt etwas später, um 1870. Das sind erfundene Figuren, doch ähnliche Antworten gab es wirklich: Große Firmen wie Krupp in Essen bauten Siedlungen für ihre Arbeiter. Kirchen gründeten Vereine, zum Beispiel Adolph Kolping ab 1849 die katholischen Gesellenvereine für junge Handwerker. Arbeiter schlossen sich zu Gewerkschaften und Parteien zusammen. Der Staat setzte erste Schutzgesetze, etwa 1839 gegen Kinderarbeit.
+Fabrikbesitzer brauchten Menschen, die ihre Arbeit gut kannten und blieben. Deshalb bauten sie Werkswohnungen: Wohnungen, die der Firma gehörten. Sie richteten auch Kassen ein, die bei Krankheit Geld zahlten. Beides sollte die Arbeiter an die Firma binden. Denn wer die Arbeit verlor, verlor oft auch die Wohnung. Manche Besitzer fühlten sich auch für ihre Leute verantwortlich. So baute die große Firma Krupp in Essen Siedlungen für ihre Arbeiter.
 
 Bild: Breites historisches Panorama einer Fabrikanlage mit vielen rauchenden Schornsteinen. Bildunterschrift: Die Kruppsche Gussstahlfabrik in Essen 1880 – ein Werk mit tausenden Arbeitern.
 
-- **Gewerkschaft**: Ein Zusammenschluss von Arbeitern, die gemeinsam bessere Löhne und Arbeitsbedingungen fordern.
+**Die Kirchen**
 
-- **Streik**: Arbeiter legen gemeinsam die Arbeit nieder, um Forderungen durchzusetzen.
+**Pfarrer Lenz** (Pfarrer, erfunden): „Ich gründe einen Verein. Dort finden junge Gesellen und Arbeiter Gemeinschaft, Bildung und Hilfe in Not.“
+
+Gesellen sind junge Handwerker, die ausgelernt haben. Für viele Christen war es eine Pflicht, Menschen in Not zu helfen. Die Kirchen wollten auch, dass junge Menschen in der fremden Stadt Halt finden und beim Glauben bleiben. Deshalb gründeten sie Vereine. Ein Beispiel sind die katholischen Gesellenvereine für junge Handwerker, die Adolph Kolping ab 1849 aufbaute.
+
+**Die Arbeiter**
+
+**Wilhelm Brandt** (Arbeiter, erfunden): „Ich trete der **Gewerkschaft** bei. Allein bin ich schwach, zusammen sind wir stark.“
+
+Wer allein mehr Lohn verlangte, wurde leicht durch andere ersetzt. Deshalb schlossen sich Arbeiterinnen und Arbeiter zu Gewerkschaften und Parteien zusammen. Ihr Ziel waren höherer Lohn, kürzere Arbeitszeit und Mitsprache. Dieses Zusammengehen nennt man **Arbeiterbewegung**.
+
+- **Gewerkschaft**: Ein Zusammenschluss von Arbeiterinnen und Arbeitern, die gemeinsam bessere Löhne und Arbeitsbedingungen fordern.
+
+- **Streik**: Arbeiterinnen und Arbeiter legen gemeinsam die Arbeit nieder, um ihre Forderungen durchzusetzen.
+
+**Der Staat**
+
+Der Staat begann mit Regeln zum Schutz. 1839 begrenzte Preußen die Kinderarbeit mit einer Verordnung, dem Regulativ, denn die Arbeit in der Fabrik schadete den Kindern. Viele Familien schickten ihre Kinder trotzdem, weil sie das Geld brauchten.
+
+In den 1880er-Jahren führte der Staat Versicherungen für Krankheit, Unfall und Alter ein. Er wollte die Not lindern. Er wollte aber auch die Arbeiter für sich gewinnen, damit sie sich nicht den Sozialisten anschlossen. Diese wollten die Gesellschaft gerechter ordnen. Mehr darüber erfährst du auf der nächsten Seite.
+
+Wer tat was gegen die Not, und wo lagen die Grenzen? Das zeigt die Tabelle.
 
 Die Antworten im Vergleich:
 - Wer? | Antwort | Grenze
-- Unternehmer | Werkswohnungen, Kassen für Kranke | Nur wer dort arbeitete, bekam Hilfe. Die Arbeiter blieben vom Besitzer abhängig.
-- Kirchen | Vereine, Hilfe in Not, Bildung | Sie linderten Not, änderten aber Lohn und Arbeitszeit nicht.
-- Arbeiterbewegung | Gewerkschaften, Streiks, Parteien | Anfangs verfolgt und schwach. Erfolg brauchte Jahre.
-- Staat | Erste Schutzgesetze wie 1839 | Zunächst wenig und kaum kontrolliert. Später folgen Kranken-, Unfall- und Rentenversicherung (1880er).
+- Fabrikbesitzer | Werkswohnungen, Kassen für Kranke | Nur wer dort arbeitete, bekam Hilfe. Deshalb blieben die Arbeiter vom Besitzer abhängig.
+- Kirchen | Vereine, Hilfe in Not, Bildung | Sie linderten die Not, änderten aber Lohn und Arbeitszeit nicht.
+- Arbeiterbewegung | Gewerkschaften, Streiks, Parteien | Anfangs wurde sie behindert und war schwach. Der Erfolg brauchte Jahre.
+- Staat | Verordnung zum Kinderschutz (1839), später Versicherungen (1880er-Jahre) | Am Anfang half er wenig und kontrollierte kaum, ob die Verordnung eingehalten wurde.
 
 ### Üben und urteilen
 
@@ -86,13 +112,13 @@ Die Antworten im Vergleich:
 
 ### Dein Urteil
 
-Zurück zur Leitfrage: **Welche Antwort half den Arbeitern am meisten?** Sage dir selbst oder deiner Klasse in einem Satz: „Am meisten half …, weil …“ Nutze die Tabelle. Es gibt mehr als eine gute Antwort, aber die Begründung muss zu den Fakten passen.
+Zurück zur Leitfrage: **Welche Antwort half den Arbeitern am meisten?** Sage dir selbst oder deiner Klasse in einem Satz: „Am meisten half …, weil …“ Nutze dafür die Tabelle. Es gibt mehr als eine gute Antwort. Deine Begründung muss aber zu den Fakten passen.
 
 ### Aufgabe aw-zuordnen
 
-- Aufgabe: Ordne jede Antwort dem richtigen Handelnden zu.
+- Aufgabe: Wer tat was? Ordne jede Antwort der richtigen Gruppe zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Werkswohnungen mit Garten bauen – Fabrikbesitzer; Einen Verein für junge Arbeiter gründen – Kirche; Gemeinsam bessere Löhne fordern – Gewerkschaft; Kinderarbeit gesetzlich begrenzen – Staat
+- Lösung: Werkswohnungen mit Garten bauen – Fabrikbesitzer; Einen Verein für junge Arbeiter gründen – Kirche; Gemeinsam bessere Löhne fordern – Gewerkschaft; Kinderarbeit durch ein Gesetz begrenzen – Staat
 - Erklärung: Jede Gruppe half auf ihre Art. Keine löste die Soziale Frage allein.
 - Link: [../?via=tutor#aw-zuordnen](../?via=tutor#aw-zuordnen)
 
@@ -102,42 +128,42 @@ Zurück zur Leitfrage: **Welche Antwort half den Arbeitern am meisten?** Sage di
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Werkswohnungen banden die Arbeiter an den Besitzer. – Ja: Wer entlassen wurde, konnte auch die Wohnung verlieren.
-  - ✓ Vereine der Kirchen linderten Not, änderten aber Lohn und Arbeitszeit kaum. – Ja: Sie halfen im Einzelfall.
+  - ✗ Der Staat verbot alle Fabriken, bis die Not beendet war. – Nein: Der Staat setzte nur erste Regeln zum Schutz.
+  - ✓ Vereine der Kirchen linderten die Not, änderten aber Lohn und Arbeitszeit kaum. – Ja: Sie halfen einzelnen Menschen.
   - ✓ Gewerkschaften wurden anfangs behindert und blieben lange schwach. – Ja: Erfolge brauchten Jahre.
-  - ✗ Der Staat verbot alle Fabriken, bis die Not beendet war. – Nein: Der Staat setzte nur erste Schutzregeln.
-- Lösung: Werkswohnungen banden die Arbeiter an den Besitzer.; Vereine der Kirchen linderten Not, änderten aber Lohn und Arbeitszeit kaum.; Gewerkschaften wurden anfangs behindert und blieben lange schwach.
+- Lösung: Werkswohnungen banden die Arbeiter an den Besitzer.; Vereine der Kirchen linderten die Not, änderten aber Lohn und Arbeitszeit kaum.; Gewerkschaften wurden anfangs behindert und blieben lange schwach.
 - Erklärung: Jede Antwort hatte Grenzen. Darum ergänzten sie sich.
 - Link: [../?via=tutor#aw-grenzen](../?via=tutor#aw-grenzen)
 
 ### Aufgabe aw-werk
 
-- Aufgabe: Feldmann baut Werkswohnungen für seine Arbeiter. Welche Folge hatte das für die Arbeiter auch?
+- Aufgabe: Feldmann baut Werkswohnungen für seine Arbeiter. Was bedeutete das für die Arbeiter auch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Arbeiter bestimmten nun, welchen Lohn der Besitzer zahlen musste. – Nein: Mitsprache beim Lohn kam erst durch Gewerkschaften.
   - ✓ Wer die Arbeit verlor, verlor oft auch die Wohnung und blieb vom Besitzer abhängig. – Ja: Hilfe und Abhängigkeit gingen zusammen.
-  - ✗ Die Arbeiter bestimmten nun, welchen Lohn der Besitzer zahlen musste. – Nein: Mitsprache bei Lohn kam erst durch Gewerkschaften.
-  - ✗ Die Wohnungen gehörten bald den Arbeitern, die Miete fiel weg. – Nein: Die Wohnungen blieben im Besitz der Firma.
+  - ✗ Die Wohnungen gehörten bald den Arbeitern, und die Miete fiel weg. – Nein: Die Wohnungen gehörten weiter der Firma.
 - Lösung: Wer die Arbeit verlor, verlor oft auch die Wohnung und blieb vom Besitzer abhängig.
-- Erklärung: Werkswohnungen halfen, banden aber an den Besitzer.
+- Erklärung: Werkswohnungen halfen den Arbeitern, banden sie aber an den Besitzer.
 - Link: [../?via=tutor#aw-werk](../?via=tutor#aw-werk)
 
 ### Aufgabe aw-gewerkschaft
 
 - Aufgabe: Wie konnte eine Gewerkschaft etwas erreichen? Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Arbeiter erleben dieselbe Not, 2. Sie schließen sich zusammen und zahlen Beiträge, 3. Sie verhandeln oder streiken gemeinsam, 4. Besitzer geben bei Lohn oder Arbeitszeit nach
-- Erklärung: Gemeinsam hatten die Arbeiter Druck, den ein Einzelner nicht hatte.
+- Lösung: 1. Arbeiterinnen und Arbeiter erleben dieselbe Not, 2. Sie schließen sich zu einer Gewerkschaft zusammen, 3. Sie verhandeln oder streiken gemeinsam, 4. Die Fabrikbesitzer geben bei Lohn oder Arbeitszeit nach
+- Erklärung: Gemeinsam konnten die Arbeiter Druck machen. Einer allein konnte das nicht.
 - Link: [../?via=tutor#aw-gewerkschaft](../?via=tutor#aw-gewerkschaft)
 
 ### Aufgabe aw-urteil
 
-- Aufgabe: Du urteilst: „Die Gewerkschaften halfen den Arbeitern langfristig am meisten.“ Welche Begründungen passen zu den Fakten? Wähle alle.
+- Aufgabe: Du urteilst: „Die Gewerkschaften halfen den Arbeitern auf lange Sicht am meisten.“ Welche Begründungen passen zu den Fakten? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie konnten Lohn und Arbeitszeit für viele zugleich verbessern, nicht nur für einzelne. – Ja: Das ändert die Regeln, nicht nur Einzelfälle.
-  - ✓ Die Arbeiter waren in ihnen nicht vom Besitzer abhängig wie bei Werkswohnungen. – Ja: Gewerkschaften gehörten den Arbeitern selbst.
   - ✗ Sie waren von Anfang an stark, weil der Staat sie überall förderte. – Nein: Sie wurden anfangs behindert.
-  - ✗ Sie halfen sofort jeder Familie, weil sie Wohnungen bauten. – Nein: Wohnungen bauten vor allem Unternehmer.
-- Lösung: Sie konnten Lohn und Arbeitszeit für viele zugleich verbessern, nicht nur für einzelne.; Die Arbeiter waren in ihnen nicht vom Besitzer abhängig wie bei Werkswohnungen.
+  - ✓ Sie konnten Lohn und Arbeitszeit für viele zugleich verbessern, nicht nur für einzelne. – Ja: Das ändert die Regeln, nicht nur Einzelfälle.
+  - ✗ Sie halfen sofort jeder Familie, weil sie Wohnungen bauten. – Nein: Wohnungen bauten vor allem Fabrikbesitzer.
+  - ✓ Die Gewerkschaften gehörten den Arbeitern selbst. Anders als Werkswohnungen machten sie nicht vom Besitzer abhängig. – Ja: Die Arbeiter bestimmten dort selbst mit.
+- Lösung: Sie konnten Lohn und Arbeitszeit für viele zugleich verbessern, nicht nur für einzelne.; Die Gewerkschaften gehörten den Arbeitern selbst. Anders als Werkswohnungen machten sie nicht vom Besitzer abhängig.
 - Erklärung: Ein Urteil braucht Gründe, die zu den Fakten passen. Mit anderen Gründen wäre auch ein anderes Urteil möglich.
 - Link: [../?via=tutor#aw-urteil](../?via=tutor#aw-urteil)
