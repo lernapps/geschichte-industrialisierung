@@ -1,0 +1,324 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Soziale Frage
+  en: The Social Question
+description:
+  de: "Was die Soziale Frage ist und unter welcher Not viele Arbeiterfamilien litten."
+  en: "What the Social Question is and what hardships many working families suffered."
+competencies:
+  - soziale-frage
+scope:
+  de: "Die Seite erklärt die Soziale Frage: Wie kann die Gesellschaft die Not der Arbeiter lindern, und wer ist dafür verantwortlich? Zur Not gehören lange Arbeitszeit (oft 12 Stunden und mehr, sechs Tage die Woche), niedrige Löhne (Frauen und Kinder noch weniger), enges Wohnen, keine Absicherung bei Krankheit, Unfall, Alter und Arbeitslosigkeit und keine Mitsprache. Weil sehr viele betroffen waren und eine Familie allein nichts ändern konnte, ging die Not die ganze Gesellschaft an. Der erfundene Arbeiter Wilhelm Brandt braucht mehr Lohn; der erfundene Fabrikbesitzer Feldmann fürchtet, dass andere billiger verkaufen, wenn er mehr zahlt. Die Arbeitszeit sank von rund 12 Stunden um 1850 auf rund 10 um 1900. Am Ende beschreiben die Lernenden die Lage und erklären, warum Kinder arbeiteten."
+  en: "The page explains the Social Question: how can society ease the workers' hardship, and who is responsible? The hardship includes long working hours (often 12 hours or more, six days a week), low wages (even lower for women and children), cramped homes, no safety net in illness, accident, old age and unemployment, and no say. Because very many were affected and one family alone could change nothing, the hardship concerned the whole of society. The invented worker Wilhelm Brandt needs a higher wage; the invented factory owner Feldmann is afraid that others will sell cheaper if he pays more. Working time fell from about 12 hours around 1850 to about 10 around 1900. At the end learners describe the situation and explain why children worked."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine Frage für die ganze Gesellschaft
+      en: A question for the whole society
+    blocks:
+      - type: text
+        text:
+          de:
+            "Du hast gesehen, wie die Brandts arbeiteten und wohnten. Jetzt geht es um die Frage: **Was ist die Soziale Frage?** Am Ende kannst du sie mit eigenen Worten erklären.
+
+            Arbeiter und Fabrikbesitzer sahen die Lage verschieden. Wilhelm braucht mehr Lohn für seine Familie. Feldmann fürchtet, weniger zu verkaufen, wenn er mehr zahlt.
+
+            **Wilhelm Brandt** (Fabrikarbeiter, erfunden): „Ich arbeite von früh bis spät und kann meine Familie trotzdem kaum satt machen. Wird jemand krank, haben wir nichts.“
+
+            **Heinrich Feldmann** (Fabrikbesitzer, erfunden): „Ich zahle, was auf dem Markt üblich ist. Zahle ich mehr, muss ich meine Waren teurer machen. Dann kaufen die Leute bei anderen, die billiger sind.“
+
+            "
+          en:
+            "You have seen how the Brandts worked and lived. Now the question is: **What is the Social Question?** At the end you can explain it in your own words.
+
+            Workers and factory owners saw the situation differently. Wilhelm needs a higher wage for his family. Feldmann is afraid of selling less if he pays more.
+
+            **Wilhelm Brandt** (factory worker, invented): “I work from early till late and can still hardly feed my family. If someone is ill, we have nothing.”
+
+            **Heinrich Feldmann** (factory owner, invented): “I pay what is usual on the market. If I pay more, I have to charge more for my goods. Then people buy from others who are cheaper.”
+
+            "
+  - type: section
+    id: erklaerung
+    title:
+      de: Die Not und die Frage dahinter
+      en: The hardship and the question behind it
+    blocks:
+      - type: text
+        text:
+          de: "Viele Arbeiterfamilien litten unter derselben Not:
+
+            - **Lange Arbeitszeit:** oft 12 Stunden und mehr am Tag, sechs Tage die Woche.
+
+            - **Niedrige Löhne:** Frauen und Kinder bekamen noch weniger als Männer.
+
+            - **Enges Wohnen** in Mietskasernen.
+
+            - **Keine Absicherung:** Wer krank wurde, einen Unfall hatte, alt war oder keine Arbeit fand, bekam kaum Hilfe.
+
+            - **Keine Mitsprache:** Der Besitzer bestimmte Regeln und Lohn.
+
+            Das war nicht nur das Pech einzelner Familien. Es traf sehr viele Menschen. Deshalb spricht man von der **Sozialen Frage**: Wie kann die Gesellschaft die Not der Arbeiter lindern, und wer ist dafür verantwortlich?
+
+            "
+          en: "Many working families suffered the same hardships:
+
+            - **Long working hours:** often 12 hours or more a day, six days a week.
+
+            - **Low wages:** women and children got even less than men.
+
+            - **Cramped homes** in tenement blocks.
+
+            - **No safety net:** people who fell ill, had an accident, were old or found no work got hardly any help.
+
+            - **No say:** the owner set the rules and the wage.
+
+            This was not just bad luck for a few families. It hit very many people. That is why it is called the **Social Question**: how can society ease the workers' hardship, and who is responsible for that?
+
+            "
+      - type: definition
+        term:
+          de: Soziale Frage
+          en: "Social Question"
+        explanation:
+          de: "Die Frage, wie man im 19. Jahrhundert die Not der Arbeiter lindern konnte und wer dafür sorgen sollte."
+          en: "The question of how the workers' hardship in the 19th century could be eased and who should take care of it."
+      - type: text
+        text:
+          de: "Wie lange dauerte ein Arbeitstag, und änderte sich das? Die Tabelle gibt grobe Werte."
+          en: "How long was a working day, and did this change? The table gives rough values."
+      - type: table
+        caption:
+          de: Arbeitszeit am Tag, grobe Richtwerte
+          en: Working time per day, rough guide values
+        header:
+          - de: Zeit
+            en: Time
+          - de: Arbeitsstunden pro Tag (rund)
+            en: Working hours per day (about)
+        rows:
+          - - de: Um 1850, in vielen Fabriken
+              en: Around 1850, in many factories
+            - de: "12"
+              en: "12"
+          - - de: Um 1900
+              en: Around 1900
+            - de: "10"
+              en: "10"
+      - type: text
+        text:
+          de: "Die Arbeitszeit sank also. Trotzdem war sie auch um 1900 noch lang. Die Tabelle nennt Stunden pro Tag. Für eine Woche musst du alle sechs Arbeitstage zählen: 12 Stunden am Tag sind 72 Stunden in der Woche."
+          en: "So working hours went down. Even so, they were still long around 1900. The table gives hours per day. For a week you have to count all six working days: 12 hours a day are 72 hours a week."
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: single-choice
+        id: sf-begriff
+        text:
+          de: Was versteht man unter der Sozialen Frage?
+          en: "What is meant by the Social Question?"
+        options:
+          - text:
+              de: Die Frage, wie die Fabrikbesitzer ihre Gewinne gerecht untereinander teilen.
+              en: The question of how the factory owners share their profits fairly among themselves.
+            correct: false
+            info:
+              de: "Nein: Es geht um die Not der Arbeiter, nicht um die Gewinne der Besitzer."
+              en: "No: it is about the workers' hardship, not the owners' profits."
+          - text:
+              de: "Die Frage, wie die Städte für die vielen neuen Einwohner schneller Wohnungen bauen."
+              en: "The question of how the towns can build homes faster for the many new people."
+            correct: false
+            info:
+              de: "Nein: Wohnen war ein Teil der Not, aber die Frage meint mehr: Lohn, Arbeitszeit, Absicherung."
+              en: "No: housing was one part of the hardship, but the question means more: wages, working time, security."
+          - text:
+              de: "Die Frage, wie man die Not der Arbeiter lindern kann und wer dafür verantwortlich ist."
+              en: "The question of how the workers' hardship can be eased and who is responsible for that."
+            correct: true
+            info:
+              de: "Ja: Es geht um Lohn, Arbeitszeit, Wohnen und Absicherung."
+              en: "Yes: it is about wages, working time, housing and security."
+        explanation:
+          de: Die Soziale Frage fragt nach der Lage der Arbeiter und danach, wer helfen soll.
+          en: "The Social Question asks about the workers' situation and who should help."
+      - type: multiple-choice
+        id: sf-noete
+        text:
+          de: Welche Nöte gehörten zur Sozialen Frage? Wähle alle, die die Seite nennt.
+          en: "Which hardships were part of the Social Question? Choose all that the page names."
+        options:
+          - text:
+              de: Die Maschinen waren so teuer, dass die Arbeiter sie selbst kaufen mussten.
+              en: The machines were so dear that the workers had to buy them themselves.
+            correct: false
+            info:
+              de: "Nein: Die Maschinen gehörten dem Besitzer."
+              en: "No: the machines belonged to the owner."
+          - text:
+              de: "Wer krank war oder einen Unfall hatte, bekam kaum Hilfe und keinen Lohn."
+              en: "People who were ill or had an accident got hardly any help and no wage."
+            correct: true
+            info:
+              de: "Ja: Die Arbeiter waren nicht abgesichert."
+              en: "Yes: the workers had no safety net."
+          - text:
+              de: Frauen und Kinder bekamen für ihre Arbeit oft weniger als Männer.
+              en: Women and children often got less for their work than men.
+            correct: true
+            info:
+              de: "Ja: Darum mussten oft alle mitverdienen."
+              en: "Yes: so often everyone had to earn."
+          - text:
+              de: Der Besitzer bestimmte Regeln und Lohn, die Arbeiter hatten keine Mitsprache.
+              en: The owner set rules and wages, the workers had no say.
+            correct: true
+            info:
+              de: "Ja: Deshalb schlossen sich viele Arbeiter später zusammen, um gemeinsam Forderungen zu stellen."
+              en: "Yes: that is why many workers later joined together to make demands together."
+        explanation:
+          de: "Zur Sozialen Frage gehörten niedrige Löhne, lange Arbeitszeit, enges Wohnen, fehlende Absicherung und fehlende Mitsprache."
+          en: "The Social Question included low wages, long working hours, cramped homes, no safety net and no say."
+      - type: matching
+        id: sf-stimmen
+        text:
+          de: Wer könnte diesen Satz gesagt haben? Ordne die Sicht der Person zu.
+          en: Who might have said this sentence? Match the view to the person.
+        pairs:
+          - left:
+              de: „Ich kann mit dem Lohn die Familie kaum ernähren.“
+              en: “I can hardly feed the family on the wage.”
+            right:
+              de: Wilhelm Brandt, Arbeiter
+              en: Wilhelm Brandt, worker
+          - left:
+              de: "„Wenn ich mehr zahle, verkaufen andere billiger als ich.“"
+              en: "“If I pay more, others sell cheaper than I do.”"
+            right:
+              de: Heinrich Feldmann, Fabrikbesitzer
+              en: Heinrich Feldmann, factory owner
+          - left:
+              de: „Wir wohnen zu viert in zwei Zimmern.“
+              en: “There are four of us in two rooms.”
+            right:
+              de: Anna Brandt, Mutter
+              en: Anna Brandt, mother
+        distractors:
+          - de: Die preußische Regierung
+            en: The Prussian government
+        explanation:
+          de: "Jede Person sah die Lage von ihrem Platz aus. Die Figuren sind erfunden. Sie sind so gestaltet, wie es für die Zeit typisch war."
+          en: "Each person saw the situation from their own position. The figures are invented. They are shaped after what was typical at the time."
+      - type: number
+        id: sf-zeit
+        text:
+          de: Die Arbeitszeit sank von 12 Stunden um 1850 auf 10 Stunden um 1900 am Tag. Wie viele Stunden weniger sind das in einer Sechstagewoche?
+          en: Working time fell from 12 hours around 1850 to 10 hours around 1900 per day. How many hours fewer is that in a six-day week?
+        answer: 12
+        tolerance: 0
+        unit:
+          de: Stunden
+          en: hours
+        mistakes:
+          - answer: 2
+            message:
+              de: "2 Stunden ist nur der Unterschied an einem Tag. Gefragt ist die ganze Woche mit sechs Arbeitstagen."
+              en: "2 hours is only the difference on one day. The question is about the whole week with six working days."
+        explanation:
+          de: 2 Stunden weniger am Tag mal 6 Tage sind 12 Stunden weniger in der Woche.
+          en: 2 hours fewer a day times 6 days is 12 hours fewer a week.
+      - type: single-choice
+        id: sf-nur
+        text:
+          de: "Feldmann sagt: „Wenn Arbeiter arm sind, ist das ihr eigenes Problem.“ Was spricht dagegen?"
+          en: "Feldmann says: “If workers are poor, that is their own problem.” What speaks against this?"
+        options:
+          - text:
+              de: "Sehr viele Familien litten dieselbe Not, und eine Familie allein konnte daran nichts ändern."
+              en: "Very many families suffered the same hardship, and one family alone could not change it."
+            correct: true
+            info:
+              de: "Ja: Eine Not von so vielen ist ein Problem der Gesellschaft."
+              en: "Yes: a hardship of so many is a problem for society."
+          - text:
+              de: Nur die Familien in Berlin litten, auf dem Land ging es allen gut.
+              en: Only the families in Berlin suffered, in the countryside everyone was well.
+            correct: false
+            info:
+              de: "Nein: Auch auf dem Land fehlte Arbeit, darum zogen viele in die Stadt."
+              en: "No: in the countryside work was lacking too, so many moved to the town."
+          - text:
+              de: "Die Arbeiter wollten an der Not nichts ändern und waren mit dem Lohn zufrieden."
+              en: The workers did not want to change the hardship and were content with the wage.
+            correct: false
+            info:
+              de: "Nein: Viele schlossen sich zusammen, um sie zu ändern."
+              en: "No: many joined together to change it."
+        explanation:
+          de: "Die Not traf sehr viele Menschen. Deshalb ging sie die ganze Gesellschaft an."
+          en: "The hardship hit very many people. That is why it concerned the whole of society."
+  - type: section
+    id: rueckblick
+    title:
+      de: Rückblick auf das Kapitel
+      en: Looking back at the chapter
+    blocks:
+      - type: text
+        text:
+          de: "**Leitfrage: Wie lebten und arbeiteten Menschen in der Fabrikstadt, und warum wurde ihre Not zu einer Frage der ganzen Gesellschaft?**\n\nEine mögliche Antwort: Die Arbeiterfamilien arbeiteten lange für wenig Lohn und wohnten eng. Bei Krankheit oder Unfall waren sie kaum abgesichert. Weil das so viele Menschen traf, wurde daraus die Soziale Frage.\n\nWas Menschen dagegen taten, liest du im nächsten Kapitel."
+          en: "**Key question: How did people live and work in the factory town, and why did their hardship become a question for the whole of society?**\n\nOne possible answer: working families worked long hours for a low wage and lived in cramped homes. In illness or after an accident they had hardly any safety net. Because this hit so many people, it became the Social Question.\n\nIn the next chapter you read what people did about it."
+      - type: single-choice
+        id: sf-urteil
+        text:
+          de: Warum wurde die Not der Arbeiter zu einer Frage der ganzen Gesellschaft?
+          en: Why did the workers' hardship become a question for the whole of society?
+        options:
+          - text:
+              de: Die Arbeiter bestimmten bereits die Gesetze und wollten sie nun ändern.
+              en: The workers already made the laws and now wanted to change them.
+            correct: false
+            info:
+              de: "Nein: Arbeiter hatten damals kaum politischen Einfluss."
+              en: "No: workers then had hardly any political influence."
+          - text:
+              de: "Sehr viele Menschen waren betroffen, und eine Familie allein konnte nichts ändern."
+              en: "Very many people were affected, and one family alone could change nothing."
+            correct: true
+            info:
+              de: "Ja: Wenn Hunderttausende in Not sind, braucht es gemeinsame Antworten."
+              en: "Yes: when hundreds of thousands are in need, common answers are needed."
+          - text:
+              de: Die Fabrikbesitzer litten am meisten unter der Not und baten um Hilfe.
+              en: The factory owners suffered most from the hardship and asked for help.
+            correct: false
+            info:
+              de: "Nein: Besitzer wie Feldmann lebten oft in guten Verhältnissen."
+              en: "No: owners like Feldmann often lived in good conditions."
+        explanation:
+          de: "Die Not war kein Einzelfall. Sie betraf sehr viele Menschen auf einmal."
+          en: "The hardship was not a single case. It affected very many people at once."
+      - type: open-task
+        id: sf-lage
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage in der Fabrikstadt war und was die Menschen dazu brachte, Kinder in der Fabrik arbeiten zu lassen."
+          en: "Describe in your own words what the situation in the factory town was like and what made people let children work in the factory."
+        points:
+          - text:
+              de: "Ich beschreibe die Lage der Arbeiterfamilien: lange Arbeit, wenig Lohn, enges Wohnen, kaum Absicherung."
+              en: "I describe the situation of working families: long hours, low wages, cramped homes, hardly any safety net."
+            source: "/fabrikstadt/soziale-frage/#erklaerung"
+          - text:
+              de: "Ich erkläre, warum Eltern ihre Kinder arbeiten ließen: Die Familie brauchte jeden Lohn."
+              en: "I explain why parents let their children work: the family needed every wage."
+            source: "/fabrikstadt/fabrikarbeit/#kinder"
+          - text:
+              de: "Ich erkläre, warum Fabrikbesitzer Kinder einstellten: Sie mussten ihnen weniger zahlen."
+              en: "I explain why factory owners took on children: they could pay them less."
+            source: "/fabrikstadt/fabrikarbeit/#kinder"
+        solution:
+          de: "In der Fabrikstadt arbeiteten die Menschen lange und bekamen wenig Lohn. Die Familien wohnten eng, und bei Krankheit oder Unfall gab es kaum Hilfe.\n\nDeshalb brauchten die Familien jeden Lohn, auch den der Kinder. Manche Eltern gaben ihre Kinder sogar als älter aus. Die Fabrikbesitzer stellten Kinder ein, weil sie ihnen weniger zahlen mussten. Sie wollten billig herstellen, damit andere ihre Waren nicht billiger verkauften.\n\nDer Staat Preußen setzte 1839 Grenzen, kontrollierte aber nur selten."
+          en: "In the factory town people worked long hours for a low wage. Families lived in cramped homes, and there was hardly any help in illness or after an accident.\n\nSo families needed every wage, including the children's. Some parents even said their children were older than they were. Factory owners took on children because they could pay them less. They wanted to produce cheaply so that others would not sell for less than they did.\n\nIn 1839 the state of Prussia set limits, but it seldom checked."

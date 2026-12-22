@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: geschichte/merkantilismus
+blocks:
+  - type: section
+    id: wiederholung
+    title:
+      de: Kannst du das schon?
+      en: Can you do this already?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Merkantilismus.** Ich kann erklären, wie der Staat im Merkantilismus die Wirtschaft lenkte, um reich und mächtig zu werden.
+
+            Kurz gesagt: Im Absolutismus wollten die Fürsten viel Geld in der Staatskasse haben, denn mit Geld konnten sie ihre Macht sichern.
+
+            Deshalb förderten sie Manufakturen. Das sind große Werkstätten, in denen jede Person nur einen Teil der Arbeit macht (Arbeitsteilung).
+
+            Die Fürsten wollten mehr Waren ins Ausland verkaufen, als sie von dort kauften. So kam Geld ins Land. Außerdem verlangten sie Zölle auf fremde Waren. Dadurch waren die eigenen Waren im Vorteil.
+          en: |
+            **Mercantilism.** I can explain how the state steered the economy under mercantilism to become rich and powerful.
+
+            In short: in the age of absolutism, rulers wanted a full treasury, because money helped them secure their power.
+
+            So they supported manufactories. These are large workshops where each person does only one part of the work (division of labour).
+
+            Rulers wanted to sell more goods abroad than they bought there. That brought money into the country. They also charged customs duties on foreign goods. This gave their own goods an advantage.
+      - type: self-test
+        question:
+          de: Warum förderte ein Fürst im Merkantilismus Manufakturen?
+          en: Why did a ruler under mercantilism support manufactories?
+        options:
+          - text:
+              de: Er wollte, dass alle Menschen gleich viel verdienen.
+              en: He wanted everyone to earn the same.
+            correct: false
+            info:
+              de: "Nein: Es ging dem Staat um seine Macht und sein Geld, nicht um Gleichheit."
+              en: "No: the state cared about its power and money, not about equality."
+          - text:
+              de: Er wollte mehr Waren verkaufen und so die Staatskasse füllen.
+              en: He wanted to sell more goods and so fill the treasury.
+            correct: true
+            info:
+              de: "Ja: Waren aus eigenen Werkstätten brachten Geld ins Land."
+              en: "Yes: goods from his own workshops brought money into the country."
+          - text:
+              de: Er wollte die Zölle abschaffen, damit fremde Waren billiger werden.
+              en: He wanted to abolish customs duties so that foreign goods became cheaper.
+            correct: false
+            info:
+              de: "Nein: Der Staat verlangte Zölle auf fremde Waren, damit die eigenen im Vorteil waren."
+              en: "No: the state charged duties on foreign goods to give its own goods an advantage."
+scope:
+  de: "Wiederholung Merkantilismus: Fürsten im Absolutismus lenkten die Wirtschaft, um Geld und Macht zu gewinnen:
+    Förderung von Manufakturen mit Arbeitsteilung, mehr ins Ausland verkaufen als dort kaufen, Zölle zum Schutz
+    eigener Waren."
+  en: "Review of mercantilism: absolute rulers steered the economy to gain money and power: they supported manufactories
+    with division of labour, sold more abroad than they bought there, and used customs duties to protect their own
+    goods."

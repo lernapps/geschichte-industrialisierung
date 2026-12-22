@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Leben in der Fabrikstadt", en: "Life in the factory town" }
+summary:
+  de: Arbeit in der Fabrik, schnell wachsende Städte und die Soziale Frage.
+  en: Work in the factory, fast-growing towns and the Social Question.
+pages: [fabrikarbeit, verstaedterung, soziale-frage]

@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Antworten auf die Soziale Frage", en: "Responses to the Social Question" }
+summary:
+  de: Was Fabrikbesitzer, Kirchen, Arbeiter und Staat gegen die Not taten und was Sozialismus und Kommunismus wollten.
+  en: What factory owners, churches, workers and the state did about the hardship, and what socialism and communism wanted.
+pages: [antworten, sozialismus]
